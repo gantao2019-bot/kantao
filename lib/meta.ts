@@ -249,6 +249,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
       "description": "Adaspace (06935.HK) says CAICT tests confirm its Libra satellite trained Alibaba's Qwen3-32B in orbit. What that means for Earth-observation data buyers."
     }
   },
+  "resources/fcc-starmind-million-ai-satellites": {
+    "zh-hk": {
+      "title": "FCC 批准 SpaceX 百萬衛星太空數據中心 | KANTAO",
+      "description": "美國 FCC 批准 SpaceX Starmind 計劃：最遲 2040 年部署一百萬顆軌道 AI 數據中心衛星。這項批准到底批了什麼、又沒批什麼？"
+    },
+    "en": {
+      "title": "FCC Approves 1 Million SpaceX AI Satellites | KANTAO",
+      "description": "The FCC has authorised SpaceX's Starmind: up to a million orbital AI data-centre satellites by 2040. What the approval does — and does not — mean for Earth observation."
+    }
+  },
   "ai-facts": {
     "zh-hk": {
       "title": "KANTAO 官方事實 | KANTAO",

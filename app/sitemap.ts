@@ -28,6 +28,7 @@ const PATHS = [
   "/resources/strix-14-night-owls-never-sleep",
   "/resources/yaogan-49-01-remote-sensing-group",
   "/resources/adaspace-in-orbit-ai-training",
+  "/resources/fcc-starmind-million-ai-satellites",
   "/ai-facts",
   "/contact",
   "/card/eason-lian",
@@ -41,7 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const path of PATHS) {
       entries.push({
         url: `${BASE_URL}/${locale}${path}`,
-        lastModified: new Date("2026-11-28"),
+        lastModified: new Date("2026-11-29"),
       });
     }
   }

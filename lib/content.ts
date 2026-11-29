@@ -1638,6 +1638,162 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
       "questions": []
     }
   },
+  "resources/fcc-starmind-million-ai-satellites": {
+    "zh-hk": {
+      "category": "觀點",
+      "title": "百萬顆衛星的數據中心：FCC 批准 Starmind 到底批了什麼",
+      "intro": "11 月 25 日，美國聯邦通信委員會（FCC）批准 SpaceX 部署最多一百萬顆衛星，在軌道上組成數據中心。這個計劃名為 Starmind，FCC 太空事務局的批文是美國同類授權的第一例，規模也是有史以來最大的衛星星座——比現有紀錄大了一個數量級。",
+      "date": "2026-11-29",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "買賣或使用對地觀測數據的團隊。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，內容根據截至 2026 年 11 月 29 日的公開公告與報道整理，不構成投資、法律或技術建議。星座計劃、能力與部署時間表以相關方公布為準，並可能變更。",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "實際批了什麼",
+          "kind": "p",
+          "text": "FCC 主席 Brendan Carr 在社交平台稱這是「歷史性第一次」。馬斯克回應說，這項批准「將成為美國與全世界的巨大資產」。天文學界的反應正好相反：美國天文學會表示失望，警告如此規模的星座可能從根本上改變夜空的面貌。一百萬這個數字是真的。但真正決定生意的，是批文裡的細則。SpaceX 在 2026 年 1 月 30 日提交申請，原本希望運行到 2,000 公里高空。FCC 只批准了一部分：最多一百萬顆軌道算力模組，分佈在 500 至 1,002 公里的六個軌道層，遠低於申請的高度。授權範圍也比新聞標題窄。批文只涵蓋衛星的備用 Ka 頻段無線電鏈路；FCC 只接受了 600 公里以下衛星的軌道碎片處理方案，600 公里以上的衛星在提交最終碎片計劃並獲修改批准之前，一顆都不能飛。SpaceX 還曾要求豁免，讓 600 公里以上的衛星在壽命結束後留在所謂的「墳場軌道」，而不必返回大氣層燒毀——這項豁免沒有獲批。授權期為首顆合規衛星獲認證投入運作起計 15 年，並附有硬性部署期限：SpaceX 必須在 2033 年 11 月 25 日前讓至少一顆 Starmind 衛星在軌運作，2035 年 11 月前達到十萬顆（即星座的十分之一），2038 年 11 月前達到五十萬顆，2040 年 11 月前完成一百萬顆。錯過任何一個期限，牌照即告作廢。FCC 同時豁免了通常要求的履約保證金。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "為什麼把數據中心放到太空",
+          "kind": "p",
+          "text": "SpaceX 的理由是能源與規模。AI 算力需求的增長速度，已經超過電網與土地能夠配合的速度，而軌道上的衛星擁有永不需接駁電網的陽光電源。FCC 在聲明中也以同樣的邏輯定調：這項批准是為應對美國 AI 算力快速增長的需求。SpaceX 自己反而比監管機構謹慎。在籌備首次公開招股的文件中，公司形容軌道數據中心依賴未經驗證的技術，並警告最終可能不具商業可行性。公司向投資者表示，目標最早在 2028 年開始部署軌道 AI 算力衛星——比牌照要求的第一顆衛星期限早了五年。正是這個野心與義務之間的落差，才是理解這項批准的正確角度。2033 年前飛一顆衛星只是形式；2035 年前飛十萬顆，完全是另一回事。",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "規模對照",
+          "kind": "p",
+          "text": "目前在軌運作的衛星大約有一萬六千顆。Starmind 如果建成，將是現有總數的約六十倍，也是 SpaceX 繼 Starlink 之後的第二個巨型星座。天文學家的反對不只關於亮度：他們還提到無線電波干擾精密儀器、軌道算力設備產生的熱量，以及反覆發射與再入大氣層造成的污染。據報道，亞馬遜也曾要求 FCC 否決這項申請。這些反對意見不是一紙牌照可以解決的。它們是星座日後必須面對的營運條件，將左右每一個後續決定——頻譜協調、碎片規則，以及與其他營運商共享同一軌道空間的條款。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "對地球觀測意味著什麼",
+          "kind": "p",
+          "text": "Starmind 沒有相機。它是算力星座，不是成像星座，批文也沒有帶來任何新的地球觀測服務。但這是短短一週內第二個重要信號，顯示行業的重心正從「拍攝影像」轉向「在數據產生之處處理數據」。第一個信號是本欄兩天前報道的內容：Adaspace 在 Libra 衛星上完成了大語言模型的在軌訓練。Starmind 是同一命題、不同規模的版本——如果算力搬上軌道，衛星傳回地面的可以是一個結果，而不是一張原始影像，災害應對、保險定損與基建監測所受的下傳瓶頸便開始鬆動。對地球觀測營運商而言，還有一個不太舒服的另一面。一百萬顆新增衛星進入低地球軌道，意味著更多避撞機動、更多頻譜協調，以及更多明亮物體穿過光學感測器的視野。Starmind 想要的軌道空間，正是地球觀測星座已經在用的軌道空間。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "三點提醒",
+          "kind": "p",
+          "text": "第一，授權不等於部署。這張牌照更像一張預留證，而非建造許可：沒有保證金、第一個期限在七年之後，申請人自己也承認技術未經驗證。第二，關係重大的高軌道高度與碎片問題只是押後處理，並未解決。第三，商業模式在任何規模上都未經驗證——發射、供電與冷卻一百萬顆算力衛星的成本沒有先例，軌道算力的付費客戶目前一個也沒有。",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "香港視角",
+          "kind": "p",
+          "text": "對香港讀者來說，Starmind 的消息出現在 Adaspace 在香港交易所主板上市（06935.HK）之後僅兩星期，後者自稱首家上市太空 AI 公司。軌道算力如今有了兩個支點：一家已上市的中國營運商，展示了在軌模型訓練；一家持有百萬衛星牌照的美國營運商，展示了規模的野心。兩者目前都是關於未來的宣示，而非當下的收入——兩者之間的差距，將由同一組證據來評判：在軌運作的衛星、具名的客戶，以及能夠收費的服務。接下來值得留意的是 600 公里以上軌道層的碎片計劃文件、首批 Starmind 硬件，以及 SpaceX 2028 年開始部署的目標能否守住。一張一百萬顆衛星的牌照是起點，不是交付時間表。",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "KANTAO",
+          "kind": "p",
+          "text": "KANTAO 自香港提供標準化衛星影像、時間序列地球觀測數據集及 API 服務。我們的 Satellite AI 訂閱服務（Asset Monitor）正在籌備中，現正招募試點合作夥伴——一如既往，先試點：先在小範圍確認證據，再擴大規模。",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "資料來源",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040, NASASpaceflight, 2026 年 11 月 26 日：https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
+            "FCC Approves SpaceX's Plan to Deploy 1 Million Satellites to Orbit, Gizmodo, 2026 年 11 月 25 日：https://gizmodo.com/feds-approve-spacexs-ai-data-center-satellites-all-1-million-of-them-2000845526",
+            "FCC Clears 1 Million Starmind Satellites, Technology.org, 2026 年 11 月 26 日：https://www.technology.org/2026/11/26/fcc-conditional-approval-spacex-starmind-orbital-data-centers/",
+            "SpaceX gets FCC approval for 1 million satellites for AI data centres in space, The Hindu BusinessLine, 2026 年 11 月 26 日：https://www.thehindubusinessline.com/news/science/1-million-satellites-in-space-fcc-clears-spacex-plan-for-orbital-ai-data-centres/article71745020.ece",
+            "Elon Musk Gets FCC Approval for 1 Million AI Satellites to Power Data Centers in Space, Northeast Live, 2026 年 11 月 28 日：https://northeastlivetv.com/international/elon-musk-gets-fcc-approval-for-1-million-ai-satellites-to-power-data-centers-in-space/"
+          ]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    },
+    "en": {
+      "category": "Perspective",
+      "title": "The Million-Satellite Data Centre: What the FCC's Starmind Approval Really Does",
+      "intro": "On 25 November, the Federal Communications Commission authorised SpaceX to deploy up to one million satellites designed to work as data centres in orbit. The project is called Starmind, and the FCC's Space Bureau order — the first authorisation of its kind in the United States — makes it the largest satellite constellation ever licensed, by an order of magnitude.",
+      "date": "2026-11-29",
+      "readTime": "5 min read",
+      "audienceLabel": "Audience",
+      "audience": "Teams that buy, sell or build on Earth observation data.",
+      "boundaryLabel": "Disclaimer",
+      "boundary": "This article is for general information only. It summarises public announcements and reporting as of 29 November 2026 and does not constitute investment, legal or technical advice. Constellation plans, capabilities and deployment schedules are as announced by the parties involved and may change.",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "What was actually approved",
+          "kind": "p",
+          "text": "FCC Chairman Brendan Carr called the decision \"a historic first\" in a post on X. Elon Musk replied that the approval \"will be a great asset to America and the world.\" The reaction from astronomers was the opposite: the American Astronomical Society said it was disappointed, warning that a constellation of this scale could fundamentally alter the night sky. The headline number is real. The fine print is where the business sits. SpaceX filed the Starmind application on 30 January 2026, asking to operate as high as 2,000 kilometres. The FCC granted the application in part. The authorisation covers up to one million orbital compute modules in six shells between 500 and 1,002 kilometres — well short of the altitude SpaceX requested. It is also narrower than the announcement suggests. The grant covers only the satellites' backup Ka-band radio links, and the FCC accepted SpaceX's orbital-debris plan only for satellites below 600 kilometres. Nothing may fly above 600 kilometres until SpaceX files a modification with a final debris plan. The company had also sought a waiver to move end-of-life satellites above 600 kilometres into graveyard orbits rather than bringing them down to burn up in the atmosphere; that waiver was not granted. The authorisation runs for 15 years from the day SpaceX certifies its first compliant satellite is working in orbit, and it comes with hard deployment deadlines. SpaceX must have at least one operational Starmind satellite on station by 25 November 2033, 100,000 — a tenth of the constellation — by November 2035, half a million by November 2038, and the full million by November 2040. Missing any milestone voids the licence. The FCC waived the surety bond that normally backs such commitments.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "Why put data centres in orbit",
+          "kind": "p",
+          "text": "The case SpaceX has made is about energy and scale. Demand for AI computing is growing faster than the power grid and the land available to serve it, and a satellite in sunlight has a power source that never needs a grid connection. The FCC's own statement framed the approval as a step toward meeting rapidly growing demand for AI computing in the United States. SpaceX itself is more cautious than its regulator. In a filing ahead of its planned initial public offering, the company described orbital data centres as depending on unproven technologies and warned they may not ultimately become commercially viable. The company has told investors it aims to begin deploying orbital AI computing satellites as early as 2028 — five years before the licence's first deadline requires a single working satellite. That gap between ambition and obligation is the right way to read the approval. One satellite by 2033 is a formality. One hundred thousand by 2035 is not.",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "The scale, in context",
+          "kind": "p",
+          "text": "There are roughly 16,000 operational satellites in orbit today. Starmind at full size would be about sixty times that number, and it would be the second mega-constellation in SpaceX's fleet after Starlink. Astronomers' objections are not only about brightness: they cite radio emissions interfering with sensitive instruments, heat from orbital computing equipment, and atmospheric pollution from repeated launches and re-entries. Amazon was among the parties that asked the FCC to block the application. These are not objections a licence can settle. They are the conditions under which the constellation will have to operate, and they will shape every later decision — spectrum coordination, debris rules, and the terms on which other operators share the same orbits.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "What it means for Earth observation",
+          "kind": "p",
+          "text": "Starmind carries no cameras. It is a computing constellation, not an imaging one, and nothing in the approval creates a new Earth-observation service. But it is the second major signal in a week that the industry's centre of gravity is moving from capturing images to processing them where they are captured. This column covered the first signal two days ago: Adaspace's in-orbit training of a large language model on its Libra satellite. Starmind is the same thesis at a different scale — if computing moves into orbit, a satellite can send down a result instead of a raw image, and the downlink bottleneck that governs disaster response, insurance loss assessment and infrastructure monitoring begins to loosen. There is a second, less comfortable implication for Earth-observation operators. A million additional satellites in low Earth orbit means more collision-avoidance manoeuvres, more spectrum coordination, and more bright objects crossing the field of view of optical sensors. The same orbital real estate that Starmind wants for computing is the real estate Earth-observation constellations already occupy.",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "The caveats",
+          "kind": "p",
+          "text": "Three cautions apply. First, an authorisation is not a deployment. The licence is closer to a reservation than a permit to build: no bond, a first deadline seven years away, and a technology the applicant itself describes as unproven. Second, the altitude and debris questions that matter most for the constellation's upper shells are deferred, not decided. Third, the commercial case is untested at any scale — the cost of launching, powering and cooling a million computing satellites has no precedent, and the revenue model for orbital compute has no paying customers yet.",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "A Hong Kong read",
+          "kind": "p",
+          "text": "For Hong Kong readers, Starmind lands a fortnight after Adaspace listed on the Main Board of the Hong Kong Stock Exchange, describing itself as the first publicly listed space AI company. Orbital computing is now a story with two poles: a listed Chinese operator demonstrating in-orbit model training, and an American operator holding a licence for a million-satellite computing network. Both are claims about the future, not revenues in the present — and the gap between the two will be judged on the same evidence: working satellites, named customers, and services that bill. Watch the debris-plan filing for the shells above 600 kilometres, the first Starmind hardware, and whether SpaceX's 2028 deployment aim holds. A licence for a million satellites is a starting point, not a delivery schedule.",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "KANTAO",
+          "kind": "p",
+          "text": "KANTAO supplies standardised satellite imagery, time-series Earth observation datasets and API access from Hong Kong. Our Satellite AI subscription (Asset Monitor) is in preparation, and we are seeking pilot partners — pilot-first, as always: confirm the evidence on a small area, then scale.",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040, NASASpaceflight, 26 November 2026: https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
+            "FCC Approves SpaceX's Plan to Deploy 1 Million Satellites to Orbit, Gizmodo, 25 November 2026: https://gizmodo.com/feds-approve-spacexs-ai-data-center-satellites-all-1-million-of-them-2000845526",
+            "FCC Clears 1 Million Starmind Satellites, Technology.org, 26 November 2026: https://www.technology.org/2026/11/26/fcc-conditional-approval-spacex-starmind-orbital-data-centers/",
+            "SpaceX gets FCC approval for 1 million satellites for AI data centres in space, The Hindu BusinessLine, 26 November 2026: https://www.thehindubusinessline.com/news/science/1-million-satellites-in-space-fcc-clears-spacex-plan-for-orbital-ai-data-centres/article71745020.ece",
+            "Elon Musk Gets FCC Approval for 1 Million AI Satellites to Power Data Centers in Space, Northeast Live, 28 November 2026: https://northeastlivetv.com/international/elon-musk-gets-fcc-approval-for-1-million-ai-satellites-to-power-data-centers-in-space/"
+          ]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    }
+  },
   "resources/adaspace-in-orbit-ai-training": {
     "zh-hk": {
       "category": "觀點",
@@ -2902,6 +3058,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-11-29",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "百萬顆衛星的數據中心：FCC 批准 Starmind 到底批了什麼",
+        "desc": "11 月 25 日，美國聯邦通信委員會（FCC）批准 SpaceX 部署最多一百萬顆衛星，在軌道上組成數據中心。這個計劃名為 Starmind，FCC 太空事務局的批文是美國同類授權的第一例，規模也是有史以來最大的衛星星座——比現有紀錄大了一個數量級。",
+        "href": "resources/fcc-starmind-million-ai-satellites"
+      },
+      {
+        "type": "觀點",
         "date": "2026-11-28",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -2997,6 +3162,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-11-29",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "The Million-Satellite Data Centre: What the FCC's Starmind Approval Really Does",
+        "desc": "On 25 November, the Federal Communications Commission authorised SpaceX to deploy up to one million satellites designed to work as data centres in orbit. The project is called Starmind, and the FCC's Space Bureau order — the first authorisation of its kind in the United States — makes it the largest satellite constellation ever licensed, by an order of magnitude.",
+        "href": "resources/fcc-starmind-million-ai-satellites"
+      },
       {
         "type": "Perspective",
         "date": "2026-11-28",
