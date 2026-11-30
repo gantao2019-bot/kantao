@@ -45,8 +45,12 @@ export default async function HomePage({
         </p>
         <figure className="hero-figure">
           <Image
-            src="/images/earth-intelligence.png"
-            alt={t.imageCaption}
+            src="/images/earth-intelligence.jpg"
+            alt={
+              loc === "zh-hk"
+                ? "夜間地球影像：東亞城市燈光與衛星數據圖層示意"
+                : "Night-time Earth imagery over East Asia with illustrative satellite data layers"
+            }
             width={1821}
             height={864}
             priority

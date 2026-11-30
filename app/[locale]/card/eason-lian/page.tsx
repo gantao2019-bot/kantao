@@ -12,7 +12,10 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  return metaFor("card/eason-lian", locale);
+  return {
+    ...metaFor("card/eason-lian", locale),
+    robots: { index: false, follow: true },
+  };
 }
 
 export default async function CardPage({
@@ -36,7 +39,7 @@ export default async function CardPage({
       <section className="hero">
         <figure className="hero-figure">
           <Image
-            src="/images/earth-intelligence.png"
+            src="/images/earth-intelligence.jpg"
             alt={t.companyName}
             width={1821}
             height={864}

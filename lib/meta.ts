@@ -11,8 +11,34 @@ export function toLocale(locale: string): Locale {
 
 /** Per-page metadata for a route key (see pageMeta). */
 export function metaFor(route: string, locale: string): Metadata {
-  const m = pageMeta[route][toLocale(locale)];
-  return { title: m.title, description: m.description };
+  const loc = toLocale(locale);
+  const m = pageMeta[route][loc];
+  const url = route ? `${SITE_URL}/${loc}/${route}` : `${SITE_URL}/${loc}`;
+  const zhUrl = route ? `${SITE_URL}/zh-hk/${route}` : `${SITE_URL}/zh-hk`;
+  const enUrl = route ? `${SITE_URL}/en/${route}` : `${SITE_URL}/en`;
+  return {
+    title: m.title,
+    description: m.description,
+    alternates: {
+      canonical: url,
+      languages: { "zh-HK": zhUrl, en: enUrl },
+    },
+    openGraph: {
+      title: m.title,
+      description: m.description,
+      url,
+      siteName: "KANTAO",
+      locale: loc === "zh-hk" ? "zh_HK" : "en_US",
+      type: "website",
+      images: [{ url: "/og.jpg", width: 1200, height: 630 }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: m.title,
+      description: m.description,
+      images: ["/og.jpg"],
+    },
+  };
 }
 
 // Page titles and meta descriptions transcribed from the live site fetch.

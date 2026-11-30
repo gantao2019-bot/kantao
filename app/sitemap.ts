@@ -32,10 +32,20 @@ const PATHS = [
   "/resources/long-march-6c-sar-orbital-cloud",
   "/ai-facts",
   "/contact",
-  "/card/eason-lian",
   "/privacy",
   "/terms",
 ] as const;
+
+/** Per-path lastModified. Daily articles use their publish date from
+ *  lib/content.ts; everything else keeps the 2026-11-29 rebuild date. */
+const LAST_MODIFIED: Record<string, string> = {
+  "/resources/agentic-ai-in-orbit": "2026-11-26",
+  "/resources/strix-14-night-owls-never-sleep": "2026-11-26",
+  "/resources/yaogan-49-01-remote-sensing-group": "2026-11-27",
+  "/resources/adaspace-in-orbit-ai-training": "2026-11-28",
+  "/resources/fcc-starmind-million-ai-satellites": "2026-11-29",
+  "/resources/long-march-6c-sar-orbital-cloud": "2026-11-30",
+};
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [];
@@ -43,7 +53,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const path of PATHS) {
       entries.push({
         url: `${BASE_URL}/${locale}${path}`,
-        lastModified: new Date("2026-11-29"),
+        lastModified: new Date(LAST_MODIFIED[path] ?? "2026-11-29"),
       });
     }
   }
