@@ -63,6 +63,23 @@ export default function SiteHeader({ locale }: { locale: Locale }) {
             priority
           />
         </Link>
+        <nav aria-label="Main" className={open ? "open" : ""} onClick={() => setOpen(false)}>
+          {t.map((item) => (
+            <Link key={item.href} href={`/${locale}${item.href}`}>
+              {item.label}
+            </Link>
+          ))}
+        </nav>
+        <Link
+          href={otherPath}
+          className="lang-toggle"
+          hrefLang={otherLocale === "zh-hk" ? "zh-HK" : "en"}
+          aria-label={
+            locale === "zh-hk" ? "切換至英文" : "Switch to Traditional Chinese"
+          }
+        >
+          {locale === "zh-hk" ? "EN" : "繁中"}
+        </Link>
         <button
           type="button"
           className={`menu-toggle${open ? " open" : ""}`}
@@ -74,29 +91,6 @@ export default function SiteHeader({ locale }: { locale: Locale }) {
           <span />
           <span />
         </button>
-        <nav aria-label="Main" className={open ? "open" : ""} onClick={() => setOpen(false)}>
-          {t.map((item) => (
-            <Link key={item.href} href={`/${locale}${item.href}`}>
-              {item.label}
-            </Link>
-          ))}
-          <span className="lang-switcher">
-            <Link
-              href={`/${locale}${rest}`}
-              className={locale === "zh-hk" ? "active" : ""}
-              hrefLang="zh-HK"
-            >
-              繁中
-            </Link>
-            <Link
-              href={otherPath}
-              className={locale === "en" ? "active" : ""}
-              hrefLang="en"
-            >
-              EN
-            </Link>
-          </span>
-        </nav>
       </div>
     </header>
   );

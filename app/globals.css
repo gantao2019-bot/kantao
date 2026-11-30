@@ -151,8 +151,8 @@ section {
 .site-header .container {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
+  justify-content: flex-start;
+  gap: 1.5rem;
   padding-top: 1rem;
   padding-bottom: 1rem;
 }
@@ -162,6 +162,8 @@ section {
   letter-spacing: 0.08em;
   color: var(--text);
   font-size: 1.1rem;
+  margin-right: auto;
+  flex-shrink: 0;
 }
 
 .site-header nav {
@@ -180,22 +182,23 @@ section {
   color: var(--accent);
 }
 
-.lang-switcher {
-  display: flex;
-  gap: 0.25rem;
+/* Language toggle: one button in the header, always visible. */
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
   border: 1px solid var(--border);
   border-radius: 999px;
-  padding: 0.15rem 0.5rem;
-}
-
-.lang-switcher a {
-  color: var(--muted);
+  padding: 0.35rem 0.8rem;
+  color: var(--text);
   font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
-.lang-switcher a.active {
+.lang-toggle:hover {
   color: var(--accent);
-  font-weight: 700;
+  border-color: var(--accent);
 }
 
 /* Hamburger toggle: hidden on desktop, shown on small screens. */
@@ -238,12 +241,22 @@ section {
     flex-wrap: wrap;
   }
 
+  .site-header .brand {
+    order: 1;
+  }
+
+  .lang-toggle {
+    order: 2;
+  }
+
   .menu-toggle {
     display: flex;
+    order: 3;
   }
 
   .site-header nav {
     display: none;
+    order: 4;
     flex-basis: 100%;
     flex-direction: column;
     align-items: flex-start;
@@ -260,11 +273,6 @@ section {
     width: 100%;
     padding: 0.8rem 0;
     font-size: 1rem;
-  }
-
-  .site-header nav .lang-switcher {
-    margin-top: 0.75rem;
-    margin-bottom: 0.5rem;
   }
 }
 
