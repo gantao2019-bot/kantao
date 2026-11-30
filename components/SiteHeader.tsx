@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import type { Locale } from "../lib/content";
 
@@ -34,6 +35,21 @@ export default function SiteHeader({ locale }: { locale: Locale }) {
   const rest = pathname.replace(/^\/(zh-hk|en)/, "");
   const otherPath = `/${otherLocale}${rest}`;
   const t = NAV[locale];
+  const [open, setOpen] = useState(false);
+
+  // Close the mobile menu whenever the route changes.
+  useEffect(() => {
+    setOpen(false);
+  }, [pathname]);
+
+  const toggleLabel =
+    locale === "zh-hk"
+      ? open
+        ? "關閉選單"
+        : "開啟選單"
+      : open
+        ? "Close menu"
+        : "Open menu";
 
   return (
     <header className="site-header">
@@ -47,7 +63,18 @@ export default function SiteHeader({ locale }: { locale: Locale }) {
             priority
           />
         </Link>
-        <nav aria-label="Main">
+        <button
+          type="button"
+          className={`menu-toggle${open ? " open" : ""}`}
+          aria-expanded={open}
+          aria-label={toggleLabel}
+          onClick={() => setOpen(!open)}
+        >
+          <span />
+          <span />
+          <span />
+        </button>
+        <nav aria-label="Main" className={open ? "open" : ""} onClick={() => setOpen(false)}>
           {t.map((item) => (
             <Link key={item.href} href={`/${locale}${item.href}`}>
               {item.label}
