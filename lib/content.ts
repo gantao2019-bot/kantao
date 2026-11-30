@@ -1638,6 +1638,160 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
       "questions": []
     }
   },
+  "resources/long-march-6c-sar-orbital-cloud": {
+    "zh-hk": {
+      "category": "觀點",
+      "title": "雷達上天，雲端跟上：一箭四星的啟示",
+      "intro": "2026 年 11 月 29 日星期日，長征六號丙運載火箭於北京時間 11 時 53 分從太原衛星發射中心升空，一箭四星全部進入預定軌道，新華社稱任務取得圓滿成功。這是長征六號丙的第三次飛行，也是太原中心新工位的首次發射；長征系列火箭的飛行次數來到第 683 次。",
+      "date": "2026-11-30",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "買賣或使用對地觀測數據的團隊。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至 2026 年 11 月 30 日的公開公告及報道，不構成投資、法律或技術建議。星座計劃、性能及部署時間表以相關方公布為準，並可能變更。",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "升空的是什麼",
+          "kind": "p",
+          "text": "數字之外，真正值得留意的是這四顆衛星的組合：兩顆是雷達遙感衛星，另外兩顆是驗證「天基雲」的試驗衛星。一枚火箭，同時載上了對地觀測價值鏈的兩端——負責採集數據的傳感器，和負責把數據變成可用結果的算力。第一對是中科 12 號、13 號衛星（另有報道稱 AIRSAT 12、13），由銀河航天為中科衛星研製，屬於 X 波段合成孔徑雷達（SAR）衛星。第二對是天機雲 01、02 星，來自中國科學院，任務是驗證天基雲技術。據 China in Space 的介紹，它們將測試如何在多顆衛星之間建立軌道雲端信息服務。新華社沒有公布四顆衛星的任何技術參數，也沒有載荷質量、軌道參數或合同金額。Flight Atlas 與 China in Space 均指目的地為太陽同步軌道——每天在相近的地方時經過同一地點，是對地觀測的標準選擇——但新華社只說衛星進入了預定軌道。雷達這一對的公開信息較多，但來源是製造商而非發射機構。銀河航天稱，這兩顆衛星具備整星亞米級成像能力，並可通過重複軌道干涉測量，實現毫米級的地表形變監測。這是廠商的說法，尚未有獨立驗證，應當這樣理解。不過方向很清楚：曾經只有少數政府系統才具備的雷達分辨率，如今已由商業製造商成對生產、成對發射。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "為什麼是雷達，為什麼是現在",
+          "kind": "p",
+          "text": "雷達的價值在於它能在光學衛星失效的時候工作。SAR 主動發射微波、接收回波，夜間能成像，雲層也能穿透——而水災、颱風、山泥傾瀉造成破壞的時刻，正是光學衛星只看到雲的時候。這一點與 KANTAO 服務的市場直接相關。報道提及的應用方向——國土資源調查、農作物估產、防災減災、水利建設、城市規劃——正是保險、銀行與基建業主採購雷達數據的場景。其中最具商業意義的是形變監測：同一地點反覆成像、干涉比對，可以在肉眼察覺之前，發現水壩、斜坡、填海海岸線或高層建築地基的毫米級沉降或位移。這是一種安靜而緩慢的早期預警，也是衛星數據從「一張圖」變成「一份證據」的關鍵。值得注意的是發射密度：11 月 26 日遙感四十九號、27 日遙感五十號 04 星、29 日這一對——一周之內三批與雷達相關的任務。單顆衛星的能力固然重要，但發射節奏本身就是新聞：雷達容量增加的速度，已經快過分析它的市場。",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "另一對：雲端，上了軌道",
+          "kind": "p",
+          "text": "天機雲衛星是這次任務中更具試驗性、也更能說明行業方向的一半。它們是驗證星：任務是測試信息服務能否在軌道上運行、能否在多顆衛星之間共享，而不是把原始數據傳回地面再處理。邏輯與本專欄本月追蹤的脈絡一致。Adaspace 在「天秤座」衛星上完成了大模型的在軌訓練；美國聯邦通信委員會批准了 SpaceX 的 Starmind 軌道數據中心星座；如今中國科學院的試驗在測試分佈於多顆衛星的雲服務。三個不同的主體、三種不同的架構，共享同一個判斷：算力正在向傳感器靠攏，因為對地觀測的瓶頸早已不是拍攝影像，而是夠快地從影像中得出可以行動的答案。但成熟度有明顯差別。Adaspace 已經公布了中國信通院的第三方在軌測試結果；Starmind 手握附帶硬性部署期限的許可；天機雲則是一次驗證任務——新華社沒有說明試驗如何進行、預期達到什麼目標。它是一次測試，不是服務，應當如實報道。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "組合本身才是重點",
+          "kind": "p",
+          "text": "這次發射真正值得注意的，不是任何一對衛星本身，而是它們同乘一枚火箭。過去十年，行業一直把兩個問題分開處理：更好的傳感器是一回事，更好的處理是另一回事，分屬不同的計劃、不同的時間表，往往分屬不同的國家。這一次，兩者上了同一枚火箭、同一天、進入同一類軌道。這是一個小的後勤事實，背後是一個大的含義。如果雷達成像與軌道算力同步發展，交付給客戶的產品就會改變：不再是採集數小時後才送達的原始雷達影像，而是在衛星仍在頭頂時就送達的處理結果——一張形變圖、一個水浸範圍、一則變化警報。制約災害應對、保險定損與基建監測的下傳瓶頸，將從兩端同時鬆動。它也改變了客戶的樣貌。原始 SAR 影像需要專業人員解讀；形變警報只需要一個願意據此行動的決策者。分析離衛星越近，數據的市場就越寬——從遙感團隊，擴展到從未打開過影像文件的風險經理、核保人員與工程師。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "三點提醒",
+          "kind": "p",
+          "text": "第一，中科 12、13 號的雷達性能引述自製造商，未有獨立驗證發表，新華社的報道也未載任何參數。亞米級分辨率與毫米級形變監測對現代 X 波段 SAR 而言是合理的水平，但這對衛星尚未證明。第二，天機雲是沒有公布成功標準的試驗。軌道雲服務面對的約束，與至今所有在軌算力項目相同——電力、散熱、輻射。驗證任務的本義是查明這些約束能否被管理，而不是證明已經被克服。第三，容量不等於需求。一周四顆雷達衛星，加上全球本已快速增長的 SAR 星座，意味著雷達影像的供應還會繼續上升。稀缺的資源不再是影像本身，而是把影像變成決策的分析人員、算法與工作流程——而這正是天機雲試驗試圖填補、而行業尚未填補的缺口。",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "香港視角",
+          "kind": "p",
+          "text": "對香港讀者而言，這次發射發生在軌道算力形成中美兩極的一周：Adaspace 在主板上市後展示在軌模型訓練，FCC 向百萬顆衛星的美國算力星座發出許可。這次任務補上了第三個元素——一家國家科研機構測試分佈式軌道雲服務，與商業製造商的雷達衛星同批升空。對香港保險、銀行與基建行業來說，實際的信號更窄、也更實用：覆蓋大灣區及周邊地區的全天候雷達數據正在增加，而數據的處理正在向衛星靠攏。先受益的公司，不會是購買最多影像的公司，而是早已清楚自己需要監測哪些資產——一個斜坡、一座水壩、一條海岸線、一個物業組合——並在數據到來時已有工作流程承接的公司。接下來值得觀察的，是中科 12、13 號的首批影像、天機雲試驗是否公布結果，以及銀河航天所稱的形變監測性能能否在真實場地上得到驗證。發射是一個開始，不是一種能力。",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "KANTAO",
+          "kind": "p",
+          "text": "KANTAO 從香港提供標準化衛星影像、時序對地觀測數據集及 API 接入。我們的衛星 AI 訂閱服務（Asset Monitor）正在籌備中，現正尋找試點合作夥伴——一如既往，先試點：先在小範圍確認證據，再擴大規模。",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "資料來源",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "China Launches Four Satellites on Long March-6C Rocket From Taiyuan, Eurasia Business News, 2026 年 11 月 30 日：https://eurasiabusinessnews.com/2026/11/30/china-launches-four-satellites-on-long-march-6c-rocket-from-taiyuan/",
+            "Two Intelligent Synthetic Aperture Radar Satellites from China's GalaxySpace Successfully Enter Orbit, Wedoany, 2026 年 11 月 30 日：https://en.wedoany.com/shortnews/529154.html",
+            "China launches new remote sensing satellite (Yaogan-50 04), People's Daily Online, 2026 年 11 月 28 日：https://en.people.cn/n3/2026/1128/c90000-20524134.html",
+            "Two launches this morning, from China and SpaceX, Behind The Black, 2026 年 11 月 29 日：https://behindtheblack.com/2026/11/"
+          ]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    },
+    "en": {
+      "category": "Perspective",
+      "title": "Radar Meets the Cloud: Four Satellites, One Launch",
+      "intro": "On Sunday 29 November, a Long March-6C rocket lifted off from the Taiyuan Satellite Launch Center at 11:53 Beijing time carrying four satellites. Xinhua called the mission a complete success. It was the third flight of the Long March-6C, the first from a new pad at Taiyuan, and the 683rd flight of the Long March series.",
+      "date": "2026-11-30",
+      "readTime": "5 min read",
+      "audienceLabel": "Audience",
+      "audience": "Teams that buy, sell or build on Earth observation data.",
+      "boundaryLabel": "Disclaimer",
+      "boundary": "This article is for general information only. It summarises public announcements and reporting as of 30 November 2026 and does not constitute investment, legal or technical advice. Constellation plans, capabilities and deployment schedules are as announced by the parties involved and may change.",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "What flew",
+          "kind": "p",
+          "text": "The manifest is what makes this launch worth a closer look. Two of the four satellites are radar imaging spacecraft. The other two are an experiment in running cloud services in orbit. One rocket carried both halves of the Earth-observation value chain: the sensor that captures the data, and the computing that turns it into something usable. The first pair, Zhongke 12 and 13 — also reported as AIRSAT 12 and 13 — are X-band synthetic aperture radar (SAR) satellites built by GalaxySpace for Zhongke Satellite. The second pair, Tianjiyun-01 and Tianjiyun-02, come from the Chinese Academy of Sciences and are described as space-based cloud technology verification satellites. According to China in Space, they will test how to set up cloud-based information services in orbit across several spacecraft. Xinhua published no technical specifications for any of the four satellites, and no payload mass, orbit parameters or contract value. Flight Atlas and China in Space list the destination as sun-synchronous orbit — the standard choice for Earth observation, passing over a given location at roughly the same local solar time each day — but Xinhua itself said only that the satellites entered their planned orbits. The reporting around the radar pair is more specific, and it comes from the manufacturer rather than the launch agency. GalaxySpace describes the two satellites as capable of sub-metre-class imaging across the satellite, with repeat-orbit interferometry enabling millimetre-level monitoring of ground deformation. Those are the manufacturer's figures, not independently verified specifications, and they should be read that way. But the direction of travel is clear enough: radar resolution that was once the preserve of a handful of government systems is now being built by commercial manufacturers and flown in pairs.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "Why radar, and why now",
+          "kind": "p",
+          "text": "Radar is the part of Earth observation that works when optical satellites cannot. A SAR satellite transmits microwaves and reads the echoes, so it images at night and through cloud — the exact conditions under which floods, typhoons and landslides do their damage, and under which an optical satellite sees nothing but weather. That matters in the markets KANTAO serves. The reported applications for this pair — land and resource surveys, crop yield estimation, disaster prevention and mitigation, water conservancy and urban planning — are the same use cases that drive demand for radar data from insurers, banks and infrastructure owners. The most commercially interesting capability is the deformation monitoring: repeat passes over the same ground, compared interferometrically, can reveal millimetre-scale subsidence or movement in a dam, a slope, a reclaimed coastline or a high-rise foundation before it becomes visible to the eye. It is a slow, quiet form of early warning, and it is the kind of measurement that turns satellite data from a picture into evidence. China has now launched three radar-relevant missions in the space of a week: the Yaogan-49 group on 26 November, Yaogan-50 04 on 27 November, and this pair on 29 November. The cadence is the story as much as any single satellite. Radar capacity is being added faster than the market for analysing it.",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "The second pair: cloud computing, in orbit",
+          "kind": "p",
+          "text": "The Tianjiyun satellites are the more speculative half of the mission, and the more interesting one for the industry's direction. They are verification satellites: their job is to test whether information services can be run in orbit, shared across several spacecraft, rather than simply beaming raw data to the ground for processing. The logic is the same one this column has followed all month. Adaspace trained a large language model in orbit on its Libra satellite. The FCC authorised SpaceX's Starmind orbital data-centre constellation. Now a Chinese Academy of Sciences experiment is testing cloud services distributed across satellites. Three different actors, three different architectures, one shared thesis: computing is moving closer to the sensor, because the bottleneck in Earth observation is no longer capturing images — it is getting answers out of them fast enough to act on. There is an important difference in maturity. Adaspace has published third-party test results from CAICT. Starmind holds a licence with hard deployment deadlines. Tianjiyun is a verification mission: Xinhua gave no details on how the experiment will run or what it is expected to achieve. It is a test, not a service, and it should be reported as one.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "The pairing is the point",
+          "kind": "p",
+          "text": "What makes this launch notable is not either pair on its own. It is that a single rocket carried both. The industry has spent a decade separating the two problems — better sensors on one side, better processing on the other — and launching them on different schedules, from different programmes, often from different countries. This mission put them on the same vehicle, on the same day, into the same orbit regime. That is a small logistical fact with a large implication. If radar data and orbital computing are developed together, the product that reaches the customer changes: instead of a raw radar scene delivered hours after acquisition, a processed result — a deformation map, a flood extent, a change alert — delivered while the satellite is still overhead. The downlink bottleneck that governs disaster response, insurance loss assessment and infrastructure monitoring begins to loosen from both ends at once. It also changes who the customer is. A raw SAR image needs a specialist to read it. A deformation alert needs only a decision-maker willing to act on it. Every step that moves analysis closer to the satellite widens the market for the data — from remote-sensing teams to risk managers, underwriters and engineers who have never opened an image file.",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "The caveats",
+          "kind": "p",
+          "text": "Three cautions apply. First, the radar capabilities quoted for Zhongke 12 and 13 are the manufacturer's claims. No independent verification has been published, and Xinhua's own account carried no specifications at all. Sub-metre resolution and millimetre-level deformation monitoring are plausible for modern X-band SAR; they are not yet demonstrated by this pair. Second, Tianjiyun is an experiment with no published success criteria. Orbital cloud services face the same constraints that have limited every in-orbit computing project so far — power, heat dissipation and radiation — and a verification mission is, by definition, a way of finding out whether those constraints can be managed, not proof that they have been. Third, capacity is not demand. Four radar satellites in a week, added to a global SAR fleet that is already growing fast, means the supply of radar imagery will keep rising. The scarce resource is no longer the image. It is the analyst, the algorithm and the workflow that turn an image into a decision — which is exactly the gap the Tianjiyun experiment is trying to close, and the gap the industry has not yet closed.",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "A Hong Kong read",
+          "kind": "p",
+          "text": "For Hong Kong readers, the launch lands in a week when orbital computing has become a story with Chinese and American poles: Adaspace demonstrating in-orbit model training after its Main Board listing, and the FCC licensing a million-satellite American computing constellation. This mission adds a third element — a state research institute testing distributed cloud services in orbit, launched alongside commercial radar satellites on a commercial manufacturer's hardware. The practical signal for Hong Kong's insurance, banking and infrastructure sectors is narrower and more useful. All-weather radar coverage of the Greater Bay Area and the wider region is increasing, and the processing of that data is moving toward the satellite. The firms that benefit first will not be the ones that buy the most imagery. They will be the ones that already know which assets they need to watch — a slope, a dam, a coastline, a portfolio of properties — and have a workflow ready when the data arrives. Watch for first images from Zhongke 12 and 13, any published results from the Tianjiyun cloud experiment, and whether GalaxySpace's claimed deformation performance is demonstrated on a real site. A launch is a beginning, not a capability.",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "KANTAO",
+          "kind": "p",
+          "text": "KANTAO supplies standardised satellite imagery, time-series Earth observation datasets and API access from Hong Kong. Our Satellite AI subscription (Asset Monitor) is in preparation, and we are seeking pilot partners — pilot-first, as always: confirm the evidence on a small area, then scale.",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "China Launches Four Satellites on Long March-6C Rocket From Taiyuan, Eurasia Business News, 30 November 2026: https://eurasiabusinessnews.com/2026/11/30/china-launches-four-satellites-on-long-march-6c-rocket-from-taiyuan/",
+            "Two Intelligent Synthetic Aperture Radar Satellites from China's GalaxySpace Successfully Enter Orbit, Wedoany, 30 November 2026: https://en.wedoany.com/shortnews/529154.html",
+            "China launches new remote sensing satellite (Yaogan-50 04), People's Daily Online, 28 November 2026: https://en.people.cn/n3/2026/1128/c90000-20524134.html",
+            "Two launches this morning, from China and SpaceX, Behind The Black, 29 November 2026: https://behindtheblack.com/2026/11/"
+          ]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    }
+  },
   "resources/fcc-starmind-million-ai-satellites": {
     "zh-hk": {
       "category": "觀點",
@@ -3058,6 +3212,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-11-30",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "雷達上天，雲端跟上：一箭四星的啟示",
+        "desc": "2026 年 11 月 29 日星期日，長征六號丙運載火箭於北京時間 11 時 53 分從太原衛星發射中心升空，一箭四星全部進入預定軌道，新華社稱任務取得圓滿成功。這是長征六號丙的第三次飛行，也是太原中心新工位的首次發射；長征系列火箭的飛行次數來到第 683 次。",
+        "href": "resources/long-march-6c-sar-orbital-cloud"
+      },
+      {
+        "type": "觀點",
         "date": "2026-11-29",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -3162,6 +3325,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-11-30",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "Radar Meets the Cloud: Four Satellites, One Launch",
+        "desc": "On Sunday 29 November, a Long March-6C rocket lifted off from the Taiyuan Satellite Launch Center at 11:53 Beijing time carrying four satellites. Xinhua called the mission a complete success. It was the third flight of the Long March-6C, the first from a new pad at Taiyuan, and the 683rd flight of the Long March series.",
+        "href": "resources/long-march-6c-sar-orbital-cloud"
+      },
       {
         "type": "Perspective",
         "date": "2026-11-29",

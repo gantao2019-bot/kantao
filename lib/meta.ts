@@ -249,6 +249,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
       "description": "Adaspace (06935.HK) says CAICT tests confirm its Libra satellite trained Alibaba's Qwen3-32B in orbit. What that means for Earth-observation data buyers."
     }
   },
+  "resources/long-march-6c-sar-orbital-cloud": {
+    "zh-hk": {
+      "title": "雷達上天，雲端跟上：一箭四星的啟示 | KANTAO",
+      "description": "2026年11月29日，長征六號丙一箭四星：兩顆銀河航天X波段雷達衛星與兩顆天基雲驗證衛星同批升空。雷達成像與軌道算力，正在同一條軌道上匯合。"
+    },
+    "en": {
+      "title": "Radar Meets the Cloud: Four Satellites, One Launch | KANTAO",
+      "description": "A Long March-6C carried two GalaxySpace radar satellites and two orbital cloud test satellites on 29 November. What the pairing says about Earth observation."
+    }
+  },
   "resources/fcc-starmind-million-ai-satellites": {
     "zh-hk": {
       "title": "FCC 批准 SpaceX 百萬衛星太空數據中心 | KANTAO",

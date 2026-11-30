@@ -29,6 +29,7 @@ const PATHS = [
   "/resources/yaogan-49-01-remote-sensing-group",
   "/resources/adaspace-in-orbit-ai-training",
   "/resources/fcc-starmind-million-ai-satellites",
+  "/resources/long-march-6c-sar-orbital-cloud",
   "/ai-facts",
   "/contact",
   "/card/eason-lian",
