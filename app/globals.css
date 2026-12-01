@@ -26,10 +26,11 @@ body {
 body {
   background: var(--bg);
   color: var(--text);
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
-    "Microsoft JhengHei", "Noto Sans TC", Helvetica, Arial, sans-serif;
+  font-family: var(--font-inter), var(--font-noto-sans-tc), "PingFang TC",
+    "Microsoft JhengHei", sans-serif;
   font-size: 16px;
-  line-height: 1.7;
+  line-height: 1.85;
+  letter-spacing: 0.01em;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -65,28 +66,30 @@ a:hover {
 }
 
 h1 {
-  font-size: clamp(2.75rem, 4.6vw, 4.25rem);
-  line-height: 1.12;
-  letter-spacing: -0.015em;
+  font-size: clamp(2.5rem, 4.2vw, 4rem);
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  text-wrap: balance;
   margin: 0 0 1.5rem;
 }
 
 h2 {
-  font-size: clamp(1.75rem, 2.7vw, 2.5rem);
-  line-height: 1.25;
-  letter-spacing: -0.01em;
+  font-size: clamp(1.7rem, 2.5vw, 2.35rem);
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+  text-wrap: balance;
   margin: 0 0 1rem;
 }
 
 h3 {
   font-size: 1.15rem;
-  line-height: 1.4;
+  line-height: 1.45;
   margin: 0 0 0.5rem;
 }
 
 .lead {
   font-size: 1.2rem;
-  line-height: 1.75;
+  line-height: 1.85;
   color: var(--muted);
   margin: 0 0 1.75rem;
   max-width: 62ch;
@@ -112,6 +115,7 @@ section {
   border-radius: 999px;
   font-weight: 600;
   font-size: 0.95rem;
+  letter-spacing: 0.01em;
   border: 1px solid transparent;
   cursor: pointer;
   text-decoration: none;
@@ -225,6 +229,7 @@ section {
   color: var(--text);
   font-size: 0.85rem;
   font-weight: 600;
+  letter-spacing: 0.01em;
   white-space: nowrap;
   flex-shrink: 0;
 }
@@ -757,7 +762,7 @@ li {
 .section-intro {
   color: var(--muted);
   font-size: 1.1rem;
-  line-height: 1.8;
+  line-height: 1.85;
   margin: 0;
   max-width: 68ch;
 }

@@ -62,6 +62,11 @@ type HomeSections = {
   scenarioTyphoonTitle: string;
   scenarioEngTitle: string;
   scenarioLandslideTitle: string;
+  // Homepage-only trimmed scenario descriptions (lib/content.ts feeds the
+  // inner pages too, so the full descriptions stay there untouched).
+  scenarioTyphoonDesc: string;
+  scenarioEngDesc: string;
+  scenarioLandslideDesc: string;
   scenarioDemoLabel: string;
   scenarioSolutionLabel: string;
   scenariosAllLabel: string;
@@ -90,13 +95,12 @@ const homeSections: Record<"zh-hk" | "en", HomeSections> = {
   "zh-hk": {
     heroTitle: "不賣影像，賣可驗證的決策依據。",
     heroIntro:
-      "KANTAO 把衛星數據轉化為保險與銀行可以核查的決策依據——每一個結論都有影像與方法留痕，可核查、可追溯。KANTAO 是四象科技在中國大陸以外地區的海外授權合作伙伴。",
+      "KANTAO 是四象科技在中國大陸以外地區的海外授權合作伙伴，把衛星數據轉化為保險與銀行可核查、可追溯的決策依據。",
     heroPrimary: "申請 L0 評估",
     heroSecondary: "探索解決方案",
     trustEyebrow: "品牌信任 · 憑什麼可信",
     trustTitle: "授權、數據與交付，全部可以核查。",
-    trustIntro:
-      "先確認 KANTAO 是誰、憑什麼可信，再談合作。授權有書面依據，數據有來源，交付有方法留痕。",
+    trustIntro: "授權有書面依據，數據有來源，交付有方法留痕。",
     trustLeadBefore: "",
     trustLeadStrong: "授權合作方四象科技自有星座。",
     trustLeadAfter:
@@ -124,8 +128,7 @@ const homeSections: Record<"zh-hk" | "en", HomeSections> = {
     ],
     chainEyebrow: "產品鏈路 · 一級一級走",
     chainTitle: "先在小範圍確認證據質素，再擴大使用。",
-    chainIntro:
-      "客戶不會一步買到年訂閱。鏈路由評估到試點、再到訂閱與夥伴，每一級都有明確的下一步。",
+    chainIntro: "由評估到試點、再到訂閱與夥伴，每一級都有明確的下一步。",
     chain: [
       {
         tag: "L0 · 評估",
@@ -166,29 +169,31 @@ const homeSections: Record<"zh-hk" | "en", HomeSections> = {
     scenarioTyphoonTitle: "颱風災後快速定損試點",
     scenarioEngTitle: "北部都會區與大灣區工程監測",
     scenarioLandslideTitle: "山泥傾瀉風險底圖",
+    scenarioTyphoonDesc:
+      "災後多雲多雨窗口，SAR 影像輸出受災範圍、受影響標的清單與理賠優先級。",
+    scenarioEngDesc:
+      "光學進度追蹤加 SAR 形變監測，為銀行、工程險與承建商建立獨立證據鏈。",
+    scenarioLandslideDesc: "以形變與地形分析，識別滑坡與沉降風險。",
     scenarioDemoLabel: "查看示範案例 →",
     scenarioSolutionLabel: "查看應急與災害方案 →",
     scenariosAllLabel: "查看全部解決方案 →",
     resourcesEyebrow: "內容 · 觀點",
     resourcesTitle: "系統化內容，先建立認同。",
     resourcesIntro:
-      "客戶在見到銷售之前，已經先見過 KANTAO 的內容。需求產生之後，檢索到的系統化內容才能讓客戶產生認同——零散的文字換不來信任。",
+      "需求產生之後，檢索到的系統化內容才能建立認同——零散的文字換不來信任。",
     resourcesAllLabel: "查看全部資源 →",
     pilotEyebrow: "試點 · L1",
     pilotTitle: "申請一次付費試點。",
-    pilotText:
-      "付費試點示例周期 2 至 6 週，費用可抵扣正式合同；具體範圍與條款按任務評估並在合約中約定，並非保證 SLA。付費這一步本身就是篩選——先在小範圍確認證據質素，再擴大使用。",
+    pilotText: "示例周期 2 至 6 週，費用可抵扣，按任務評估。",
     pilotPrimary: "申請試點",
     pilotSecondary: "先申請 L0 評估",
     privateEyebrow: "私域 · 季度簡報",
     privateTitle: "加入郵件名單，收到季度簡報與閉門簡報邀請。",
-    privateIntro:
-      "內容與郵件帶來的每一個有效聯繫，都沉澱進我們自己的私域池，點對點可觸達，不依賴第三方媒體渠道。一個保險客戶的決策鏈有核保、理賠、風控、創新、數據多個崗位，池子裡要存的是這張關係網。",
+    privateIntro: "有效聯繫沉澱進我們自己的私域池，點對點可觸達，不依賴第三方媒體。",
     privateCardTitle: "KANTAO 季度簡報",
-    privateCardText:
-      "每季度一份：當季文章精選、支柱專題進度，以及閉門簡報的邀請。如需一對一會談，請在郵件中註明。",
+    privateCardText: "每季度一份：文章精選、試點進展、閉門簡報邀請。",
     privateCta: "加入郵件名單",
-    privateNote: "名單不向任何第三方提供；退訂與拒絕觸達立即執行並記錄。",
+    privateNote: "退訂隨時生效，名單不向第三方提供。",
     mailL0:
       "mailto:info@kantao.space?subject=%E7%94%B3%E8%AB%8B%20L0%20%E8%A9%95%E4%BC%B0",
     mailL1:
@@ -199,13 +204,13 @@ const homeSections: Record<"zh-hk" | "en", HomeSections> = {
   en: {
     heroTitle: "We don't sell imagery. We sell verifiable decision evidence.",
     heroIntro:
-      "KANTAO turns satellite data into decision evidence insurers and banks can verify — every conclusion leaves imagery and method behind it, checkable and traceable. KANTAO is the authorised overseas partner of SiXiang Technology (SkySight) outside mainland China.",
+      "KANTAO, the authorised overseas partner of SiXiang Technology (SkySight) outside mainland China, turns satellite data into decision evidence insurers and banks can verify — checkable and traceable.",
     heroPrimary: "Apply for an L0 assessment",
     heroSecondary: "Explore solutions",
     trustEyebrow: "Trust · Why KANTAO can be checked",
     trustTitle: "Authorisation, data and delivery — all checkable.",
     trustIntro:
-      "Confirm who KANTAO is and why it can be trusted before talking about working together. The authorisation is documented, the data has sources, and every delivery leaves its method behind.",
+      "The authorisation is documented, the data has sources, and every delivery leaves its method behind.",
     trustLeadBefore: "",
     trustLeadStrong:
       "The constellation is the authorised partner SiXiang Technology's own constellation.",
@@ -235,7 +240,7 @@ const homeSections: Record<"zh-hk" | "en", HomeSections> = {
     chainEyebrow: "Product chain · One step at a time",
     chainTitle: "Confirm the evidence at small scale first, then scale up.",
     chainIntro:
-      "No client buys an annual subscription in one step. The chain runs from assessment to pilot, then to subscription and partnership — each step with a clear next move.",
+      "From assessment to pilot, then subscription and partnership — each step with a clear next move.",
     chain: [
       {
         tag: "L0 · Assessment",
@@ -277,31 +282,36 @@ const homeSections: Record<"zh-hk" | "en", HomeSections> = {
     scenarioTyphoonTitle: "Rapid post-typhoon loss-assessment pilot",
     scenarioEngTitle: "North Metropolis & Greater Bay Area engineering monitoring",
     scenarioLandslideTitle: "Landslide-risk base map",
+    scenarioTyphoonDesc:
+      "SAR imagery after cloudy, rainy events: affected-area maps, exposed asset lists, claims-priority signals.",
+    scenarioEngDesc:
+      "Optical tracking and SAR deformation monitoring build an independent evidence trail for banks, construction insurers and contractors.",
+    scenarioLandslideDesc:
+      "Deformation and terrain analysis spots landslide, subsidence and related risks.",
     scenarioDemoLabel: "View the demonstration case →",
     scenarioSolutionLabel: "View the emergency & disaster solution →",
     scenariosAllLabel: "View all solutions →",
     resourcesEyebrow: "Content · Perspectives",
     resourcesTitle: "Systematic content builds recognition first.",
     resourcesIntro:
-      "Before a client meets sales, they have already met KANTAO's content. Once a need exists, only systematic content found in search earns recognition — scattered words do not build trust.",
+      "Once a need exists, only systematic content found in search earns recognition — scattered words do not build trust.",
     resourcesAllLabel: "View all resources →",
     pilotEyebrow: "Pilot · L1",
     pilotTitle: "Apply for one paid pilot.",
-    pilotText:
-      "A paid pilot runs an example cycle of 2 to 6 weeks, and the fee can be credited against the formal contract. Scope and terms are assessed per mission and set in the contract; the cycle is not a guaranteed SLA. Paying for the pilot is itself a filter — confirm the evidence at small scale, then scale up.",
+    pilotText: "Example cycle 2 to 6 weeks, fee credited, assessed per mission.",
     pilotPrimary: "Apply for a pilot",
     pilotSecondary: "Apply for an L0 assessment first",
     privateEyebrow: "Private list · Quarterly briefing",
     privateTitle:
       "Join the mailing list for the quarterly briefing and closed-briefing invitations.",
     privateIntro:
-      "Every useful contact that content and email bring in settles into our own private list — reachable point to point, without depending on third-party media. One insurer's decision chain spans underwriting, claims, risk, innovation and data; the list holds that network, not just an inbox.",
+      "Every useful contact settles into our own private list — reachable point to point, without third-party media.",
     privateCardTitle: "KANTAO quarterly briefing",
     privateCardText:
-      "One briefing a quarter: the season's selected articles, pillar-topic progress, and invitations to closed briefings. For a one-to-one meeting, say so in your email.",
+      "One briefing a quarter: selected articles, pilot progress, and closed-briefing invitations.",
     privateCta: "Join the mailing list",
     privateNote:
-      "The list is never shared with any third party. Unsubscribes and refusals of contact are actioned immediately and recorded.",
+      "Unsubscribe any time; the list is never shared with third parties.",
     mailL0:
       "mailto:info@kantao.space?subject=Apply%20for%20an%20L0%20assessment",
     mailL1:
@@ -466,7 +476,7 @@ export default async function HomePage({
                   {s.scenarioTyphoonTitle}
                 </Link>
               </h3>
-              <p>{demoTyphoon.desc}</p>
+              <p>{s.scenarioTyphoonDesc}</p>
               <p className="card-cta">
                 <Link href={`/${loc}/${demoTyphoon.href}`}>
                   {s.scenarioDemoLabel}
@@ -483,7 +493,7 @@ export default async function HomePage({
                   {s.scenarioEngTitle}
                 </Link>
               </h3>
-              <p>{demoEng.desc}</p>
+              <p>{s.scenarioEngDesc}</p>
               <p className="card-cta">
                 <Link href={`/${loc}/${demoEng.href}`}>
                   {s.scenarioDemoLabel}
@@ -502,7 +512,7 @@ export default async function HomePage({
                   {s.scenarioLandslideTitle}
                 </Link>
               </h3>
-              <p>{geoCard.desc}</p>
+              <p>{s.scenarioLandslideDesc}</p>
               <p className="card-cta">
                 <Link href={`/${loc}/solutions/emergency-disaster`}>
                   {s.scenarioSolutionLabel}
