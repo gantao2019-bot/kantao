@@ -30,6 +30,7 @@ const PATHS = [
   "/resources/adaspace-in-orbit-ai-training",
   "/resources/fcc-starmind-million-ai-satellites",
   "/resources/long-march-6c-sar-orbital-cloud",
+  "/resources/caelus-space-structural-monitoring",
   "/ai-facts",
   "/contact",
   "/privacy",
@@ -45,6 +46,7 @@ const LAST_MODIFIED: Record<string, string> = {
   "/resources/adaspace-in-orbit-ai-training": "2026-11-28",
   "/resources/fcc-starmind-million-ai-satellites": "2026-11-29",
   "/resources/long-march-6c-sar-orbital-cloud": "2026-11-30",
+  "/resources/caelus-space-structural-monitoring": "2026-12-01",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {

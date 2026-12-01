@@ -285,6 +285,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
       "description": "A Long March-6C carried two GalaxySpace radar satellites and two orbital cloud test satellites on 29 November. What the pairing says about Earth observation."
     }
   },
+  "resources/caelus-space-structural-monitoring": {
+    "zh-hk": {
+      "title": "衛星預警樓宇坍塌：保險業的新工具？ | KANTAO",
+      "description": "以色列初創 Caelus Space 獲 300 萬美元融資，聲稱以衛星影像預測建築結構風險。對保險公司與基建業主而言，這項技術能信多少？"
+    },
+    "en": {
+      "title": "Satellites That Warn Before Buildings Fail | KANTAO",
+      "description": "Caelus Space raised $3M to predict structural failure from orbit, claiming 2mm accuracy. What insurers should make of it — and what it cannot yet prove."
+    }
+  },
   "resources/fcc-starmind-million-ai-satellites": {
     "zh-hk": {
       "title": "FCC 批准 SpaceX 百萬衛星太空數據中心 | KANTAO",

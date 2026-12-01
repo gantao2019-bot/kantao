@@ -1792,6 +1792,114 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
       "questions": []
     }
   },
+  "resources/caelus-space-structural-monitoring": {
+    "zh-hk": {
+      "category": "觀點",
+      "title": "衛星預警樓宇坍塌：保險業的新工具？",
+      "intro": "11 月 30 日，以色列初創公司 Caelus Space 宣布完成 300 萬美元種子前輪融資，要用衛星影像預測樓宇與橋樑坍塌。唯一投資方是 Verdict Capital——今年新成立的基金，創辦人包括前 General Catalyst 合夥人 Niko Bonatsos，以及早期投資 Cursor 的創業者 Michael Fertik。金額不大，宣稱不小，值得細看的是後者。",
+      "date": "2026-12-01",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "保險、銀行與基建業主的承保與風險團隊。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至 2026 年 11 月 30 日的公開報道，不構成投資、法律或技術建議。公司宣稱、融資及產品計劃以相關方公布為準，並可能變更。",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "技術宣稱是什麼",
+          "kind": "p",
+          "text": "Caelus 由 Amit Hellman 與 Dror Sharf 於去年創辦，兩人曾在以色列軍中服役約六年，以人工智能與電腦視覺分析無人機與衛星影像。如今他們把同一套本事轉向民用基建：系統分析衛星影像中岩石、土壤與人造結構的微小位移，再對照自家的岩土工程失效模式數據庫，判斷這些位移是否預示結構不穩。對客戶的賣點簡單得驚人。Hellman 對 TechCrunch 說：「我們全部工作都來自衛星影像，客戶只需要給我們一個地址。」 公司最亮眼的數字是精度：聲稱能以兩毫米的準確度量度地面位移。量度方法本身並不新鮮。本專欄上週談過，雷達衛星反覆經過同一地點，以干涉測量技術可以探測毫米級的地表變化，GalaxySpace 新發射的一對雷達衛星就有同類能力。Caelus 真正加上去的是一層解讀：以過往岩土失效案例訓練出來的人工智能模型，分辨哪些毫米是警號、哪些只是雜訊。 而這個分辨，正是整門生意的關鍵。衛星本來就能記錄沉降、位移與山坡蠕動，難處在於判斷哪幾毫米值得擔心。Caelus 聲稱，相對於現有的監測服務商——英國 SatSense 與德國 LiveEO，TechCrunch 報道中亦有提及——它的優勢在於「預測」而非「探測」：不只是報告有東西移動了，而是評估它是否正走向失穩。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "證據，以及證據的限度",
+          "kind": "p",
+          "text": "公司最引人注目的宣稱，涉及美國兩宗事故。Caelus 表示，其模型本可以在 2021 年佛羅里達州 Surfside 的 Champlain Towers South 倒塌前一年以上，就偵測到地面位移與結構不穩的跡象，那次事故造成 98 人死亡。Hellman 亦稱，三藩市 Millennium Tower 豪宅大廈下沉傾斜的問題——最終花了約一億美元做地基修復——用他們的軟件本可以更早預測到。 這些都是事後分析，必須如實說明。模型是在事故發生後，拿歷史影像回跑得出結論，並非事前發出過警告。事後回測找到訊號，是值得做前瞻試驗的理由，不是預警一定及時、一定有人相信、一定促成行動的證明。保險公司或基建業主評估這類技術時，應該要看前瞻紀錄：它發過多少次警報、多少次準確、沿途出現過多少次誤報。 話雖如此，商業上的起步是真實的，雖然還很早期。Caelus 已有三名付費客戶，包括一家大型保險公司與一家再保險公司。應用場景不難想像：保險公司承保時可用它評估物業，承保後可用它持續監測已保物業；公路與鐵路營運商可用它判斷網絡中哪一段需要維修或重點檢查。對持有大量物業保單的再保險公司而言，吸引力在於覆蓋面：數以千計的建築物可遠程監測，成本遠低於逐處派工程師上門。",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "軟件之外的計劃",
+          "kind": "p",
+          "text": "Caelus 目前依賴現有衛星的數據，同一地點大約每六天才經過一次。這個頻率是真實的限制：六天的間隔對緩慢沉降夠用，但對暴雨後開始移動的山坡就不夠。Hellman 表示，公司下一階段是發射自己的傳感器與硬件。他說，只需四顆衛星就能監測全球任何結構，每天多次拍攝更清晰的影像——這還會打開另一個市場：建築監測，客戶希望在施工期間持續監察工地。 這是計劃，不是現成的能力。四顆衛星無論如何都算小型星座，建造與發射所需的資金，遠非 300 萬美元種子前輪可以應付。這句話應理解為方向宣示：公司認為價值在於重訪頻率與模型，終有一天需要自己的天眼來同時交付兩者。在那之前，它是一家跑在別人數據上的軟件公司，準確度取決於它無法控制的影像來源。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "對香港意味著什麼",
+          "kind": "p",
+          "text": "香港是高樓林立、依山填海而建的城市——正是令形變監測具商業價值的那類資產。樓齡漸長、斜坡管理歷史悠久、颱風季節年年考驗兩者。持有物業風險的保險公司與銀行，早就購買水浸與颱風模型；地面位移是旁邊那個更緩慢、更安靜的風險，目前主要靠個別地點的現場儀器監測，而不是整個資產組合的覆蓋。 Caelus 不會一夜之間改變這個局面。但這輪融資標誌著市場的走向：本專欄整個月追蹤的同一種雷達能力——商業合成孔徑雷達星座、干涉式形變量度、人工智能分析結果——正被包裝成直接面向保險公司與基建業主的產品。這宗新聞裡的買家不是航天機構，而是一家保險公司與一家再保險公司，為一項「由地址開始、以風險決策結束」的服務付費。 評估這類服務時，有三個問題比標題上的精度數字更重要。第一，前瞻紀錄如何——是在事故前發出的警告，而非事後找到的訊號？第二，誤報率多少，而一次誤報在檢查預算與客戶關係上的代價又是多少？第三，當地面快速移動、雲雨遮蔽時，重訪頻率是否仍然跟得上，而不是停留在六天一次的檔案節奏？這三個問題的答案，將決定衛星結構監測會不會成為承保文件裡的標準項目，還是停留在一場令人印象深刻的演示。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "來源",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "TechCrunch, \"This startup uses AI to predict building and bridge collapses from space\", 2026-11-30. https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+            "Times of San Francisco, \"Caelus Space Uses Satellite AI to Flag Structural Risks Before Collapse\", 2026-11-30. https://www.timesofsf.com/articles/caelus-space-satellite-ai-structural-monitoring"
+          ]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    },
+    "en": {
+      "category": "Perspective",
+      "title": "Satellites That Warn Before Buildings Fail",
+      "intro": "On 30 November, an Israeli startup called Caelus Space announced it had raised $3 million in pre-seed financing to predict building and bridge collapses from satellite imagery. The sole investor is Verdict Capital, a fund co-founded this year by former General Catalyst partner Niko Bonatsos and entrepreneur Michael Fertik, an early backer of Cursor. It is a small round for a large claim — and the claim is the story.",
+      "date": "2026-12-01",
+      "readTime": "5 min read",
+      "audienceLabel": "Audience",
+      "audience": "Insurance, banking and infrastructure teams that underwrite or manage property risk.",
+      "boundaryLabel": "Disclaimer",
+      "boundary": "This article is for general information only. It summarises public reporting as of 30 November 2026 and does not constitute investment, legal or technical advice. Company claims, financing and product plans are as announced by the parties involved and may change.",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "What the system claims to do",
+          "kind": "p",
+          "text": "Caelus was founded last year by Amit Hellman and Dror Sharf, two former Israeli military officers who spent about six years analysing drone and satellite imagery with AI and computer vision. They are now applying the same skill set to civilian infrastructure. Their system studies satellite images for tiny movements in rock, soil and man-made structures, and uses a proprietary database of geotechnical failure patterns to judge whether those movements signal instability. The pitch to customers is strikingly simple. \"We're doing everything from satellite images,\" Hellman told TechCrunch. \"We only take from them an address.\" The company's headline figure is precision: it says it can measure ground movement with an accuracy of two millimetres. The measurement technique itself is not new. Radar satellites passing repeatedly over the same ground can detect millimetre-scale changes through interferometry — the same capability discussed in this column last week, when GalaxySpace's new radar pair was described as enabling millimetre-level deformation monitoring. What Caelus adds is the interpretive layer: an AI model trained on patterns of past geotechnical failures, intended to distinguish movement that matters from movement that does not. That distinction is the whole business. Satellites already record subsidence, settlement and slope creep. The hard part is deciding which millimetres are a warning and which are noise. Caelus says its advantage over existing monitoring providers — Britain's SatSense and Germany's LiveEO, both named in the TechCrunch report — is prediction rather than detection: not merely reporting that something moved, but assessing whether it is heading towards failure.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "The evidence, and its limits",
+          "kind": "p",
+          "text": "The company's most striking claims concern two American disasters. Caelus says its models could have detected signs of ground movement and structural instability more than a year before the 2021 collapse of Champlain Towers South in Surfside, Florida, which killed 98 people. Hellman also said the problems with San Francisco's Millennium Tower — the luxury residential skyscraper whose sinking and leaning eventually required a roughly $100 million foundation repair — could have been predicted much earlier with its software. These are retrospective analyses, and they must be reported as such. The models were run against historical imagery after the events, not issued as warnings before them. A back-test that finds a signal in hindsight is a reason to run a prospective trial; it is not proof that the warning would have arrived in time, been believed, or led to action. Any insurer or infrastructure owner evaluating the technology should ask for the prospective record: how many alerts it has issued, how many proved correct, and how many false alarms it generated along the way. That said, the commercial traction is real, if early. Caelus already has three paying customers, including a major insurance carrier and a reinsurer. The use cases are easy to see. Insurers can use the technology when deciding whether to underwrite a property, and to monitor properties already on their books. Highway and railway operators can use it to decide which stretches of their networks need maintenance or closer inspection. For a reinsurer with a large property portfolio, the appeal is coverage: thousands of structures monitored remotely, at a fraction of the cost of sending engineers to every site.",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "The plan beyond the software",
+          "kind": "p",
+          "text": "Caelus currently relies on data from existing satellites, which pass over a given point roughly every six days. That cadence is a real constraint: a six-day gap is fine for slow settlement, but not for a slope that starts moving after heavy rain. The company's next phase, Hellman said, is to launch its own sensors and hardware. He said four satellites would be enough to monitor any structure in the world, capturing sharper images several times a day — and that this would open a further market in construction monitoring, where clients want to watch a site continuously as it is built. That is a plan, not a capability. Four satellites is a modest constellation by any standard, and building and launching it will require far more capital than a $3 million pre-seed round. The claim should be read as a statement of direction: the company believes the value is in the revisit rate and the model, and that it will eventually need its own eyes in orbit to deliver both. Until then it is a software business running on other people's data, and its accuracy depends on imagery it does not control.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "Why this matters for Hong Kong",
+          "kind": "p",
+          "text": "Hong Kong is a city of tall buildings on steep, reclaimed and excavated ground — exactly the kind of asset stock that makes deformation monitoring commercially interesting. The city has an ageing building stock, a long history of slope management, and a typhoon season that regularly tests both. Insurers and banks with property exposure here already buy flood and typhoon models; ground movement is the slower, quieter risk that sits beside them, and it is currently monitored mostly by on-site instruments at individual sites, not across whole portfolios. Caelus does not change that picture overnight. But the funding round is a marker of where the market is heading: the same radar capability that this column has tracked all month — commercial SAR constellations, interferometric deformation measurement, AI analysis of the results — is being packaged into products aimed squarely at insurers and infrastructure owners. The buyers in this story are not space agencies. They are a carrier and a reinsurer, paying for a service that starts with an address and ends with a risk decision. For anyone evaluating such a service, three questions matter more than the headline accuracy figure. First, what is the prospective track record — warnings issued before an event, not found after it? Second, what is the false-alarm rate, and what does a false alarm cost in inspection budgets and client relationships? Third, how does the revisit cadence hold up when the ground is moving fast, in cloud and rain, rather than in a six-day archive? The answers to those questions will decide whether satellite structural monitoring becomes a standard line in an underwriting file, or remains a compelling demonstration.",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "TechCrunch, \"This startup uses AI to predict building and bridge collapses from space\", 2026-11-30. https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+            "Times of San Francisco, \"Caelus Space Uses Satellite AI to Flag Structural Risks Before Collapse\", 2026-11-30. https://www.timesofsf.com/articles/caelus-space-satellite-ai-structural-monitoring"
+          ]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    }
+  },
   "resources/fcc-starmind-million-ai-satellites": {
     "zh-hk": {
       "category": "觀點",
@@ -3212,6 +3320,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-01",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "衛星預警樓宇坍塌：保險業的新工具？",
+        "desc": "11 月 30 日，以色列初創公司 Caelus Space 宣布完成 300 萬美元種子前輪融資，要用衛星影像預測樓宇與橋樑坍塌。唯一投資方是 Verdict Capital——今年新成立的基金，創辦人包括前 General Catalyst 合夥人 Niko Bonatsos，以及早期投資 Cursor 的創業者 Michael Fertik。金額不大，宣稱不小，值得細看的是後者。",
+        "href": "resources/caelus-space-structural-monitoring"
+      },
+      {
+        "type": "觀點",
         "date": "2026-11-30",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -3325,6 +3442,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-01",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "Satellites That Warn Before Buildings Fail",
+        "desc": "On 30 November, an Israeli startup called Caelus Space announced it had raised $3 million in pre-seed financing to predict building and bridge collapses from satellite imagery. The sole investor is Verdict Capital, a fund co-founded this year by former General Catalyst partner Niko Bonatsos and entrepreneur Michael Fertik, an early backer of Cursor. It is a small round for a large claim — and the claim is the story.",
+        "href": "resources/caelus-space-structural-monitoring"
+      },
       {
         "type": "Perspective",
         "date": "2026-11-30",
