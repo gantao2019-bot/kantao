@@ -295,6 +295,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
       "description": "Caelus Space raised $3M to predict structural failure from orbit, claiming 2mm accuracy. What insurers should make of it — and what it cannot yet prove."
     }
   },
+  "resources/mda-chorus-tip-and-cue": {
+    "zh-hk": {
+      "title": "CHORUS 雙星雷達：一小時鎖定目標 | KANTAO",
+      "description": "MDA CHORUS 雙星 12 月 4 日升空：C 波段廣域掃描先發現目標，X 波段一小時後精細鎖定。Tip-and-cue 模式改變了什麼。"
+    },
+    "en": {
+      "title": "CHORUS: Two Radar Satellites That Tip and Cue | KANTAO",
+      "description": "MDA's CHORUS pair launches 4 December: a wide-area C-band radar spots the target, an X-band satellite zooms in an hour later. What tip-and-cue changes."
+    }
+  },
   "resources/fcc-starmind-million-ai-satellites": {
     "zh-hk": {
       "title": "FCC 批准 SpaceX 百萬衛星太空數據中心 | KANTAO",

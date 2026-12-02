@@ -1900,6 +1900,136 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
       "questions": []
     }
   },
+  "resources/mda-chorus-tip-and-cue": {
+    "zh-hk": {
+      "category": "觀點",
+      "title": "CHORUS 雙星雷達：一小時內由廣域掃描到精細鎖定",
+      "intro": "12 月 4 日星期五，SpaceX 獵鷹 9 號將從卡納維拉爾角升空，搭載 MDA Space 的 CHORUS 星座首兩顆衛星。這是一對設計成搭檔的雷達衛星：第一顆掃描寬達 700 公里的海面或陸地，第二顆約一小時後跟隨其後，對第一顆發現的目標放大細看。發射本身不大，背後的想法卻不小——雷達對地觀測正在由單一感測器，變成一套系統。",
+      "date": "2026-12-02",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "保險、海事與基建業主的承保、航運與風險團隊。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至 2026 年 12 月 1 日的公開報道，不構成投資、法律或技術建議。公司宣稱、融資及產品計劃以相關方公布為準，並可能變更。",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "Tip-and-cue 是怎樣運作的",
+          "kind": "p",
+          "text": "任務的關鍵在於分工。CHORUS C 先飛越目標區域，作廣域成像；低解析度數據近乎即時下傳至地面站，由 AI 與機器學習軟件篩查值得留意的目標——例如不應出現的船隻、水面異動，或漂入航道的冰山。首次飛越約 55 分鐘後，地面站把目標座標上傳至 CHORUS X；當後隨衛星進入視野，大約是目標首次被發現後一小時，X 波段雷達便對該點拍攝高解析度影像。 MDA 公布的性能上限，是 CHORUS C 的 700 公里掃幅，以及 CHORUS X 點束模式 0.25 米解析度。這兩個數字應理解為特定模式下的設計目標，而非日常表現——最寬掃幅與最細解析度不會出現在同一幅影像中，MDA 自己的研討會投影片亦註明性能數字屬初步數據。真正有商業意義的是這個閉環本身：廣域感測器負責發現，另一感測器在一小時內負責細看，而且日夜無休、穿雲透雨。雷達自帶訊號，黑夜與雲層都打斷不了這個流程。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "瞄準的市場",
+          "kind": "p",
+          "text": "海上監測是首要應用，MDA 對此開出的數字頗為進取：專用的船舶探測模式，設計上每日可覆蓋相當於全球專屬經濟區 40% 的面積，超過 5,500 萬平方公里。同一能力亦用於北大西洋冰山監測、災害應變，以及陸地與海洋的變化監測。邏輯很直接：關掉應答器的船、漂入航道的冰山、風暴後改變的海岸線，都是「在極大範圍內快速找到東西，再近看」的問題。單顆衛星一次只能做其中一件，協調成對的衛星可以按順序兩件都做。 商業計劃背後還有政府訂單作支撐。6 月 30 日，加拿大政府宣布與 MDA 簽訂 6.88 億加元合約，為 RADARSAT 星座任務建造一顆補充衛星，採用基於 CHORUS 雷達技術的商業設計。星期五這次飛行，同時是該技術的首次在軌驗證。政府大單不能保證商業成功，但改變了風險結構：星座的核心技術在賣出第一幅商業影像之前，已經有付費的錨定客戶。 同一枚火箭的搭載清單還藏著第二條故事線。獵鷹 9 號同時搭載 ICEYE-1 與 ICEYE-2 兩顆衛星。ICEYE 既是 CHORUS 的供應商——X 波段衛星由它建造——本身也是商業雷達影像的競爭者。",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "瓶頸正在轉移",
+          "kind": "p",
+          "text": "CHORUS 升空的同一星期，雷達行業正從另一個方向提出相同的論點。12 月 1 日，Array Labs 宣布其雷達衛星將採用 NVIDIA 的太空運算平台作即時數據處理，配合 NVIDIA 同日推出的 GeoNeMo 工具包——把雷達訊號在衛星上直接轉成影像與探測結果，讓客戶更快拿到結果。兩則消息指向同一個轉變：雷達觀測的限制已不在於採集訊號，而在於觀測與可用答案之間的時間。CHORUS 從感測器配對入手，Array Labs 與 NVIDIA 從星上處理入手，買家都是同一批需要決策而非數據的人——政府、保險公司、航運企業與基建業主。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "尚未證明的部分",
+          "kind": "p",
+          "text": "發射只是服務的起點，不是服務本身。兩顆衛星需要數月在軌調試才能開始售賣數據，而 tip-and-cue 閉環必須在實務中跑得通——下傳、AI 探測、上傳、第二次飛越，全部要在一小時內反覆完成，而不只是在順利的一天。兩顆衛星亦意味重訪有限：同一片海域不會被持續覆蓋，CHORUS C 發現的目標，到 CHORUS X 抵達時可能已經移動。53.5 度的中傾角軌道把覆蓋集中在中緯度——對全球最繁忙的航道有利，對北極則不然。部分數字仍有出入：C 波段衛星的發射前質量估算由約 2,200 至 2,500 公斤不等。誠實的判斷是：架構在概念上成立，在運行上仍待證明。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "對香港的意義",
+          "kind": "p",
+          "text": "香港正處於 CHORUS 瞄準的市場中心。全球最繁忙的港口之一、航運金融與海事保險中心，門外就是南中國海，每年颱風季節對兩者都是考驗。船舶探測、暗船識別、快速變化監測，在這裡不是抽象能力：它們直接關係承保、制裁合規、港口運作與災害應變。一套能發現船隻並在一小時後成像、穿雲透夜的雷達閉環，是海事保險公司或港口營運者可以據此定價、排程的工具。 評估它時，有三個問題比 headline 的解析度數字更重要。第一，一小時閉環在實務中有多可靠——提示究竟多久能真正送達？第二，誤報率是多少，追查一次誤報要花多少成本？第三，對買家真正關心的特定水域或海岸線，覆蓋是怎樣的，而非全球平均數。這些問題的答案，將決定 tip-and-cue 會成為海事風險的標準產品，還是停留在一個優雅的架構，等待第三、第四顆衛星。",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "來源",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "Tech Times, \"MDA CHORUS Launch Friday: Radar Satellite Scans 700 km, Second Satellite Trails It to Zoom In\", 2026-12-01. https://www.techtimes.com/articles/331943/20261201/mda-chorus-launch-friday-radar-satellite-scans-700-km-second-satellite-trails-it-zoom.htm",
+            "ESA eoPortal, \"CHORUS\". https://www.eoportal.org/satellite-missions/chorus",
+            "MDA Space, \"MDA CHORUS\". https://mda.space/chorus",
+            "ICEYE / MDA, \"MDA and ICEYE to Integrate X-band SAR Satellite Into MDA's CHORUS\", 2021-12-15. https://www.iceye.com/newsroom/press-releases/mda-and-iceye-sign-agreement-to-integrate-x-band-sar-satellite-into-mda-chorus-constellation?hs_amp=true",
+            "PR Newswire (via Morningstar), \"Array Labs Moves Radar Processing into Orbit with NVIDIA Space Computing and GeoNeMo\", 2026-12-01. https://www.morningstar.com/news/pr-newswire/20261201sf09660/array-labs-moves-radar-processing-into-orbit-with-nvidia-space-computing-and-geonemo",
+            "Starlust, \"SpaceX Falcon 9 to launch Earth observation mission for Canadian company on December 4\", 2026-12-01. https://starlust.org/spacex-falcon-9-to-launch-earth-observation-mission-for-canadian-company-on-december-4/"
+          ]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    },
+    "en": {
+      "category": "Perspective",
+      "title": "CHORUS: Two Radar Satellites That Tip and Cue",
+      "intro": "On Friday, 4 December, a SpaceX Falcon 9 is scheduled to lift off from Cape Canaveral carrying the first two satellites of MDA Space's CHORUS constellation — a pair of radar satellites designed to work as a team. The first scans a swath of ocean or land up to 700 kilometres wide. The second trails about an hour behind it, and zooms in on whatever the first one found. It is a small launch with a large idea behind it: radar imaging is becoming a system, not a sensor.",
+      "date": "2026-12-02",
+      "readTime": "5 min read",
+      "audienceLabel": "Audience",
+      "audience": "Insurance, maritime and infrastructure teams that underwrite or manage shipping and property risk.",
+      "boundaryLabel": "Disclaimer",
+      "boundary": "This article is for general information only. It summarises public reporting as of 1 December 2026 and does not constitute investment, legal or technical advice. Company claims, financing and product plans are as announced by the parties involved and may change.",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "How tip and cue works",
+          "kind": "p",
+          "text": "The division of labour is the point of the mission. CHORUS C passes over an area first and images it broadly. Its low-resolution data is downlinked to a ground station in near real time, where AI and machine-learning software looks for objects of interest — a vessel where none should be, a change on the water, an iceberg drifting into a shipping lane. About 55 minutes after the first pass, the ground station uplinks the coordinates to CHORUS X. When the trailing satellite comes into view, roughly 60 minutes after the target was first spotted, its X-band radar takes a high-resolution image of that exact spot. MDA describes the top end of the performance as a 700-kilometre swath from CHORUS C and 0.25-metre resolution in spotlight mode from CHORUS X. Both figures should be read as design targets for specific modes, not as everyday performance: the wide swath and the finest resolution are not delivered in the same image, and MDA's own workshop slides carry a note that the performance numbers are preliminary. What matters commercially is the loop itself — a wide-area sensor that finds things, and a second sensor that inspects them within the hour, in daylight or darkness, through cloud and rain. Radar supplies its own signal, so neither weather nor night interrupts the sequence.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "The market it is aimed at",
+          "kind": "p",
+          "text": "Maritime surveillance is the lead application, and MDA has put a number on the ambition: a dedicated vessel-detection mode designed to image an area equal to 40 percent of the world's exclusive economic zones — more than 55 million square kilometres — every day. The same capability is pitched at iceberg monitoring in the North Atlantic, disaster response, and monitoring change on land and at sea. The logic is straightforward: finding something in a very large area, quickly, and then looking at it closely. A single satellite can do one of those things at a time; a coordinated pair can do both in sequence. There is also a government anchor behind the commercial plan. On 30 June, the Canadian government announced a C$688 million contract with MDA for a replenishment satellite for the RADARSAT Constellation Mission, built on a commercial MDA design based on CHORUS radar technology. The flight on Friday doubles as the first on-orbit test of that technology. A government order of that size does not guarantee commercial success, but it means the core technology has a paying anchor customer before its first commercial image is sold. The launch manifest adds a second storyline. The same Falcon 9 will also carry two ICEYE satellites, ICEYE-1 and ICEYE-2. ICEYE is both a supplier to CHORUS — it built the X-band satellite — and a competitor in commercial radar imagery in its own right.",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "The bottleneck is moving",
+          "kind": "p",
+          "text": "CHORUS arrives in a week when the rest of the radar industry is making the same argument from a different direction. On 1 December, Array Labs announced its radar satellites will use NVIDIA's space computing platform for real-time data processing, alongside the launch of NVIDIA's GeoNeMo toolkit for planetary-scale geospatial processing and AI inference — turning radar signals into images and detections aboard the spacecraft, so customers see results sooner. Read together, the two announcements describe one shift: the constraint on radar Earth observation is no longer collecting the signal, but the time between observation and a usable answer. CHORUS attacks that gap by pairing a wide sensor with a narrow one in the same orbit; Array Labs and NVIDIA attack it by moving the processing onto the satellite. The buyers in both cases are the same: governments, insurers, shipping companies and infrastructure owners who need a decision, not a dataset.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "What is not yet proven",
+          "kind": "p",
+          "text": "A launch is the start of a service, not the service itself. The two satellites will need months of commissioning before their data can be sold, and the tip-and-cue loop has to work in practice — the downlink, the AI detection, the uplink and the second pass all have to happen inside the hour, repeatedly, not just on a good day. Two satellites also mean limited revisit: the same patch of ocean will not be covered continuously, and a target found by CHORUS C may have moved by the time CHORUS X arrives. The mid-inclination orbit, at 53.5 degrees, concentrates coverage on the mid-latitudes rather than the poles — good for the world's busiest shipping lanes, less so for the Arctic. Published figures also disagree: pre-launch mass estimates for the C-band satellite range from about 2,200 to 2,500 kilograms. The honest reading is that the architecture is proven in concept and unproven in operation.",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "Why this matters for Hong Kong",
+          "kind": "p",
+          "text": "Hong Kong sits at the centre of the market CHORUS is aimed at. It is one of the world's busiest ports and a global centre for shipping finance and marine insurance, with the South China Sea on its doorstep and a typhoon season that regularly tests both. Vessel detection, dark-vessel identification and rapid change monitoring feed directly into underwriting, sanctions compliance, port operations and disaster response. A radar loop that can spot a vessel and image it an hour later, through cloud and at night, is a tool that a marine insurer or a port operator can price and schedule around. For anyone evaluating it, three questions matter more than the headline resolution figure. First, how reliable is the one-hour loop in practice — how often does the cue actually arrive? Second, what is the false-alarm rate, and what does chasing a false detection cost? Third, what does the coverage look like for the specific waters or coastlines a buyer actually cares about, rather than the global average? The answers will decide whether tip and cue becomes a standard product in maritime risk, or remains an elegant architecture waiting for its third and fourth satellites.",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "Tech Times, \"MDA CHORUS Launch Friday: Radar Satellite Scans 700 km, Second Satellite Trails It to Zoom In\", 2026-12-01. https://www.techtimes.com/articles/331943/20261201/mda-chorus-launch-friday-radar-satellite-scans-700-km-second-satellite-trails-it-zoom.htm",
+            "ESA eoPortal, \"CHORUS\". https://www.eoportal.org/satellite-missions/chorus",
+            "MDA Space, \"MDA CHORUS\". https://mda.space/chorus",
+            "ICEYE / MDA, \"MDA and ICEYE to Integrate X-band SAR Satellite Into MDA's CHORUS\", 2021-12-15. https://www.iceye.com/newsroom/press-releases/mda-and-iceye-sign-agreement-to-integrate-x-band-sar-satellite-into-mda-chorus-constellation?hs_amp=true",
+            "PR Newswire (via Morningstar), \"Array Labs Moves Radar Processing into Orbit with NVIDIA Space Computing and GeoNeMo\", 2026-12-01. https://www.morningstar.com/news/pr-newswire/20261201sf09660/array-labs-moves-radar-processing-into-orbit-with-nvidia-space-computing-and-geonemo",
+            "Starlust, \"SpaceX Falcon 9 to launch Earth observation mission for Canadian company on December 4\", 2026-12-01. https://starlust.org/spacex-falcon-9-to-launch-earth-observation-mission-for-canadian-company-on-december-4/"
+          ]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    }
+  },
   "resources/fcc-starmind-million-ai-satellites": {
     "zh-hk": {
       "category": "觀點",
@@ -3320,6 +3450,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-02",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "CHORUS 雙星雷達：一小時內由廣域掃描到精細鎖定",
+        "desc": "12 月 4 日星期五，SpaceX 獵鷹 9 號將從卡納維拉爾角升空，搭載 MDA Space 的 CHORUS 星座首兩顆衛星。這是一對設計成搭檔的雷達衛星：第一顆掃描寬達 700 公里的海面或陸地，第二顆約一小時後跟隨其後，對第一顆發現的目標放大細看。發射本身不大，背後的想法卻不小——雷達對地觀測正在由單一感測器，變成一套系統。",
+        "href": "resources/mda-chorus-tip-and-cue"
+      },
+      {
+        "type": "觀點",
         "date": "2026-12-01",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -3442,6 +3581,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-02",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "CHORUS: Two Radar Satellites That Tip and Cue",
+        "desc": "On Friday, 4 December, a SpaceX Falcon 9 is scheduled to lift off from Cape Canaveral carrying the first two satellites of MDA Space's CHORUS constellation — a pair of radar satellites designed to work as a team. The first scans a swath of ocean or land up to 700 kilometres wide. The second trails about an hour behind it, and zooms in on whatever the first one found. It is a small launch with a large idea behind it: radar imaging is becoming a system, not a sensor.",
+        "href": "resources/mda-chorus-tip-and-cue"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-01",
