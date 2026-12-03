@@ -295,6 +295,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
       "description": "Caelus Space raised $3M to predict structural failure from orbit, claiming 2mm accuracy. What insurers should make of it — and what it cannot yet prove."
     }
   },
+  "resources/nec-ai-disaster-observation": {
+    "zh-hk": {
+      "title": "當AI決定衛星該看哪裡 | KANTAO",
+      "description": "NEC 12月2日發布災害應對AI：由AI決定該用哪顆衛星、哪架無人機觀測災區。對亞洲保險與基建業者的意義。"
+    },
+    "en": {
+      "title": "When AI Decides What the Satellite Should Look At | KANTAO",
+      "description": "NEC's new AI picks which satellite or drone observes a disaster zone — and why. What it means for insurers and infrastructure owners in Asia."
+    }
+  },
   "resources/mda-chorus-tip-and-cue": {
     "zh-hk": {
       "title": "CHORUS 雙星雷達：一小時鎖定目標 | KANTAO",

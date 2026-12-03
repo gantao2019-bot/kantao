@@ -1900,6 +1900,114 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
       "questions": []
     }
   },
+  "resources/nec-ai-disaster-observation": {
+    "zh-hk": {
+      "category": "觀點",
+      "title": "當AI決定衛星該看哪裡",
+      "intro": "12 月 2 日，日本 NEC 發布了一項災害應對 AI 技術，做的事是衛星行業談了很多年、卻很少真正做出來的：由 AI 自己決定該觀測什麼。救災人員告訴系統需要做什麼決定——例如哪條救援路線可以通行——系統便判斷哪些資訊最可能影響這個決定，選出合適的感測器，擬定一份衛星與無人機的觀測計劃。NEC 表示，這種做法可以把掌握大範圍災情所需的時間，從幾天縮短到幾小時。這個說法值得留意，不是因為技術已經成熟——它尚未投入使用——而是因為它指向災害監測真正的瓶頸。問題早已不是影像不夠。衛星、無人機和地面感測器產生的數據，遠遠超過任何應對團隊能夠閱讀的量。真正的問題是：下一步該看哪裡，而且要快到答案仍有意義。",
+      "date": "2026-12-03",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "保險與基建業者的承保、風險與營運團隊。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至 2026 年 12 月 3 日的公開報道，不構成投資、法律或技術建議。公司宣稱、融資及產品計劃以相關方公布為準，並可能變更。",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "問題本身就是產品",
+          "kind": "p",
+          "text": "NEC 的表述相當精準，值得仔細理解。救災人員先向系統說明需要支援的決定，例如哪些路線可以讓救援車輛通過。AI 隨後辨識並排序那些可能改變決定的資訊，提出觀測計劃：看哪裡、用什麼感測器、用什麼解像度。它不是單純填補覆蓋空白，而是按資訊對決策的影響力來排優先次序。公告中的感測器選擇說明了這個邏輯。要在夜間勘察大範圍災區，系統選用合成孔徑雷達（SAR）衛星，因為它不受日光和雲層影響。要確認通往孤立聚落的道路狀況，系統選用無人機，從低空拍攝細節。單看每個選擇都不新鮮，新鮮的是由系統自動作出選擇，並且在災情變化時不斷重複這個循環——觀測、分析、重新計劃、再觀測——而不是交由人工操作員逐一處理排隊的拍攝請求。第二項功能同樣重要。不同感測器的影像在不同條件下取得：角度不同、解像度不同、時間不同。NEC 表示，系統會把這些混雜的影像連同地理空間資訊一起整合分析，以偵測目標區域的變化，而不是等待一對條件完全匹配的乾淨影像。災害發生時，等待理想條件本身就是一種失誤。能用的影像，就是手上已經有的那一張。第三項功能不顯眼，但對買家可能最重要。系統集中管理從防災到災後復原的各類數據——觀測結果、觀測條件，以及過往決策與其依據的歷史紀錄。災害應對可以持續數星期，人員輪換、資訊不斷變化。一個能記住「為什麼這樣決定、憑什麼證據決定」的系統，比每天只出一張新地圖的系統更有價值。對保險公司和基建營運商而言，這也是關鍵：他們需要在事後為壓力下的決定提供可追溯的紀錄。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "還不是產品",
+          "kind": "p",
+          "text": "公告對自身的局限相當坦白，讀者也應該如此看待。NEC 表示將透過與合作夥伴的驗證活動評估技術成效，並計劃在 2027 財政年度擴充衛星系統災害監測解決方案的功能，開始提供其中部分功能。這是一份路線圖，不是產品發布。公告中沒有提及任何部署、客戶或實測表現數字。新聞稿中的圖片亦明確說明，是基於公開數據的模擬場景，並非真實災損。公告中的使用例子同樣是假設性的：夜間發生大地震與海嘯，系統結合衛星影像與道路數據，找出因水浸與道路損毀而與外界隔絕的地區，再提出以無人機觀測需要檢查的道路。這個場景合乎邏輯，所引用的也是真實公開數據——靜岡市避難所清單、國土交通省道路數據、靜岡縣南海海槽地震廣域支援計劃——但它演示的是邏輯，不是實戰證據。還有一點值得留意。NEC 明確表示，是否執行 AI 擬定的觀測計劃由救災人員決定，AI 只在預先授權的範圍內取得資訊。人在迴路之中。對於考慮採用這類系統的政府或保險公司，這是優點而非缺點：在人口稠密地區自主調度衛星，涉及空域、私隱與責任問題，沒有供應商可以獨自回答。",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "為什麼是這個星期",
+          "kind": "p",
+          "text": "NEC 的公告並非孤立事件。一天之前，NVIDIA 在 GTC Washington 發布了 GeoNeMo——一套協助開發地理空間基礎模型與智能代理的開放工具包，並表示 Esri 正與其共同開發加速地理空間系統，目標是讓地理空間智能代理直接在衛星上運行，處理野火偵測與災害應對等時間敏感任務。兩家公司的產品不同，但方向一致：行業的重心正從「收集影像」轉向「判斷影像的意義」，而且把判斷推向數據產生的地方。對香港與亞洲的買家而言，實際問題不是哪家供應商的 AI 更聰明，而是付款之前應該要求什麼。三項檢驗同樣適用於 NEC 的系統與所有同類系統。第一，實戰證據：它是否曾在真實災害中運行，擬定的觀測計劃是否真的比人工流程更快促成決定？第二，是否真的省時：按決策影響排序，究竟節省了時間，還是多了一層需要救災人員再三確認的分流？第三，整合能力：它能否直接使用機構已經採購的影像、已經在軌的衛星星座，還是需要一套全新的感測器？NEC 自身的背景，令它在第三項檢驗上有一個可信的起點。公司在衛星開發與營運方面有數十年經驗，公告亦以此作為感測器選擇邏輯的依據。但可信的說法不等於已驗證的說法，驗證工作已明確排在 2027 財政年度。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "接下來看什麼",
+          "kind": "p",
+          "text": "誠實的總結是：一家認真的供應商，為真正拖慢災害應對的問題——不是缺少影像，而是缺少「下一步該拍哪張影像」的決定——提出了一個可信的架構。這個架構尚未在實戰條件下驗證，公司亦坦承這一點。下一步是合作夥伴驗證計劃，其結果將決定這會成為地方政府與保險公司採購的工具，還是另一張漂亮的架構圖。對香港讀者而言，關聯是直接的。香港每年面對颱風、水浸與山泥傾瀉風險，本地保險公司與基建營運商早已採購衛星與地理空間數據。他們現在應該向供應商提出的問題，正是 NEC 這次公告所提出的那個：下一次風暴在凌晨兩點來襲時，由誰決定衛星看向哪裡——而這個決定要花多久？",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "來源",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "NEC Corporation, \"NEC develops AI technology to track disaster conditions and accelerate responses\", 2026-12-02. https://www.nec.com/en/press/202612/global_20261202_01.html",
+            "GIM International, \"Esri and NVIDIA bring geospatial reasoning to EO satellites\", 2026-12-02. https://www.gim-international.com/news/esri-and-nvidia-bring-geospatial-reasoning-to-eo-satellites"
+          ]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    },
+    "en": {
+      "category": "Perspective",
+      "title": "When AI Decides What the Satellite Should Look At",
+      "intro": "On 2 December, NEC Corporation announced an AI system that does something the satellite industry has talked about for years but rarely built: it decides for itself what needs observing. Given a disaster and a decision that has to be made — which rescue route is passable, which area is cut off — the system works out what information matters most, picks the sensor to get it, and draws up an observation plan using satellites and drones. The company says the approach can cut the time needed to understand conditions across a wide disaster area from days to hours. That claim deserves attention, not because the technology is proven — it is not yet in service — but because it points at the real bottleneck in disaster monitoring. The problem is no longer a shortage of imagery. Satellites, drones and ground sensors now produce far more data than any response team can read. The problem is deciding what to look at next, and doing it fast enough for the answer to still matter.",
+      "date": "2026-12-03",
+      "readTime": "5 min read",
+      "audienceLabel": "Audience",
+      "audience": "Insurance and infrastructure teams that underwrite or manage disaster and property risk.",
+      "boundaryLabel": "Disclaimer",
+      "boundary": "This article is for general information only. It summarises public reporting as of 3 December 2026 and does not constitute investment, legal or technical advice. Company claims, financing and product plans are as announced by the parties involved and may change.",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "The question is the product",
+          "kind": "p",
+          "text": "NEC's framing is precise, and it is worth quoting carefully. A responder tells the system what decision needs support — for example, which routes can carry rescue vehicles. The AI then identifies and prioritises the information that could change that decision, and presents an observation plan: where to look, with what sensor, at what resolution. It does not simply fill gaps in coverage. It ranks information by its likely effect on the decision at hand. The sensor choices in the announcement illustrate the logic. To survey a wide area at night, the system selects a synthetic aperture radar satellite, which images regardless of daylight or cloud. To check the condition of a road leading to an isolated settlement, it selects a drone that can capture detailed imagery from low altitude. Neither choice is novel on its own. What is new is making the choice automatically, inside a loop that repeats as conditions change — observe, analyse, re-plan, observe again — rather than leaving it to a human operator working through a queue of tasking requests. The second feature matters as much as the first. Imagery from different sensors arrives under different conditions: different angles, different resolutions, different times. NEC says the system integrates and analyses that mixed imagery together with geospatial information to detect change, instead of waiting for a clean, matching pair of images. In a disaster, waiting for ideal conditions is itself a failure mode. The usable image is the one you already have. The third feature is less glamorous and probably more important for buyers. The system centrally manages data from disaster prevention through post-disaster recovery — the observations, the conditions under which they were taken, and the history of past decisions and the reasons behind them. Disaster response can run for weeks, with staff rotating and information changing. A system that remembers why a decision was made, and on what evidence, is worth more than one that simply produces a fresh map each morning. It is also the feature that matters most to insurers and infrastructure operators, who need an audit trail for the decisions they took under pressure.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "What it is not, yet",
+          "kind": "p",
+          "text": "The announcement is careful about its own limits, and readers should be too. NEC says it will evaluate the technology through verification activities with partners, and that in fiscal 2027 it plans to expand the functionality of its disaster monitoring solutions for satellite systems and begin providing some of the functions. That is a roadmap, not a product launch. No deployment, no customer and no measured performance figure are named. The imagery in the press release is explicitly described as simulations based on hypothetical scenarios using publicly available data, not real disaster damage. The worked example is also hypothetical: a major earthquake and tsunami at night, where the system analyses satellite imagery with road data to find areas isolated by flooding and damage, then proposes drone observations of the roads that need checking. It is a coherent scenario, and it draws on real public data — Shizuoka City shelter lists, national road data, and the prefecture's Nankai Trough earthquake plan — but it is a demonstration of the logic, not evidence from a live event. There is a further condition worth noting. NEC states that responders decide whether to carry out the observation plans the AI develops, and that the AI obtains information only within the scope of permission granted in advance. The human stays in the loop. For a government or insurer considering such a system, that is a feature, not a limitation: autonomous tasking of satellites over populated areas raises questions about airspace, privacy and liability that no vendor can answer alone.",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "Why this week matters",
+          "kind": "p",
+          "text": "NEC's announcement did not arrive in isolation. A day earlier, at GTC Washington, NVIDIA unveiled GeoNeMo, an open toolkit for building geospatial foundation models and agents, and said Esri is co-engineering accelerated geospatial systems with it — with the stated aim of running geospatial agents directly on satellites for time-critical work such as wildfire detection and disaster response. The two announcements come from different companies with different products, but they point in the same direction: the industry's centre of gravity is moving from collecting imagery to deciding what imagery means, and doing that decision-making closer to where the data is gathered. For buyers in Hong Kong and across Asia, the practical question is not which vendor's AI is cleverer. It is what to demand before paying. Three tests apply to NEC's system and to every system like it. First, prospective evidence: has it been run during a real disaster, and did the observation plans it produced lead to faster decisions than the manual process? Second, the false economy test: does prioritising by decision impact actually save time, or does it add a layer of triage that responders have to second-guess? Third, the integration test: can it ingest the imagery an organisation already buys, from the constellations already overhead, or does it require a new sensor stack? NEC's own background gives it a plausible claim on the third test. The company has decades of involvement in satellite development and operation, and its press release leans on that expertise as the basis for its sensor-selection logic. But a plausible claim is not a verified one, and the verification work is explicitly scheduled for fiscal 2027.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "What to watch",
+          "kind": "p",
+          "text": "The honest summary is this: a serious vendor has described a credible architecture for the problem that actually slows disaster response — not the absence of pictures, but the absence of a decision about which picture to take next. The architecture is unproven in live conditions, and the company says so. What happens next is a partner verification programme, and the results of that programme are what will determine whether this becomes a tool that local governments and insurers buy, or another elegant diagram. For Hong Kong readers, the relevance is direct. The city faces typhoon, flooding and landslide risk every year, and its insurers and infrastructure operators already buy satellite and geospatial data. The question they should be asking vendors now is the one NEC's announcement raises: when the next storm hits at 2 a.m., who decides what the satellite looks at — and how long does that decision take?",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "NEC Corporation, \"NEC develops AI technology to track disaster conditions and accelerate responses\", 2026-12-02. https://www.nec.com/en/press/202612/global_20261202_01.html",
+            "GIM International, \"Esri and NVIDIA bring geospatial reasoning to EO satellites\", 2026-12-02. https://www.gim-international.com/news/esri-and-nvidia-bring-geospatial-reasoning-to-eo-satellites"
+          ]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    }
+  },
   "resources/mda-chorus-tip-and-cue": {
     "zh-hk": {
       "category": "觀點",
@@ -3450,6 +3558,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-03",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "當AI決定衛星該看哪裡",
+        "desc": "12 月 2 日，日本 NEC 發布了一項災害應對 AI 技術，做的事是衛星行業談了很多年、卻很少真正做出來的：由 AI 自己決定該觀測什麼。救災人員告訴系統需要做什麼決定——例如哪條救援路線可以通行——系統便判斷哪些資訊最可能影響這個決定，選出合適的感測器，擬定一份衛星與無人機的觀測計劃。NEC 表示，這種做法可以把掌握大範圍災情所需的時間，從幾天縮短到幾小時。",
+        "href": "resources/nec-ai-disaster-observation"
+      },
+      {
+        "type": "觀點",
         "date": "2026-12-02",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -3581,6 +3698,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-03",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "When AI Decides What the Satellite Should Look At",
+        "desc": "On 2 December, NEC Corporation announced an AI system that does something the satellite industry has talked about for years but rarely built: it decides for itself what needs observing. Given a disaster and a decision that has to be made — which rescue route is passable, which area is cut off — the system works out what information matters most, picks the sensor to get it, and draws up an observation plan using satellites and drones. The company says the approach can cut the time needed to understand conditions across a wide disaster area from days to hours.",
+        "href": "resources/nec-ai-disaster-observation"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-02",

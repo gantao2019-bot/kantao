@@ -32,6 +32,7 @@ const PATHS = [
   "/resources/long-march-6c-sar-orbital-cloud",
   "/resources/caelus-space-structural-monitoring",
   "/resources/mda-chorus-tip-and-cue",
+  "/resources/nec-ai-disaster-observation",
   "/ai-facts",
   "/contact",
   "/privacy",
@@ -49,6 +50,7 @@ const LAST_MODIFIED: Record<string, string> = {
   "/resources/long-march-6c-sar-orbital-cloud": "2026-11-30",
   "/resources/caelus-space-structural-monitoring": "2026-12-01",
   "/resources/mda-chorus-tip-and-cue": "2026-12-02",
+  "/resources/nec-ai-disaster-observation": "2026-12-03",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
