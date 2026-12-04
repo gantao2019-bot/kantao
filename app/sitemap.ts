@@ -33,6 +33,7 @@ const PATHS = [
   "/resources/caelus-space-structural-monitoring",
   "/resources/mda-chorus-tip-and-cue",
   "/resources/nec-ai-disaster-observation",
+  "/resources/space-insurance-black-box",
   "/ai-facts",
   "/contact",
   "/privacy",
@@ -51,6 +52,7 @@ const LAST_MODIFIED: Record<string, string> = {
   "/resources/caelus-space-structural-monitoring": "2026-12-01",
   "/resources/mda-chorus-tip-and-cue": "2026-12-02",
   "/resources/nec-ai-disaster-observation": "2026-12-03",
+  "/resources/space-insurance-black-box": "2026-12-04",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {

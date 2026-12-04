@@ -2008,6 +2008,184 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
       "questions": []
     }
   },
+  "resources/space-insurance-black-box": {
+    "zh-hk": {
+      "category": "觀點",
+      "title": "太空保險的「黑盒子」",
+      "intro": "11 月 30 日，Payload 獨家報道：太空保險科技公司 ORBITInsure 與主權 AI 平台 Sector88 正在打造一樣太空保險業從未有過的東西——一個「黑盒子」：一份獨立的、由機器寫成的紀錄，記下受保衛星或地面站何時停擺、何時恢復。",
+      "date": "2026-12-04",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "保險與再保險業者的承保、核保與風險團隊。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至 2026 年 12 月 4 日的公開報道，不構成投資、法律或技術建議。公司宣稱、融資及產品計劃以相關方公布為準，並可能變更。",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "問題既平凡又昂貴",
+          "kind": "p",
+          "text": "它要解決的問題既平凡又昂貴。想像一顆受保衛星突然失聯：地磁暴把它推入安全模式，地面站錯過幾次通聯，營運商隨後索賠服務中斷損失。今天，這類索賠的依據是什麼？ORBITInsure 聯合創辦人兼首席太空官 Meidad Pariente 對 Payload 說：「索賠依據的是營運商自己的說法，而且是事後重建的。」沒有飛行紀錄儀可以查，沒有獨立日誌。保險公司只能相信索賠方的話。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "紀錄由機器寫成",
+          "kind": "p",
+          "text": "Sector88 的做法，是把軟件直接裝在衛星和地面站上，每當設備停擺或恢復，就靜靜記下一條帶時間戳的紀錄。因為紀錄由機器寫成，公司稱事後無法悄悄改動。Sector88 創辦人兼行政總裁 Taskin Karlar 說：「營運商不寫，保險公司也不寫，所以雙方第一次看到的是同一份事實。」ORBITInsure 計劃把這份紀錄接入自家的風險評分與理賠平台 Warren AI，並與同一時段的太空天氣數據對照——於是，聲稱的風暴停擺，可以拿太陽當時的實際活動來核對。",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "兩個好處",
+          "kind": "p",
+          "text": "如果系統如描述般運作，會帶來兩個好處。第一是參數式保險：保單在預定事件發生時自動賠付，不必經過漫長的理賠調查。在 Pariente 舉的風暴例子裡，紀錄到的停擺本身就可以觸發賠付。第二是定價：保險公司不必再按整個機隊的平均數來定價，而是按個別營運商經核實的實際營運紀錄來定價。兩者都完全取決於紀錄是否值得雙方信任——而這正是黑盒子要提供的東西。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "保險業買的是證據",
+          "kind": "p",
+          "text": "這個消息出現的時機，恰逢衛星數據從多個方向同時進入保險業。12 月 2 日，商業保險風險處理平台 Cytora 宣佈，把 Aistech Space 旗下 Hydra 星座的熱成像數據加入其數據庫，讓核保人員可以看到光學與雷達衛星看不見的熱訊號——野火火線、堆填區火災、海上漏油。另一邊，Charter Space 打造的 Ubik，則是衛星製造過程中的投入與數據紀錄系統，後來更發展出經紀業務。模式是一致的：保險業買衛星數據，買的已不再是一張圖片，而是一份證據——可以了結索賠、可以為風險定價、可以觸發賠付的紀錄。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "信任難題",
+          "kind": "p",
+          "text": "這種轉變重要，是因為太空保險有一種特殊的信任難題。Karlar 的說法很直接：「太空現在承載了經濟的很大一部分，卻沒有人能在出事後飛上去檢查一顆衛星。」軌道上的索賠無法派人實地查勘，唯一的見證人往往就是索賠方自己。地面資產有公證行，衛星只有營運商擁有的遙測數據。一份獨立紀錄改變的不只是速度，而是整個爭論的結構。",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "準確說明宣佈了什麼",
+          "kind": "p",
+          "text": "但也要準確說明，實際宣佈了什麼。沒有推出時間表，也沒有首家合作營運商。Pariente 說，下一步是「與一家衛星營運商做首次部署，讓 Sector88 的紀錄與 Warren AI 的評分並行運作」，只有紀錄證明可靠之後，才會放進經 ORBITInsure 經紀夥伴安排的參數式保單。至今尚未在軌驗證。所謂防篡改，目前是設計上的宣稱，不是已證明的特性。買家該問的問題也隨之而來：紀錄儀由誰安裝、誰控制？日誌誰能讀？紀錄儀本身故障時怎麼辦？誰的標準決定一份紀錄可信到足以觸發賠付？",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "真正的故事",
+          "kind": "p",
+          "text": "這些問題才是真正的故事。參數式保險在太空領域談了很多年，規模一直做不大，原因不是缺乏需求，而是缺乏雙方認可的事實。參數式觸發需要一個雙方事先接受的量度，而在軌道上，這個量度通常掌握在其中一方手裡。黑盒子並沒有消除爭論，而是把爭論提前了——從損失後的理賠桌，移到發射前的合約桌，雙方在那裡先談好什麼算證據、由誰保管。",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "對香港讀者",
+          "kind": "p",
+          "text": "對香港讀者而言，相關性是實際的，不是想像的。香港是再保險與專項保險樞紐，本地保險公司早已承保航空、海事以至與太空相關的風險。同樣的邏輯在本地也適用：參數式產品在區內已用於颱風與地震保障，而觸發賠付的數據正是其中最有爭議的部分。一份經核實、帶時間戳的資產停擺紀錄，正是讓參數式保障變得可信的那種基礎設施——無論資產是一顆衛星、一個海底電纜登陸站，還是一個電網。",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "值得留意的測試",
+          "kind": "p",
+          "text": "值得留意的測試很具體：首次部署，以及它產生的紀錄是否會被核保人接受為定價保單的依據，而不只是一次有趣的試點。在那之前，黑盒子是對一個真實問題的精準回應，仍在等待第一次飛行。",
+          "items": []
+        },
+        {
+          "n": "10",
+          "heading": "來源",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "Payload, \"Exclusive: ORBITInsure and Sector88 Are Building a Black Box for Space Insurance\", 2026-11-30. https://payloadspace.com/exclusive-orbitinsure-and-sector88-are-building-a-black-box-for-space-insurance/",
+            "InsurTech Analyst, \"Cytora taps satellite thermal imagery for insurers\", 2026-12-02. https://insurtechanalyst.com/2026/12/02/cytora-taps-satellite-thermal-imagery-for-insurers/"
+          ]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    },
+    "en": {
+      "category": "Perspective",
+      "title": "A Black Box for Space Insurance",
+      "intro": "On 30 November, Payload reported that space insurtech ORBITInsure and sovereign AI platform Sector88 are building something the space insurance industry has never had: a black box — an independent, machine-written record of when an insured satellite or ground station stops working, and when it comes back.",
+      "date": "2026-12-04",
+      "readTime": "5 min read",
+      "audienceLabel": "Audience",
+      "audience": "Insurance and reinsurance teams that underwrite, price and manage specialty risk.",
+      "boundaryLabel": "Disclaimer",
+      "boundary": "This article is for general information only. It summarises public reporting as of 4 December 2026 and does not constitute investment, legal or technical advice. Company claims, financing and product plans are as announced by the parties involved and may change.",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "A mundane, expensive problem",
+          "kind": "p",
+          "text": "The problem it addresses is mundane and expensive. Picture an insured satellite that goes quiet. A geomagnetic storm pushes it into safe mode, the ground station misses several passes, and the operator claims for loss of service. Today, that claim rests on thin evidence. As ORBITInsure cofounder and Chief Space Officer Meidad Pariente told Payload, \"that claim rests on the operator's own account, reconstructed after the fact.\" There is no flight recorder to consult and no independent log. The insurer must take the word of the party being paid.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "A machine-written record",
+          "kind": "p",
+          "text": "Sector88's answer is software that runs directly on the satellite and on ground stations, quietly logging a timestamped entry each time the asset stops and each time it resumes. Because the record is machine-written, the company says it cannot be quietly changed later. \"Neither the operator nor the insurer writes it, so for the first time both sides are looking at the same facts,\" Sector88 founder and CEO Taskin Karlar told Payload. ORBITInsure plans to feed the record into Warren AI, its risk-scoring and claims platform, and compare it with space-weather data for the same window — so a claimed storm outage can be checked against what the Sun was actually doing.",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "Two payoffs",
+          "kind": "p",
+          "text": "Two payoffs follow, if the system works as described. The first is parametric insurance: a policy that pays automatically once a predetermined event occurs, without a lengthy claims investigation. In Pariente's storm example, the recorded outage itself could trigger the payout. The second is pricing. Instead of rating an operator on fleet averages, an insurer could price it on its own verified operating history. Both depend entirely on the record being trusted by both sides — which is precisely what the black box is meant to supply.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "Insurance is buying evidence",
+          "kind": "p",
+          "text": "The idea arrives as satellite data is pushing into insurance from several directions at once. On 2 December, Cytora, a platform that digitises commercial insurance risk processing, said it had added thermal imagery from Aistech Space's Hydra constellation to its Data Library, giving underwriters heat signatures from wildfires, landfill fires and oil spills that optical and radar satellites cannot see. Charter Space, meanwhile, built Ubik as a system of record for inputs and data during satellite manufacture, and later moved into brokerage. The pattern is consistent: insurance is no longer buying satellite imagery as a picture. It is buying it as evidence — a record that can settle a claim, price a risk, or trigger a payment.",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "A credibility problem",
+          "kind": "p",
+          "text": "That shift matters because space insurance has a credibility problem of a particular kind. The assets are unreachable. As Karlar put it, \"Space now carries a huge share of the economy and nobody can fly up and inspect a satellite after something goes wrong.\" A claim about a satellite in orbit cannot be verified by a site visit, and the only witness is usually the claimant. Ground-based assets have loss adjusters; satellites have telemetry owned by the operator. An independent record changes the structure of the argument, not just its speed.",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "What was actually announced",
+          "kind": "p",
+          "text": "It is worth being precise about what has actually been announced. There is no rollout date and no initial operator. The next step, Pariente said, is \"a first deployment with a satellite operator, where Sector88's records will run alongside Warren AI scoring,\" and only if the records prove reliable will they go into a parametric policy placed through ORBITInsure's broker partners. Nothing has been validated in orbit yet. The tamper-resistance is a design claim, not a demonstrated property, and the questions a buyer should ask follow directly: who installs and controls the recorder, who can read the log, what happens when the recorder itself fails, and whose standard decides that a record is trustworthy enough to trigger a payment?",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "The real story",
+          "kind": "p",
+          "text": "Those questions are the real story. Parametric insurance has been talked about in space for years, and the reason it has stayed small is not a shortage of appetite but a shortage of agreed facts. A parametric trigger needs a measurement both sides accept in advance, and in orbit that measurement has usually belonged to one side. A black box does not remove the argument; it moves it earlier — from the claims desk after a loss to the contract table before launch, where the parties agree what counts as evidence and who keeps it.",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "Why it matters in Hong Kong",
+          "kind": "p",
+          "text": "For Hong Kong readers, the relevance is practical rather than speculative. Hong Kong is a reinsurance and specialty insurance hub, and its insurers already underwrite aviation, marine and increasingly space-adjacent risk. The same logic applies closer to home: parametric products are already used in the region for typhoon and earthquake cover, and the data that triggers them is the contested part. A verified, timestamped record of an asset's outage is the kind of infrastructure that makes parametric cover credible — whether the asset is a satellite, a subsea cable landing station, or a power grid.",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "The test to watch",
+          "kind": "p",
+          "text": "The test to watch is narrow and concrete: the first deployment, and whether the record it produces is accepted by an underwriter as the basis for a priced policy rather than as an interesting pilot. Until then, the black box is a well-aimed answer to a real problem, still waiting for its first flight.",
+          "items": []
+        },
+        {
+          "n": "10",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "Payload, \"Exclusive: ORBITInsure and Sector88 Are Building a Black Box for Space Insurance\", 2026-11-30. https://payloadspace.com/exclusive-orbitinsure-and-sector88-are-building-a-black-box-for-space-insurance/",
+            "InsurTech Analyst, \"Cytora taps satellite thermal imagery for insurers\", 2026-12-02. https://insurtechanalyst.com/2026/12/02/cytora-taps-satellite-thermal-imagery-for-insurers/"
+          ]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    }
+  },
   "resources/mda-chorus-tip-and-cue": {
     "zh-hk": {
       "category": "觀點",
@@ -3558,6 +3736,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-04",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "太空保險的「黑盒子」",
+        "desc": "11 月 30 日，Payload 獨家報道：太空保險科技公司 ORBITInsure 與主權 AI 平台 Sector88 正在打造一樣太空保險業從未有過的東西——一個「黑盒子」：一份獨立的、由機器寫成的紀錄，記下受保衛星或地面站何時停擺、何時恢復。",
+        "href": "resources/space-insurance-black-box"
+      },
+      {
+        "type": "觀點",
         "date": "2026-12-03",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -3698,6 +3885,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-04",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "A Black Box for Space Insurance",
+        "desc": "On 30 November, Payload reported that space insurtech ORBITInsure and sovereign AI platform Sector88 are building something the space insurance industry has never had: a black box — an independent, machine-written record of when an insured satellite or ground station stops working, and when it comes back.",
+        "href": "resources/space-insurance-black-box"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-03",

@@ -305,6 +305,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
       "description": "NEC's new AI picks which satellite or drone observes a disaster zone — and why. What it means for insurers and infrastructure owners in Asia."
     }
   },
+  "resources/space-insurance-black-box": {
+    "zh-hk": {
+      "title": "太空保險黑盒子：衛星停擺的獨立紀錄 | KANTAO",
+      "description": "ORBITInsure 與 Sector88 正在打造太空保險的「黑盒子」：一份獨立紀錄，記下衛星何時停擺。對參數式賠付與定價意味著什麼。"
+    },
+    "en": {
+      "title": "A Black Box for Space Insurance | KANTAO",
+      "description": "ORBITInsure and Sector88 are building an independent record of satellite outages. What it means for parametric cover and space insurance pricing."
+    }
+  },
   "resources/mda-chorus-tip-and-cue": {
     "zh-hk": {
       "title": "CHORUS 雙星雷達：一小時鎖定目標 | KANTAO",
