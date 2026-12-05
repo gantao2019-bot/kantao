@@ -2008,6 +2008,176 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
       "questions": []
     }
   },
+  "resources/terra-retires-27-year-record": {
+    "zh-hk":     {
+      "category": "觀點",
+      "title": "Terra 退役，27 年地球觀測紀錄的終章",
+      "intro": "2026 年 12 月 1 日，NASA 的 Terra 衛星停止採集新的科學數據。這顆衛星於 1999 年 12 月 18 日升空，原定任務只有六年，卻工作了將近 27 年——超過設計壽命四倍以上——留下人類有史以來由單一衛星建立的最長連續地球環境紀錄之一。",
+      "date": "2026-12-05",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "保險與再保險、資產管理，以及依賴長期地球觀測紀錄的團隊。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至 2026 年 12 月 5 日的公開報道，不構成投資、法律或技術建議。公司宣稱及任務計劃以相關方公布為準，並可能變更。",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "「看全貌」的旗艦",
+          "kind": "p",
+          "text": "Terra 是 NASA 地球觀測系統（Earth Observing System）的旗艦，任務是「看全貌」。五台儀器裝在同一平台上，把地球當成一個相互關聯的系統來觀測，而不是各自獨立的問題：MODIS 是陸地、海洋與大氣監測的主力中解析度成像儀；ASTER 觀測地表與高程；CERES 量度驅動氣候的輻射平衡；MISR 從九個角度看雲與氣溶膠；MOPITT 監測對流層的一氧化碳。山火警報、農作物監測、空氣質素預報、森林砍伐追蹤，以及今日碳核算所依據的氣候趨勢，背後都有它們的數據。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "紀錄的長度",
+          "kind": "p",
+          "text": "紀錄的長度，正是這次退役值得關注的原因。Terra 在約 700 公里高度完成了超過十萬圈軌道飛行，其最著名的產品——2002 年的「藍色彈珠」（Blue Marble）合成圖——是當時最精細的地球全貌真彩影像。原計劃其實是三顆衛星 AM-1、AM-2、AM-3，各工作五年，合共建立十五年的氣候紀錄；後兩顆從未建造。正如 NASA 的 Eric Moyer 在 2020 年所說：「我們只用一顆衛星——Terra——就做到了。」",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "退役的原因",
+          "kind": "p",
+          "text": "退役的原因並非故障，而是兩個平常的因素。衛星系統老化，軌道亦在漂移：NASA 自 2020 年起停止調整軌道傾角，Terra 於 2022 年 10 月離開晨間地球觀測衛星編隊，轉入較低軌道；其赤道穿越時間由原本上午 10 時 30 分，逐步提早至 2025 年底約上午 9 時，令新數據愈來愈難與舊紀錄對齊。部分儀器早已停用——MOPITT 於 2025 年 4 月完全關閉，ASTER 的熱紅外子系統亦於 2026 年 1 月永久斷電。未來數週，團隊將用剩餘燃料進一步降低軌道，於 2027 年 1 月關閉全部系統。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "檔案安全，延續待解",
+          "kind": "p",
+          "text": "檔案本身不會消失。NASA 表示全部 Terra 數據紀錄將繼續免費公開，已採集的觀測數據在截止日後仍可繼續處理。真正的問題不在過去的存取，而在未來的延續。NASA 正引導用戶轉向 VIIRS——搭載於 NASA 與 NOAA 聯合氣象衛星上的儀器——以及 Harmonized Landsat Sentinel-2 等產品。Terra 的「下午兄弟」Aqua 上仍有一台 MODIS 在運作，不過 NASA 早期的規劃亦預計 Aqua 的科學工作將於 2027 年結束。交接已籌備多年，NASA Earthdata 團隊亦已發布由 MODIS 轉向 VIIRS 的指引——但換感測器從來不是乾淨的替換。不同儀器看同一塊地面，結果總有細微差別；每一條長期趨勢，都要在新舊紀錄的接合處重新驗證。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "為什麼保險與資產管理要留意",
+          "kind": "p",
+          "text": "這一點，正是氣候科學圈以外讀者應該留意的。27 年的紀錄不只是歷史，更是量度變化的基線。為山火或洪水風險定價的保險公司、核查森林砍伐風險的資產管理人、驗證土地利用聲明的政府——他們依賴的是數十年如一日的連貫紀錄，而不只是某一天的準確數據。當建立基線的儀器停下來，紀錄的延續性就變成需要管理的風險，而非理所當然。由 MODIS 過渡到 VIIRS，提醒我們：氣候模型或保險產品背後的數據供應鏈，有一個硬件層，而硬件是會退役的。",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "同一週的另一面",
+          "kind": "p",
+          "text": "同一週也出現了另一面的消息。12 月 4 日，SpaceX 為加拿大 MDA Space 發射了雙星 Chorus 任務——一對可穿透雲層與黑夜的商業雷達衛星，預計 2027 年開始商業營運。商業星座無法取代公開的氣候基線——它們為付費用戶而建，不是為開放檔案——但它們正日益成為實際用戶所需的最新、最頻密觀測來源。未來十年的格局已漸清晰：公共任務建立長紀錄，商業系統在其上提供近實時的觀測層。",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "對香港讀者",
+          "kind": "p",
+          "text": "對香港讀者而言，實際要點很具體。如果你的工作涉及任何建基於 MODIS 的數據集——火災風險、植被、土地變化、空氣質素——現在就應確認供應商如何處理這次過渡，以及替代紀錄是否已對照 Terra 基線驗證過，而不只是簡單拼接。檔案是安全的，需要留意的是延續性。",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "結語",
+          "kind": "p",
+          "text": "Terra 被稱為地球軌道上最勤奮的衛星。這個稱號得來不易：它比自己的計劃多活了二十年，給了世界一條本來沒有任何單一任務能夠獨自建立的紀錄。衛星即將沉寂，它建立的紀錄，未來多年仍會被爭論、重新處理、反覆引用。",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "來源",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "NASA Terra, \"Terra Science Ends on December 1, 2026\", 2026-11. https://terra.nasa.gov/2026/11",
+            "NASA Earthdata, \"New Terra Observations to Cease on December 1, 2026\", 2026-11-17. https://www.earthdata.nasa.gov/data/alerts-outages/new-terra-observations-cease-december-1-2026",
+            "CNBC TV18, \"NASA retires Terra satellite after 27 years — 4x beyond planned lifespan\", 2026-12. https://www.cnbctv18.com/world/nasa-retires-terra-satellite-after-27-years-4x-beyond-planned-lifespan-20046162.htm",
+            "Technology.org, \"NASA's Terra Satellite Ends Science Operations\", 2026-12-01. https://www.technology.org/2026/12/01/nasa-terra-satellite-ends-science-operations-modis-27-years/",
+            "Spaceflight Now, \"SpaceX launches Canadian radar-imaging satellites from Cape Canaveral\", 2026-12-04. https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/"
+          ]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    },
+    "en":     {
+      "category": "Perspective",
+      "title": "Terra Retires After 27 Years",
+      "intro": "On 1 December 2026, NASA's Terra satellite stopped collecting new science data. Launched on 18 December 1999 for a planned six-year mission, it kept working for nearly 27 years — more than four times its design life — and leaves behind one of the longest continuous records of Earth's environment ever assembled from a single spacecraft.",
+      "date": "2026-12-05",
+      "readTime": "5 min read",
+      "audienceLabel": "Audience",
+      "audience": "Insurance, asset management and climate-data teams that rely on long Earth-observation records.",
+      "boundaryLabel": "Disclaimer",
+      "boundary": "This article is for general information only. It summarises public reporting as of 5 December 2026 and does not constitute investment, legal or technical advice. Company claims and mission plans are as announced by the parties involved and may change.",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "Breadth was the job",
+          "kind": "p",
+          "text": "Terra was the flagship of NASA's Earth Observing System, and its job was breadth. Five instruments rode on one platform, watching the planet as a connected system rather than as separate problems: MODIS, the moderate-resolution imager that became the workhorse of land, ocean and atmosphere monitoring; ASTER, for land surface and elevation; CERES, for the radiation balance that drives climate; MISR, for clouds and aerosols from nine angles; and MOPITT, for carbon monoxide in the troposphere. Together they produced the data behind wildfire alerts, crop monitoring, air-quality forecasts, deforestation tracking and the climate trends that underpin today's carbon accounting.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "The scale of the record",
+          "kind": "p",
+          "text": "The scale of the record is what makes the retirement matter. Terra completed well over 100,000 orbits at roughly 700 kilometres altitude, and its best-known product — the Blue Marble composite of 2002 — became the most detailed true-colour image of the whole Earth at the time. The original plan had called for three satellites, AM-1, AM-2 and AM-3, each lasting five years, to build a 15-year climate record. AM-2 and AM-3 were never built. As NASA's Eric Moyer put it in 2020, \"we still achieved this with just one satellite — Terra.\"",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "Two ordinary reasons",
+          "kind": "p",
+          "text": "The end came for two ordinary reasons, not a failure. The spacecraft's systems are ageing, and its orbit has been drifting since NASA stopped inclination adjustments in 2020. Terra left the morning constellation of Earth-observing satellites in October 2022 and moved to a lower orbit; its equator crossing time crept earlier from the original 10:30 a.m. slot to about 9 a.m. by late 2025, making fresh measurements harder to line up with the older ones. Some instruments were already gone — MOPITT was fully switched off in April 2025, and ASTER's thermal infrared subsystem was powered down in January 2026. Over the coming weeks the team will use Terra's remaining fuel to lower its orbit further, then switch off all systems in January 2027.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "The archive is safe; continuity is the question",
+          "kind": "p",
+          "text": "Nothing is being lost from the archive. NASA says all Terra data records will remain freely available, and processing of observations already collected can continue after the cutoff. The question is not access to the past but continuity into the future. NASA is steering users toward VIIRS, which flies on joint NASA–NOAA weather satellites, and toward products such as Harmonized Landsat Sentinel-2. A twin MODIS still operates on Aqua, Terra's afternoon sibling, though NASA's earlier planning also put the end of Aqua's science work in 2027. The handover has been years in the making, and NASA's Earthdata team has published guidance on moving from MODIS to VIIRS products — but a change of sensor is never a clean swap. Different instruments see the same ground slightly differently, and every long-term trend has to be re-checked across the join.",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "Why insurers and asset managers should care",
+          "kind": "p",
+          "text": "That is the part that should interest readers outside climate science. A 27-year record is not just history; it is the baseline against which change is measured. Insurers pricing wildfire or flood risk, asset managers checking deforestation exposure, governments verifying land-use claims — all of them depend on records that are consistent over decades, not just accurate on a given day. When the instrument that built the baseline stops, the continuity of the record becomes a risk to manage, not a given. The MODIS-to-VIIRS transition is a reminder that the data supply chain behind a climate model or an insurance product has a hardware layer, and hardware retires.",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "A counterweight the same week",
+          "kind": "p",
+          "text": "There is a counterweight, and it arrived the same week. On 4 December, SpaceX launched MDA Space's two-satellite Chorus mission, a commercial radar pair that sees through cloud and darkness and is expected to begin commercial operations in 2027. Commercial constellations cannot replace a public climate baseline — they are built for paying customers, not open archives — but they are increasingly the source of the fresh, frequent observations that working users need. The pattern of the next decade is becoming clear: public missions set the long record, commercial systems supply the near-real-time layer on top of it.",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "For Hong Kong readers",
+          "kind": "p",
+          "text": "For Hong Kong readers, the practical point is narrow. If your work touches any dataset built on MODIS — fire risk, vegetation, land change, air quality — check now what your supplier is doing about the transition, and whether the replacement record has been validated against the Terra baseline rather than simply stitched to it. The archive is safe. The continuity is the part that needs attention.",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "The record outlives the satellite",
+          "kind": "p",
+          "text": "Terra was called the hardest-working satellite in Earth orbit. It earned the title by outlasting its own plan by two decades, and by giving the world a record that no single mission was ever meant to produce alone. The satellite is going quiet. The record it built will be argued over, reprocessed and relied on for years.",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "NASA Terra, \"Terra Science Ends on December 1, 2026\", 2026-11. https://terra.nasa.gov/2026/11",
+            "NASA Earthdata, \"New Terra Observations to Cease on December 1, 2026\", 2026-11-17. https://www.earthdata.nasa.gov/data/alerts-outages/new-terra-observations-cease-december-1-2026",
+            "CNBC TV18, \"NASA retires Terra satellite after 27 years — 4x beyond planned lifespan\", 2026-12. https://www.cnbctv18.com/world/nasa-retires-terra-satellite-after-27-years-4x-beyond-planned-lifespan-20046162.htm",
+            "Technology.org, \"NASA's Terra Satellite Ends Science Operations\", 2026-12-01. https://www.technology.org/2026/12/01/nasa-terra-satellite-ends-science-operations-modis-27-years/",
+            "Spaceflight Now, \"SpaceX launches Canadian radar-imaging satellites from Cape Canaveral\", 2026-12-04. https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/"
+          ]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    }
+  },
   "resources/space-insurance-black-box": {
     "zh-hk": {
       "category": "觀點",
@@ -3736,6 +3906,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-05",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "Terra 退役，27 年地球觀測紀錄的終章",
+        "desc": "2026 年 12 月 1 日，NASA 的 Terra 衛星停止採集新的科學數據。這顆衛星於 1999 年 12 月 18 日升空，原定任務只有六年，卻工作了將近 27 年——超過設計壽命四倍以上——留下人類有史以來由單一衛星建立的最長連續地球環境紀錄之一。",
+        "href": "resources/terra-retires-27-year-record"
+      },
+      {
+        "type": "觀點",
         "date": "2026-12-04",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -3885,6 +4064,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-05",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "Terra Retires After 27 Years",
+        "desc": "On 1 December 2026, NASA's Terra satellite stopped collecting new science data. Launched on 18 December 1999 for a planned six-year mission, it kept working for nearly 27 years — more than four times its design life — and leaves behind one of the longest continuous records of Earth's environment ever assembled from a single spacecraft.",
+        "href": "resources/terra-retires-27-year-record"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-04",

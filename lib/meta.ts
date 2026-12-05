@@ -315,6 +315,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
       "description": "ORBITInsure and Sector88 are building an independent record of satellite outages. What it means for parametric cover and space insurance pricing."
     }
   },
+  "resources/terra-retires-27-year-record": {
+    "zh-hk": {
+      "title": "Terra 退役：27 年地球觀測紀錄的終章 | KANTAO",
+      "description": "NASA Terra 衛星於 12 月 1 日結束 27 年科學觀測。MODIS 時代落幕，對氣候紀錄、保險與資產監測用戶意味著什麼。"
+    },
+    "en": {
+      "title": "Terra Retires After 27 Years | KANTAO",
+      "description": "NASA's Terra satellite stopped collecting science data on 1 December after 27 years. What the end of the MODIS era means for climate records and EO users."
+    }
+  },
   "resources/mda-chorus-tip-and-cue": {
     "zh-hk": {
       "title": "CHORUS 雙星雷達：一小時鎖定目標 | KANTAO",
