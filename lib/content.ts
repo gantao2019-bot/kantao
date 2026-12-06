@@ -2178,6 +2178,206 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
       "questions": []
     }
   },
+  "resources/orbital-ai-sar-cross-operator": {
+    "zh-hk":     {
+      "category": "觀點",
+      "title": "衛星互助算力——雷達影像不再先落地",
+      "intro": "2026 年 12 月 3 日，三家公司簽署了一份意向書，要做一件地球觀測行業談了多年、卻從未真正試過的事：讓一家營運商的衛星，處理另一家營運商的數據——在軌道上完成，不必先傳回地面。",
+      "date": "2026-12-06",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "海事監測、災害應變與保險團隊，以及關注衛星數據供應鏈的香港及亞太讀者。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至 2026 年 12 月 6 日的公開報道，不構成投資、法律或技術建議。公司宣稱及任務計劃以相關方公布為準，並可能變更。",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "意向書說了什麼",
+          "kind": "p",
+          "text": "三方是美國發射與衛星基建公司 Phantom Space、歐洲在軌 AI 公司 Ubotica，以及日本雷達衛星營運商 Synspective 的美國分支。按計劃，Synspective 的第三代 StriX 雷達衛星會把合成孔徑雷達（SAR）數據，經星間鏈路直接傳給 Phantom Space 的 Phantom Cloud 在軌計算網絡的首兩顆衛星；Ubotica 的在軌 AI 在那裡處理雷達影像，再把結果傳回 Synspective 的衛星，或直接下傳地面站。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "先說清楚：這是什麼，不是什麼",
+          "kind": "p",
+          "text": "先把話說清楚：這是一份示範任務的意向書，不是一個已升空的系統，更不是一項商業服務。發射日期尚未公布。值得注意的是它指出的方向——它改寫了一個基本問題的答案：地球觀測到底發生在哪裡？",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "地面管線的空隙",
+          "kind": "p",
+          "text": "在行業的大部分歷史裡，答案是：地面。雷達衛星是強大的感測器，卻拖著一條緩慢的管線。SAR 能穿透雲層、無懼黑夜，是海事監測、災害應變和基建監察的首選感測器；但它產生的數據量龐大，按慣常路徑——下傳地面站、數據中心處理、數小時後交付產品——「看到」與「看懂」之間始終隔著一段空隙。在海事安全領域，這段空隙就是全部問題所在：一艘關掉識別訊號的船，在影像下載與分析所需的幾小時內，早就駛出很遠。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "兩個方向收窄空隙",
+          "kind": "p",
+          "text": "這次擬議的任務從兩個方向收窄這段空隙。第一，把分析搬上軌道，傳下來的是一份評估，而不是原始數據。第二，更不尋常的是，把工作拆給不同營運商：擁有感測器的公司，不必同時擁有電腦。Phantom Cloud 的衛星將成為其他營運商星座數據的計算節點——替代地面處理，也替代經地球同步衛星中繼。Ubotica 行政總裁 Fintan Buckley 的說法是，在軌處理影像已經示範過，下一步是「讓衛星互相協作」。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "示範的應用：黑船",
+          "kind": "p",
+          "text": "示範任務選定的應用場景把這一點說得很具體。Synspective 的衛星觀測一片海域，把雷達數據傳給 Phantom 的衛星，Ubotica 的 AI 結合船舶自動識別系統（AIS）數據或 Phantom Cloud 自身相機的光學影像一併處理。於是，一艘「黑船」——不廣播位置的船——的速度、航向與外觀，可以用來指示另一顆衛星繼續跟蹤。對海軍與海岸警衛隊而言，賣點是對專屬經濟區更持續的監測，以及對海底電纜、管道等關鍵基建更早的預警。",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "不只是更快的圖",
+          "kind": "p",
+          "text": "同一邏輯也適用於三方點名的另外兩個應用：災害監測與關鍵基建保護。重點不在於一幅更清晰的圖，而在於從成像到決策的時間縮短——而在更完整的版本裡，決策本身由衛星作出。Ubotica 表示，其 AI 將在軌探測與評估，評估結果可用於觸發後續自主觀測：不同星座的衛星組成一個「異構系統，自行觀測、決策、鎖定重訪目標，全程無需地面介入」。",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "該停下來想一想的問題",
+          "kind": "p",
+          "text": "最後那句話值得停下來想一想。跨營運商的自主任務調度，比更快的處理是一個更大的主張，也帶來一份意向書回答不了的問題：當一家營運商的衛星重新調度另一家的衛星，責任誰負？兩位客戶同時想要同一感測器時，優先順序誰定？在別人硬件上運行的模型所做的決定，如何審計？三方談的是一次示範，而示範正是提出這些問題的合適規模。但一旦概念從試點走向服務，行業應該預期這些問題會被大聲追問——因為它們正是過去每一次跨星座共享任務調度嘗試所卡住的地方。",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "商業問題",
+          "kind": "p",
+          "text": "技術問題之下還有一個商業問題。Phantom Space 正在打造垂直整合模式——運載火箭、衛星平台與在軌計算星座——其聯合創始人兼行政總裁 Jim Cantrell 把這次合作形容為邁向「數碼化在軌商業新時代」的一步。在軌算力成為可租用的公用設施、供從未安裝自家處理器的星座使用，這個想法確實新穎。它能否成為一門生意，取決於一件不浪漫的事：是否有足夠多的營運商寧願向第三方租用算力，也不願等下一次地面站過境。這是一筆成本與可靠性的賬，不是願景宣言，要由示範任務的實際表現來結算。",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "同一週的第二個數據點",
+          "kind": "p",
+          "text": "同一週還有第二個指向相同方向的數據點。同樣在 12 月 3 日，NEC 宣布開發出一項 AI 技術，整合衛星、無人機等數據以支援災害應變決策，並按情況變化選擇觀測方式——夜間大範圍評估用雷達衛星，細看某條道路用無人機。NEC 計劃在 2027 財政年度開始提供其中部分功能。兩則消息性質不同——一個是太空任務，一個是地面系統——但前提相同：地球觀測的瓶頸已不再是採集影像，而是夠快地理解影像、快到可以據此行動。",
+          "items": []
+        },
+        {
+          "n": "10",
+          "heading": "對香港及亞太讀者",
+          "kind": "p",
+          "text": "對香港及亞太讀者而言，實際的解讀很窄。現階段不要把在軌 AI 當作產品來買——市面上還沒有這樣的產品。但要把它看作數據供應鏈的變化。一旦情報開始在軌道上生產，海事、基建與保險的近實時監測，其延遲與定價都會改變，而這種改變將透過這類合作到來，而非某一家公司的路線圖。未來一年，問任何地球觀測供應商的問題都很簡單：你們的處理發生在哪裡？衛星看到一樣東西，到你們告訴我那是什麼，中間隔了多久？能用分鐘而不是小時回答這個問題的公司，將定下下一個市場的規則。",
+          "items": []
+        },
+        {
+          "n": "11",
+          "heading": "結語",
+          "kind": "p",
+          "text": "這篇報導裡的衛星尚未升空。但它們承載的想法——網絡本身，而非單顆衛星，才是感測器——已經由三家公司公開簽署，值得留意。",
+          "items": []
+        },
+        {
+          "n": "12",
+          "heading": "來源",
+          "kind": "list",
+          "text": "",
+          "items": ["Autonomy Global, \"Ubotica, Phantom Space, and Synspective to demonstrate distributed orbital compute to enable AI-powered Synthetic Aperture Radar intelligence\", 2026-12-03. https://www.autonomyglobal.co/ubotica-phantom-space-and-synspective-to-demonstrate-distributed-orbital-compute-to-enable-ai-powered-synthetic-aperture-radar-intelligence/", "SpaceFOMO, \"Phantom Space, Ubotica, and Synspective sign LOI for orbital AI SAR data processing demo\", 2026-12-05. https://spacefomo.com/moments/phantom-space-partnership-dec2026", "Via Satellite, \"SpaceX Launches MDA Space's Chorus SAR Mission\", 2026-12-04. https://www.satellitetoday.com/launch/2026/12/04/spacex-launches-mda-spaces-chorus-sar-mission/", "JCN Newswire / NEC, \"NEC develops AI technology to autonomously obtain information needed for rescue and decision-making in response to changing disaster conditions\", 2026-12-03. https://crweworld.com/article/news-provided-by-jcn-newswire/3970634/nec-develops-ai-technology-to-autonomously-obtain-information-needed-for-rescue-and-decision-making-in-response-to-changing-disaster-conditions-helping-to-accelerate-disaster-response"]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    },
+    "en":     {
+      "category": "Perspective",
+      "title": "When Satellites Process Each Other's Radar Data",
+      "intro": "On 3 December 2026, three companies signed a letter of intent to do something the Earth-observation industry has talked about for years but never quite tried: let one operator's satellite process another operator's data, in orbit, without sending it to Earth first.",
+      "date": "2026-12-06",
+      "readTime": "5 min read",
+      "audienceLabel": "Audience",
+      "audience": "Maritime monitoring, disaster response and insurance teams, and Hong Kong and Asia-Pacific readers watching the satellite data supply chain.",
+      "boundaryLabel": "Disclaimer",
+      "boundary": "This article is for general information only. It summarises public reporting as of 6 December 2026 and does not constitute investment, legal or technical advice. Company claims and mission plans are as announced by the parties involved and may change.",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "What the letter of intent says",
+          "kind": "p",
+          "text": "The three are Phantom Space, a US launch and satellite infrastructure company; Ubotica, a European orbital-AI company; and Synspective USA, the US arm of the Japanese radar satellite operator. Under the plan, Synspective's third-generation StriX radar satellites would transmit synthetic aperture radar (SAR) data directly to the first two satellites of Phantom Space's Phantom Cloud orbital computing network, via inter-satellite links. Ubotica's onboard AI would process the radar imagery there, in orbit, and send the results back — either to Synspective's satellites or down to ground stations.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "What it is, and what it is not",
+          "kind": "p",
+          "text": "It is worth stating plainly what this is and what it is not. It is a letter of intent for a demonstration mission, not a launched system and not a commercial service. No launch date has been announced. What matters is the direction it points in, because it changes the answer to a basic question: where does Earth observation actually happen?",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "The gap in the ground pipeline",
+          "kind": "p",
+          "text": "For most of the industry's history, the answer has been: on the ground. A radar satellite is a powerful sensor with a slow pipeline. SAR can see through cloud and darkness, which makes it the sensor of choice for maritime monitoring, disaster response and infrastructure watch. But the data it produces is heavy, and the usual route — downlink to a ground station, process in a data centre, deliver a product hours later — leaves a gap between seeing something and knowing what it means. In maritime security, that gap is the whole problem: a vessel that switches off its identification signal can move a long way in the hours it takes for an image to be downloaded and analysed.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "Two ways to close the gap",
+          "kind": "p",
+          "text": "The proposed mission attacks that gap in two ways. First, it moves the analysis into orbit, so what comes down is an assessment rather than raw data. Second, and more unusually, it splits the work across operators: the company that owns the sensor does not have to own the computer. Phantom Cloud's satellites would act as compute nodes for data collected by someone else's constellation — an alternative to processing on the ground or relaying through geostationary satellites. As Ubotica's CEO Fintan Buckley put it, the step after demonstrating AI processing of imagery in orbit is \"enabling satellites to work together.\"",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "The demonstration case: dark vessels",
+          "kind": "p",
+          "text": "The demonstration's chosen application makes the point concrete. A Synspective satellite observes a maritime area and sends the radar data to a Phantom satellite, where Ubotica's AI processes it alongside other sources such as vessel identification (AIS) data or optical imagery from Phantom Cloud's own cameras. The speed, heading and appearance of a \"dark vessel\" — one not broadcasting its position — could then be used to cue another satellite to keep watching it. For navies and coastguards, the pitch is more persistent monitoring of exclusive economic zones and earlier warnings around subsea cables, pipelines and other critical infrastructure.",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "Not just a faster picture",
+          "kind": "p",
+          "text": "The same logic extends to disaster monitoring and infrastructure protection, the other applications the companies name. The point in each case is not a better picture. It is a shorter interval between the picture and the decision — and, in the fuller version of the idea, a decision taken by the satellites themselves. Ubotica says its AI would detect and assess in orbit, and that the assessment could trigger follow-up observations autonomously: satellites across different constellations acting, in its words, \"as one heterogeneous system that observes, decides, and targets re-observations, all without ground in the loop.\"",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "Questions worth pausing over",
+          "kind": "p",
+          "text": "That last phrase deserves a pause. Autonomous tasking across operators is a bigger claim than faster processing, and it raises questions no letter of intent answers: who is liable when one operator's satellite retasks another's, how is priority decided when two customers want the same sensor, and how do you audit a decision made by a model running on someone else's hardware? The companies describe a demonstration, and a demonstration is the right scale for those questions. But the industry should expect them to be asked loudly once the concept moves from a pilot to a service, because they are the same questions that have slowed every previous attempt to share tasking across constellations.",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "The commercial question underneath",
+          "kind": "p",
+          "text": "There is also a commercial question underneath the technical one. Phantom Space is building a vertically integrated model — launch vehicles, satellite platforms and an orbital computing constellation — and its CEO, Jim Cantrell, frames the partnership as a step toward \"a new era of digital, on-orbit commerce.\" The idea that compute in orbit becomes a rentable utility, available to constellations that never installed their own processors, is genuinely new. Whether it becomes a business depends on something unglamorous: whether enough operators would rather rent compute from a third party than wait for a ground pass. That is a cost and reliability calculation, not a vision statement, and it will be settled by the demonstration's actual performance.",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "A second data point the same week",
+          "kind": "p",
+          "text": "The week offered a second data point in the same direction. On the same day, 3 December, NEC announced AI technology that integrates satellite, drone and other data to support disaster response decisions, selecting observation methods as conditions change — a radar satellite for wide-area assessment at night, a drone for a detailed look at a road. NEC plans to begin providing some of those functions in fiscal 2027. The two announcements are different in kind — one is a space mission, the other a ground system — but they share a premise: the bottleneck in Earth observation is no longer collecting the image. It is deciding what the image means, fast enough to act on.",
+          "items": []
+        },
+        {
+          "n": "10",
+          "heading": "For Hong Kong and Asia-Pacific readers",
+          "kind": "p",
+          "text": "For readers in Hong Kong and across Asia-Pacific, the practical read is narrow. Do not buy into orbital AI as a product yet; there is nothing to buy. Do watch it as a change in the data supply chain. If intelligence starts being produced in orbit, the latency and the pricing of near-real-time monitoring — for shipping, for infrastructure, for insurance — will change, and the change will arrive through partnerships like this one rather than through a single company's roadmap. The question to ask any EO supplier in the next year is simple: where does your processing happen, and how long is the interval between your satellite seeing something and you telling me what it is? The companies that can answer that question in minutes rather than hours will set the terms of the next market.",
+          "items": []
+        },
+        {
+          "n": "11",
+          "heading": "The network is the sensor",
+          "kind": "p",
+          "text": "The satellites in this story have not flown yet. But the idea they carry — that the network, not the individual spacecraft, is the sensor — has now been signed, by three companies, in public. That is worth watching.",
+          "items": []
+        },
+        {
+          "n": "12",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": ["Autonomy Global, \"Ubotica, Phantom Space, and Synspective to demonstrate distributed orbital compute to enable AI-powered Synthetic Aperture Radar intelligence\", 2026-12-03. https://www.autonomyglobal.co/ubotica-phantom-space-and-synspective-to-demonstrate-distributed-orbital-compute-to-enable-ai-powered-synthetic-aperture-radar-intelligence/", "SpaceFOMO, \"Phantom Space, Ubotica, and Synspective sign LOI for orbital AI SAR data processing demo\", 2026-12-05. https://spacefomo.com/moments/phantom-space-partnership-dec2026", "Via Satellite, \"SpaceX Launches MDA Space's Chorus SAR Mission\", 2026-12-04. https://www.satellitetoday.com/launch/2026/12/04/spacex-launches-mda-spaces-chorus-sar-mission/", "JCN Newswire / NEC, \"NEC develops AI technology to autonomously obtain information needed for rescue and decision-making in response to changing disaster conditions\", 2026-12-03. https://crweworld.com/article/news-provided-by-jcn-newswire/3970634/nec-develops-ai-technology-to-autonomously-obtain-information-needed-for-rescue-and-decision-making-in-response-to-changing-disaster-conditions-helping-to-accelerate-disaster-response"]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    }
+  },
   "resources/space-insurance-black-box": {
     "zh-hk": {
       "category": "觀點",
@@ -3906,6 +4106,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-06",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "衛星互助算力——雷達影像不再先落地",
+        "desc": "2026 年 12 月 3 日，三家公司簽署了一份意向書，要做一件地球觀測行業談了多年、卻從未真正試過的事：讓一家營運商的衛星，處理另一家營運商的數據——在軌道上完成，不必先傳回地面。",
+        "href": "resources/orbital-ai-sar-cross-operator"
+      },
+      {
+        "type": "觀點",
         "date": "2026-12-05",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -4064,6 +4273,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-06",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "When Satellites Process Each Other's Radar Data",
+        "desc": "On 3 December 2026, three companies signed a letter of intent to do something the Earth-observation industry has talked about for years but never quite tried: let one operator's satellite process another operator's data, in orbit, without sending it to Earth first.",
+        "href": "resources/orbital-ai-sar-cross-operator"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-05",

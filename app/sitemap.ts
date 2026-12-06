@@ -35,6 +35,7 @@ const PATHS = [
   "/resources/nec-ai-disaster-observation",
   "/resources/space-insurance-black-box",
   "/resources/terra-retires-27-year-record",
+  "/resources/orbital-ai-sar-cross-operator",
   "/ai-facts",
   "/contact",
   "/privacy",
@@ -55,6 +56,7 @@ const LAST_MODIFIED: Record<string, string> = {
   "/resources/nec-ai-disaster-observation": "2026-12-03",
   "/resources/space-insurance-black-box": "2026-12-04",
   "/resources/terra-retires-27-year-record": "2026-12-05",
+  "/resources/orbital-ai-sar-cross-operator": "2026-12-06",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {

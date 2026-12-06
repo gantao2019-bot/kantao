@@ -325,6 +325,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
       "description": "NASA's Terra satellite stopped collecting science data on 1 December after 27 years. What the end of the MODIS era means for climate records and EO users."
     }
   },
+  "resources/orbital-ai-sar-cross-operator": {
+    "zh-hk": {
+      "title": "衛星在軌互助算力：雷達影像不再先落地 | KANTAO",
+      "description": "Phantom Space、Ubotica 與 Synspective 簽署意向書，計劃讓不同營運商的衛星在軌直接處理雷達影像。對海事監測與災害應變用戶意味著什麼。"
+    },
+    "en": {
+      "title": "When Satellites Process Each Other's Radar Data | KANTAO",
+      "description": "Three firms plan to process radar imagery with AI in orbit, across operators. Why moving the decision off the ground matters for maritime and disaster users."
+    }
+  },
   "resources/mda-chorus-tip-and-cue": {
     "zh-hk": {
       "title": "CHORUS 雙星雷達：一小時鎖定目標 | KANTAO",
