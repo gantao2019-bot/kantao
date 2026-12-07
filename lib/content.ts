@@ -2178,6 +2178,150 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
       "questions": []
     }
   },
+  "resources/adaspace-teleai-ai-flow-in-orbit": {
+    "zh-hk":     {
+      "category": "觀點",
+      "title": "影片在軌解碼：星算衛星完成生成式傳輸首驗",
+      "intro": "2026 年 12 月 2 日，一家在香港上市的衛星公司與中國電信的人工智能研究院公布了一件聽起來很小、其實不小的事：他們在軌道上解碼了一段影片。成都衛星製造商國星宇航（Adaspace，06935.HK，11 月 13 日在港上市）與中國電信人工智能研究院（TeleAI）表示，雙方完成了一次星地協同試驗：地面站先用 AI 把高清影片編碼成一段輕量的「token 流」，上傳到國星宇航「星算」計劃的一顆計算衛星；衛星用星上算力在軌解碼、重建影片，再通過下行鏈路分發給地面接收節點。兩家公司稱，這是中國首次星地生成式傳輸的在軌驗證。",
+      "date": "2026-12-07",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "應急通信、海事與能源監測團隊，以及關注軌道算力與香港上市衛星公司的香港及亞太讀者。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至 2026 年 12 月 7 日的公開報道，不構成投資、法律或技術建議。公司宣稱及性能數字以相關方公布為準，未經第三方獨立驗證，並可能變更。",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "工作地點的移動",
+          "kind": "p",
+          "text": "關鍵在於工作地點的移動。此前這類生成式解碼主要在地面終端完成：發送端用 AI 把影片壓成 token，具備解碼硬件的接收端再把它還原。這次試驗裡，接收端是一顆衛星。TeleAI 提供 AI Flow（智傳網）的編解碼模型，國星宇航提供衛星、星上算力與下行鏈路。早在 11 月 18 日，TeleAI 已表示在一顆低軌衛星上部署了 AI Flow 解碼模型，並在軌從 token 流重建了影片；這次試驗則把完整鏈路——任務安全審查、上傳、星上推理、結果下行——一次跑通，據稱全部在一個軌道週期內完成。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "性能數字是公司自述",
+          "kind": "p",
+          "text": "公司公布的性能數字頗為亮眼，但應當作公司自述來讀：1080p 高清影片壓縮比約 40 倍，在不足 100 kbps 的鏈路下仍能穩定傳輸高清畫面。TeleAI 曾表示，地面網絡中斷時，AI Flow 可在不足 100 kbps 的衛星鏈路上實時傳輸 1080p 影片。公司未公布所用衛星的名稱，也未說明重建影片的時長，且數字未經第三方獨立驗證。這個保留不是附註，而是讀一次首驗的正確方式。",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "最稀缺的是帶寬",
+          "kind": "p",
+          "text": "為甚麼重要？因為衛星通信最稀缺的資源不是算力，而是帶寬——而帶寬最緊張的地方，正是最需要衛星的地方。災害中地面網絡中斷時，或遠洋船舶、管道隊伍、森林消防隊只有一條細窄衛星鏈路時，傳完整影片往往不可能。傳「智能」而不傳「數據」——只發一段 token 流，由接收端展開——是一種答案；把解碼搬到軌道上是第二種答案：衛星只需重建一次影片，再用下行鏈路分發給多個地面接收節點，而不必每個接收端都自備解碼硬件、各自接收一份數據流。用 TeleAI 負責人李學龍（同時任中國電信首席技術官）的說法，目標是從「衛星只管感知、地面負責計算」，走向「衛星為地面用戶計算」。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "商業線索",
+          "kind": "p",
+          "text": "這裡還有一條商業線索，值得跟進，因為它決定這件事會不會變成服務。國星宇航「星算」計劃在軌已有 20 顆衛星，合計算力近 50 POPS（每秒千萬億次運算），據 11 月 25 日公司公告。11 月，中國信息通信研究院公布了該計劃第二批衛星的首批第三方測試數據，包括一顆衛星在單個軌道週期內連續訓練模型 45 分 33 秒。上市前，公司已手握 114 顆 AI 衛星訂單，價值人民幣 34.8 億元。本次上市募資約 7.5 億港元——發行 3,012.1 萬股 H 股，每股 24.90 港元，首日收市 24.02 港元。但至少在公開層面，公司尚未有一份客戶為星算算力付費的商業合同。雙方表示將繼續開展星地生成式傳輸與軌道計算的試驗；若中國電信為星算算力付費，將是這項技術產生收入的第一個信號，也是檢驗「太空算力、地面應用」是生意還是演示項目的第一道考題。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "標準尚未有答案",
+          "kind": "p",
+          "text": "另一項未決的是標準。12 月 2 日報道此事的《21世紀經濟報道》持審慎態度：中國第二階段 6G 技術試驗涵蓋天地一體組網與算網融合，但星上解碼尚未列入測試項目，標準也未明確生成式推理應由誰在軌執行、如何調度。該報列出的可能用途包括應急通信、遠洋船隊、油氣管道與森林火災監測——並指出目前一項也未落地。從一項驗證過的技術到一項部署的服務，距離正在於此：技術已證明在一個軌道週期內跑得通一次；規則、接收端與付費客戶還不存在。",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "對香港及亞太讀者",
+          "kind": "p",
+          "text": "對香港及亞太讀者而言，實際的讀法有三點。第一，這是一家香港上市公司在公開場合做驗證，其披露——以及第三方驗證的缺席——在未來數月都容易追蹤。第二，這次試驗與本週其他軌道算力新聞方向一致，但性質不同：不是計劃或意向書，而是一次已完成、並公布了指標的試驗，儘管指標仍屬初步。第三，最有價值的應用——把影片送到地面網絡中斷的人手裡——恰恰是經濟上最難的一環，因為最需要它的人最付不起衛星容量。這道缺口最終由電信運營商、政府合同還是保險公司來填，比下一個壓縮比數字更能說明市場。",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "結語",
+          "kind": "p",
+          "text": "這顆衛星解碼了一段影片，又把它送了回來。行業的下一個問題比技術更簡單：下一顆由誰付費，又載著甚麼？",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "來源",
+          "kind": "list",
+          "text": "",
+          "items": ["ACN Newswire / Adaspace, \"Adaspace and China Telecom Tap Space-Based Computing for AI Flow for the First Time\", 2026-12-02. https://www.tradingview.com/news/reuters.com,2026-12-02:newsml_ACN112008:0-adaspace-and-china-telecom-tap-space-based-computing-for-ai-flow-for-the-first-time/", "China Daily, \"China tests space-ground AI video transmission technology\", 2026-12-02. https://www.chinadaily.com.cn/a/202612/02/WS6b101982e4b03ebf8519fef6.html", "EastFrontier, \"China's Adaspace and China Telecom Run AI Video Decoding on an Orbiting Satellite\", 2026-12-04. https://eastfrontier.com/2026/12/04/chinas-adaspace-and-china-telecom-run-ai-video-decoding-on-an-orbiting-satellite/", "The Evening Leader / ACN Newswire, \"ADASpace, China Telecom Validate AI Flow's Space-Based Computing for AI Communications\", 2026-12-03. https://business.theeveningleader.com/theeveningleader/article/acnnewswire-2026-12-3-adaspace-china-telecom-validate-ai-flows-space-based-computing-for-ai-communications"]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    },
+    "en":     {
+      "category": "Perspective",
+      "title": "Video Decoded in Orbit: Adaspace and TeleAI Test AI Flow",
+      "intro": "On 2 December 2026, a Hong Kong-listed satellite company and China Telecom's artificial intelligence institute announced something that sounds small and is not: they decoded a video in orbit. Adaspace (06935.HK), the Chengdu satellite maker that listed in Hong Kong on 13 November, and TeleAI, China Telecom's Institute of Artificial Intelligence, said they had completed a satellite–ground trial in which a ground station encoded high-definition video into a compact AI \"token stream\", uploaded it to one of Adaspace's Star-Compute (星算) computing satellites, and had the satellite decode it and reconstruct the video in orbit — before sending the finished video back down to receiving nodes on the ground. The companies describe it as China's first in-orbit validation of satellite–ground generative transmission.",
+      "date": "2026-12-07",
+      "readTime": "5 min read",
+      "audienceLabel": "Audience",
+      "audience": "Emergency communications, maritime and energy monitoring teams, and Hong Kong and Asia-Pacific readers following orbital computing and Hong Kong-listed satellite companies.",
+      "boundaryLabel": "Disclaimer",
+      "boundary": "This article is for general information only. It summarises public reporting as of 7 December 2026 and does not constitute investment, legal or technical advice. Company claims and performance figures are as announced by the parties involved, have not been independently verified by a third party, and may change.",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "Where the work moved",
+          "kind": "p",
+          "text": "The detail that matters is where the work moved. Until now, this kind of generative decoding has been done mainly on ground terminals. The video is compressed by AI at the sending end into tokens — units a generative model can later expand back into images — and a receiver with decoding hardware rebuilds it. In this trial, the receiver was a satellite. TeleAI supplied the AI Flow (智傳網) encoding and decoding models; Adaspace supplied the satellite, its onboard computing capacity and the downlink. TeleAI had already shown part of the idea on 18 November, when it said it had deployed an AI Flow decoding model on a low-orbit satellite and rebuilt video from a token stream on board. This week's test took the full chain — task safety review, upload, onboard inference, downlink — and ran it end to end, which the companies say was completed within a single orbital period.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "Performance figures, as the companies state them",
+          "kind": "p",
+          "text": "The performance figures the companies released are striking, and they should be read as the companies' own claims. The trial compressed 1080p video by about 40 times and still delivered it in high definition over links of under 100 kilobits per second. TeleAI has said AI Flow can carry 1080p video in real time over satellite links below 100 kbps when ground networks are down. The companies did not name the satellite used, did not say how long the reconstructed video ran, and none of the figures has been independently verified by a third party. That caveat is not a footnote; it is the correct way to read a first test.",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "Bandwidth is the scarce resource",
+          "kind": "p",
+          "text": "Why does it matter? Because the scarce resource in satellite communications is not computing power — it is bandwidth, and it is worst exactly where satellites are most needed. When a ground network fails in a disaster, or when a ship at sea, a pipeline crew or a forest-fire team has only a thin satellite link, sending full video is often impossible. Transmitting intelligence instead of data — a token stream the receiver expands — is one answer. Moving the decoding into orbit adds a second one: the satellite can rebuild the video once and distribute it to many ground receivers through its downlink, instead of each receiver needing its own decoding hardware and its own copy of the stream. As TeleAI's head Li Xuelong, who is also China Telecom's chief technology officer, has put it, the aim is to move from satellites that only sense while the ground computes, to satellites that compute for users on the ground.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "The commercial thread",
+          "kind": "p",
+          "text": "There is a commercial thread here as well, and it is worth following because it is the part that will decide whether this becomes a service. Adaspace's Star-Compute programme has 20 satellites in orbit with combined computing power of nearly 50 POPS (peta-operations per second), according to a company announcement on 25 November. In November, the China Academy of Information and Communications Technology published the first third-party test data from the programme's second group of satellites, including 45 minutes and 33 seconds of continuous model training on one satellite during a single orbit. Before its listing, Adaspace held orders for 114 AI satellites worth RMB 3.48 billion. The listing itself raised about HK$750 million gross — 30.121 million H shares at HK$24.90 each — and the shares closed their first day at HK$24.02. What the company does not yet have, at least publicly, is a commercial contract in which a customer pays for Star-Compute capacity. The companies say they will run further tests of satellite-to-ground generative transmission and orbital computing. A contract under which China Telecom pays for that capacity would be the first sign the technology is producing revenue — and the first test of whether \"compute in space for use on Earth\" is a business or a demonstration programme.",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "The standards question",
+          "kind": "p",
+          "text": "The standards question is the other open item. The 21st Century Business Herald, which reported the result on 2 December, was cautious: China's second-phase 6G technology trials cover integrated space-and-ground networks and the merger of computing and communications, but onboard decoding is not yet one of the test items, and standards do not yet say who should run generative inference in orbit or how it should be scheduled. The paper listed emergency communications, ocean shipping fleets, oil and gas pipelines and forest-fire monitoring as possible uses — and noted that none has been deployed. That is the honest distance between a validated technique and a deployed service: the technique has now been shown to work once, in one orbit; the rules, the receivers and the paying customers do not yet exist.",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "For readers in Hong Kong and Asia-Pacific",
+          "kind": "p",
+          "text": "For readers in Hong Kong and across Asia-Pacific, the practical read is specific. First, this is a Hong Kong-listed company doing its proving in public, which makes its disclosures — and the absence of third-party verification — easy to track in the months ahead. Second, the test is a data point in the same direction as the week's other orbital-computing news, but it is a different kind of data point: not a plan or a letter of intent, but a completed trial with disclosed metrics, however provisional. Third, the application that would matter most — video reaching people whose ground networks are down — is precisely the one where the economics are hardest, because the users who need it most are the least able to pay for satellite capacity. Whether that gap is closed by a telecom operator, a government contract or an insurer will tell us more about the market than the next compression ratio will.",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "Conclusion",
+          "kind": "p",
+          "text": "The satellite in this story decoded a video and sent it back down. The industry's next question is simpler than the technology: who pays for the next one, and what does it carry?",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": ["ACN Newswire / Adaspace, \"Adaspace and China Telecom Tap Space-Based Computing for AI Flow for the First Time\", 2026-12-02. https://www.tradingview.com/news/reuters.com,2026-12-02:newsml_ACN112008:0-adaspace-and-china-telecom-tap-space-based-computing-for-ai-flow-for-the-first-time/", "China Daily, \"China tests space-ground AI video transmission technology\", 2026-12-02. https://www.chinadaily.com.cn/a/202612/02/WS6b101982e4b03ebf8519fef6.html", "EastFrontier, \"China's Adaspace and China Telecom Run AI Video Decoding on an Orbiting Satellite\", 2026-12-04. https://eastfrontier.com/2026/12/04/chinas-adaspace-and-china-telecom-run-ai-video-decoding-on-an-orbiting-satellite/", "The Evening Leader / ACN Newswire, \"ADASpace, China Telecom Validate AI Flow's Space-Based Computing for AI Communications\", 2026-12-03. https://business.theeveningleader.com/theeveningleader/article/acnnewswire-2026-12-3-adaspace-china-telecom-validate-ai-flows-space-based-computing-for-ai-communications"]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    }
+  },
   "resources/orbital-ai-sar-cross-operator": {
     "zh-hk":     {
       "category": "觀點",
@@ -4106,6 +4250,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-07",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "影片在軌解碼：星算衛星完成生成式傳輸首驗",
+        "desc": "2026 年 12 月 2 日，一家在香港上市的衛星公司與中國電信的人工智能研究院公布了一件聽起來很小、其實不小的事：他們在軌道上解碼了一段影片。成都衛星製造商國星宇航（Adaspace，06935.HK，11 月 13 日在港上市）與中國電信人工智能研究院（TeleAI）表示，雙方完成了一次星地協同試驗：地面站先用 AI 把高清影片編碼成一段輕量的「token 流」，上傳到國星宇航「星算」計劃的一顆計算衛星；衛星用星上算力在軌解碼、重建影片，再通過下行鏈路分發給地面接收節點。兩家公司稱，這是中國首次星地生成式傳輸的在軌驗證。",
+        "href": "resources/adaspace-teleai-ai-flow-in-orbit"
+      },
+      {
+        "type": "觀點",
         "date": "2026-12-06",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -4273,6 +4426,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-07",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "Video Decoded in Orbit: Adaspace and TeleAI Test AI Flow",
+        "desc": "On 2 December 2026, a Hong Kong-listed satellite company and China Telecom's artificial intelligence institute announced something that sounds small and is not: they decoded a video in orbit. Adaspace (06935.HK), the Chengdu satellite maker that listed in Hong Kong on 13 November, and TeleAI, China Telecom's Institute of Artificial Intelligence, said they had completed a satellite–ground trial in which a ground station encoded high-definition video into a compact AI \"token stream\", uploaded it to one of Adaspace's Star-Compute computing satellites, and had the satellite decode it and reconstruct the video in orbit — before sending the finished video back down to receiving nodes on the ground. The companies describe it as China's first in-orbit validation of satellite–ground generative transmission.",
+        "href": "resources/adaspace-teleai-ai-flow-in-orbit"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-06",

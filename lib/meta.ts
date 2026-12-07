@@ -325,6 +325,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
       "description": "NASA's Terra satellite stopped collecting science data on 1 December after 27 years. What the end of the MODIS era means for climate records and EO users."
     }
   },
+  "resources/adaspace-teleai-ai-flow-in-orbit": {
+    "zh-hk": {
+      "title": "影片在軌解碼：星算衛星完成生成式傳輸首驗 | KANTAO",
+      "description": "香港上市衛星公司與中國電信在軌解碼高清影片：一次真實試驗證明了甚麼，又未證明甚麼。"
+    },
+    "en": {
+      "title": "Video Decoded in Orbit: Adaspace Tests AI Flow | KANTAO",
+      "description": "A Hong Kong-listed satellite maker and China Telecom decoded HD video in orbit from an AI token stream. What the test proves — and what it doesn't."
+    }
+  },
   "resources/orbital-ai-sar-cross-operator": {
     "zh-hk": {
       "title": "衛星在軌互助算力：雷達影像不再先落地 | KANTAO",
