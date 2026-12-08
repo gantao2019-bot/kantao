@@ -2322,6 +2322,164 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
       "questions": []
     }
   },
+  "resources/thermal-lng-hotsat-3": {
+    "zh-hk":     {
+      "category": "觀點",
+      "title": "熱紅外看見的 LNG——SatVu HotSat-3 首批影像",
+      "intro": "2026 年 12 月 7 日，星期一，英國熱紅外情報衛星公司 SatVu 公布了第三顆衛星 HotSat-3 的首批影像。拍攝對象不是城市、森林或戰場，而是卡塔爾的拉斯拉凡——全球最大的液化天然氣（LNG）出口設施——在夜裡，以熱量拍下來的樣子。",
+      "date": "2026-12-08",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "能源交易、大宗商品監測、保險與基建團隊，以及關注熱紅外成像與關鍵基建監察的香港及亞太讀者。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至 2026 年 12 月 7 日的公開報道，不構成投資、法律或技術建議。公司宣稱及性能數字以相關方公布為準，未經第三方獨立驗證，並可能變更。",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "升空僅數週的衛星",
+          "kind": "p",
+          "text": "HotSat-3 是十月才升空的衛星，搭乘 SpaceX 的 Transporter-18 共乘任務入軌。SatVu 表示，這顆衛星讓公司的採集能力翻倍，並支援對全球大部分地區的每日重訪。它的前輩 HotSat-2 今年六月投入商業服務；公司稱，自那以來已簽下超過 2,800 萬英鎊（約 3,600 萬美元）的多年期熱紅外數據供應合約，發布逾 5,000 幅影像，並建立了 48 家經銷夥伴組成的網絡。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "安靜的第三種感測方式",
+          "kind": "p",
+          "text": "商業數字值得先講清楚，因為熱紅外成像在地球觀測裡做了多年安靜的第三種感測方式。光學衛星告訴你一個地方長什麼樣子；雷達衛星告訴你它的形狀，日夜無阻、穿透雲層；熱紅外衛星告訴你這個地方正在做什麼——哪台機器在運轉、哪台停了、運轉得多賣力。在拉斯拉凡，SatVu 把 HotSat-3 首批影像與八天前 HotSat-2 拍攝的同一區域北區作對比：一條 LNG 生產線 11 月 8 日還在運轉，11 月 16 日已經停下，而東側相鄰的一條生產線同時啟動，旁邊火炬持續燃燒。這不是一張工廠照片，而是一份用熱量寫成的運轉紀錄。",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "解析度讓紀錄可讀",
+          "kind": "p",
+          "text": "讓這份紀錄可讀的，是解析度。SatVu 的熱紅外影像解析度為 3.5 米——公司稱已細到單一設備與子部件的層次，約為次佳商業熱紅外影像（30 米）的九倍精細。30 米之下，一條液化生產線只是一塊暖斑；3.5 米之下，它是一組各自狀態可讀的機器。差別之所以重要，是因為這類數據的買家買的不是照片，而是對運轉問題的答案：這座工廠在開嗎？開多大？跟昨天比有什麼變化？",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "政府與交易商",
+          "kind": "p",
+          "text": "這也解釋了 SatVu 描述的客戶結構為何一分為二：政府與交易商。對政府或防務分析人員而言，熱紅外衛星是一種持續監察關鍵基建的方法，不依賴日光或晴空。拍攝地點本身就說明了這一點：拉斯拉凡在 2026 年 3 月的地區衝突中受襲，生產一度中斷。對大宗商品交易商而言，同一份數據則是獨立核查出口活動的方法——在貨運數據跟上之前，先看一座聲稱在運轉的工廠是不是真的在運轉。SatVu 行政總裁 Anthony Baker 說得很直接：HotSat-2 在多個地區已嚴重供不應求，隨著政府與交易商採用這類數據，銷售增長正在加速。公司投資方北約創新基金（NATO Innovation Fund）的 Trisha Saxena 則從安全角度表述需求：混合威脅對關鍵基建施壓之際，持續而細緻地掌握這類設施的活動，比以往任何時候都更迫切。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "下一步已經排好",
+          "kind": "p",
+          "text": "公司的下一步已經排好。第四、五顆衛星 HotSat-4 與 HotSat-5 已落實發射，計劃 2028 年中一同升空，朝九顆或以上的星座邁進。下一輪融資也提前到 2027 年 1 月啟動，以加快部署——這是需求跑在原定產能前面的訊號。Baker 表示，公司財務表現已超前於 2027 年中的目標。",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "更廣的格局",
+          "kind": "p",
+          "text": "香港及亞太讀者不應錯過其中更廣的格局：地球觀測已不再是單一感測器的生意。僅過去一個月，就有新的雷達星座投入服務、新一代雷達衛星亮相、在軌 AI 被提出用來在太空處理雷達數據。熱紅外如今也以商業能力的身份加入這個感測組合——不是科學儀器，而是一項在防務、情報與大宗商品市場已有付費客戶的運轉數據服務。每種感測方式回答不同的問題，而買家正越來越是同一批機構：能源交易商、保險公司、基建營運商，以及需要掌握無法親赴現場的設施動態的政府。",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "變化多快變成事實",
+          "kind": "p",
+          "text": "對這些買家而言，實際問題與本專欄今年對每一種新感測器問的相同：地面上的變化，多快變成你手上的一個事實？HotSat-3 的首批影像給出了一個正在成形的答案——每日重訪、夜間採集、解析度細到可以讀出單台機器。衛星本身只是計劃九顆或以上星座中的第三顆，但市場訊號已經清晰：熱紅外情報有了付費客戶、有了積壓訂單、有了提前啟動的融資。熱力圖，已經成了資產負債表上的一項。",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "時機",
+          "kind": "p",
+          "text": "時機也值得留意。HotSat-3 亮相的同一時期，雷達營運商正競相擴充產能、把影像處理搬上軌道。兩股趨勢指向同一方向：買家不再要單一感測器、單一張圖，而要一份由光學、雷達與熱紅外共同拼成的、接近即時的現場動態。亞洲作為全球最大的 LNG 進口地區，對這份動態有直接利害：拉斯拉凡一條液化生產線停下，影響會在官方聲明之前就傳到船期、現貨價格與保險。熱紅外衛星改變不了這條鏈，卻縮短了事件發生與被知曉之間的時間差——而在大宗商品市場，賺賠正正發生在這個時間差裡。",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "來源",
+          "kind": "list",
+          "text": "",
+          "items": ["Via Satellite, \"SatVu Releases First Images From Third Satellite of Ras Laffan in Qatar\", 7 December 2026. https://www.satellitetoday.com/earth-observation/2026/12/07/satvu-releases-first-images-from-third-satellite-of-ras-laffan-in-qatar/", "SatNews, \"SatVu Releases HotSat-3 First Light Images as Thermal Demand Rises\", 7 December 2026. https://satnews.com/2026/12/07/satvu-releases-hotsat-3-first-light-images-as-thermal-demand-rises/", "TerraWatch Space, \"Earth Observation Essentials: December 7, 2026\". https://newsletter.terrawatchspace.com/earth-observation-essentials-december-7-2026/"]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    },
+    "en":     {
+      "category": "Perspective",
+      "title": "HotSat-3: Thermal Imaging Reads LNG Activity",
+      "intro": "On Monday, 7 December 2026, British thermal intelligence company SatVu released the first images from its third satellite, HotSat-3. The subject was not a city, a forest or a battlefield. It was Ras Laffan in Qatar — the world's largest liquefied natural gas (LNG) export complex — photographed at night, in heat.",
+      "date": "2026-12-08",
+      "readTime": "5 min read",
+      "audienceLabel": "Audience",
+      "audience": "Energy traders, commodity monitoring, insurance and infrastructure teams, and Hong Kong and Asia-Pacific readers following thermal imaging and critical-infrastructure monitoring.",
+      "boundaryLabel": "Disclaimer",
+      "boundary": "This article is for general information only. It summarises public reporting as of 7 December 2026 and does not constitute investment, legal or technical advice. Company claims and performance figures are as announced by the parties involved, have not been independently verified by a third party, and may change.",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "A satellite launched weeks ago",
+          "kind": "p",
+          "text": "The images are the first public output of a satellite launched only weeks earlier, in October, aboard SpaceX's Transporter-18 rideshare mission. SatVu says HotSat-3 doubles the company's collection capacity and supports daily revisits across most of the Earth. Its predecessor, HotSat-2, entered commercial service in June 2026; since then, according to the company, it has signed more than £28 million (about US$36 million) in multi-year thermal data supply contracts, published over 5,000 images, and built a 48-partner reseller network.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "The quiet third modality",
+          "kind": "p",
+          "text": "The commercial point is worth stating plainly, because thermal imaging has spent years as the quiet third modality of Earth observation. Optical satellites show what a site looks like. Radar satellites show its shape, day or night, through cloud. Thermal satellites show what a site is doing — which machines are running, which have stopped, and how hard they are working. At Ras Laffan, SatVu compared HotSat-3's first-light views of the complex's North Block with HotSat-2 imagery from eight days earlier. One LNG production train was active on 8 November and had shut down by 16 November, as an adjacent train to the east started up alongside ongoing flaring. That is not a picture of a plant. It is a log of its operations, written in heat.",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "Resolution makes the log legible",
+          "kind": "p",
+          "text": "The resolution is what makes the log legible. SatVu's thermal imagery resolves heat signatures at 3.5 metres — at the level of individual assets and subcomponents, the company says, roughly nine times sharper than the next best commercial thermal imagery at 30 metres. At 30 metres, a liquefaction train is a warm patch. At 3.5 metres, it is a set of distinct machines whose individual states can be read. The difference matters because the customers for this data are not buying pictures. They are buying answers to operational questions: is this plant running, at what rate, and did anything change since yesterday?",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "Governments and traders",
+          "kind": "p",
+          "text": "That is also why the customer list SatVu describes is split between governments and traders. For a government or a defence analyst, a thermal satellite is a way to watch critical infrastructure continuously, without depending on daylight or clear skies. The site itself underlines the point: Ras Laffan was hit during regional strikes in March 2026, which halted production there. For a commodities trader, the same data is a way to check export activity independently — to see whether a plant that claims to be running actually is, before the cargo data catches up. SatVu's chief executive, Anthony Baker, put it directly: HotSat-2 is already heavily oversubscribed in several geographies, and sales growth is accelerating as governments and traders adopt the data. Trisha Saxena of the NATO Innovation Fund, an investor in the company, framed the demand in security terms: with hybrid threats putting pressure on critical infrastructure, continuous and detailed insight into activity at such sites is now more urgent than ever.",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "What comes next",
+          "kind": "p",
+          "text": "The company's next steps are already mapped. Launch is secured for a fourth and fifth satellite, HotSat-4 and HotSat-5, planned to fly together in mid-2028 on the path toward a constellation of nine or more. And SatVu is bringing its next funding round forward to January 2027 to accelerate deployment — a sign that demand is running ahead of the capacity the company originally planned for. Baker said the company is already ahead of its mid-2027 financial targets.",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "A broader pattern",
+          "kind": "p",
+          "text": "There is a broader pattern here that Hong Kong and Asia-Pacific readers should not miss. Earth observation is no longer a single-sensor business. The past month alone has seen new radar constellations enter service, next-generation radar satellites unveiled, and orbital AI proposed as the way to process radar data in space. Thermal is now joining that stack as a commercial capability in its own right — not as a scientific instrument, but as an operational feed with paying customers in defence, intelligence and commodity markets. Each modality answers a different question, and the buyers are increasingly the same institutions: energy traders, insurers, infrastructure operators and governments that need to know what is happening at a site they cannot visit.",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "How fast does change become fact?",
+          "kind": "p",
+          "text": "For those buyers, the practical question is the same one this column has asked of every new sensor this year: how fast does a change on the ground become a fact in your hands? HotSat-3's first images suggest an answer is forming for thermal data — daily revisits, night-time collection, and resolution fine enough to read individual machines. The satellite itself is only the third of a planned nine or more. But the market signal is already visible: thermal intelligence has paying customers, a backlog, and a funding round being pulled forward. The heat map has become a balance-sheet item.",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "The timing",
+          "kind": "p",
+          "text": "It is also worth noting the timing. HotSat-3's debut arrives in the same weeks that radar operators are racing to add capacity and to process imagery in orbit. The two trends point the same way: buyers no longer want a single sensor, or a single picture. They want a fused, near-real-time account of what is happening at the sites that matter — a port, a pipeline, a plant — assembled from optical, radar and thermal data together. Asia, the world's largest LNG-importing region, has a direct stake in that account: when a liquefaction train at Ras Laffan stops, the effect runs through shipping schedules, spot prices and insurance long before any official statement. A thermal satellite does not change that chain. It shortens the time between the event and the knowledge of it, and in commodity markets that interval is where the money is made and lost.",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": ["Via Satellite, \"SatVu Releases First Images From Third Satellite of Ras Laffan in Qatar\", 7 December 2026. https://www.satellitetoday.com/earth-observation/2026/12/07/satvu-releases-first-images-from-third-satellite-of-ras-laffan-in-qatar/", "SatNews, \"SatVu Releases HotSat-3 First Light Images as Thermal Demand Rises\", 7 December 2026. https://satnews.com/2026/12/07/satvu-releases-hotsat-3-first-light-images-as-thermal-demand-rises/", "TerraWatch Space, \"Earth Observation Essentials: December 7, 2026\". https://newsletter.terrawatchspace.com/earth-observation-essentials-december-7-2026/"]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    }
+  },
   "resources/orbital-ai-sar-cross-operator": {
     "zh-hk":     {
       "category": "觀點",
@@ -4250,6 +4408,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-08",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "熱紅外看見的 LNG——SatVu HotSat-3 首批影像",
+        "desc": "2026 年 12 月 7 日，星期一，英國熱紅外情報衛星公司 SatVu 公布了第三顆衛星 HotSat-3 的首批影像。拍攝對象不是城市、森林或戰場，而是卡塔爾的拉斯拉凡——全球最大的液化天然氣（LNG）出口設施——在夜裡，以熱量拍下來的樣子。",
+        "href": "resources/thermal-lng-hotsat-3"
+      },
+      {
+        "type": "觀點",
         "date": "2026-12-07",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -4426,6 +4593,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-08",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "HotSat-3: Thermal Imaging Reads LNG Activity",
+        "desc": "On Monday, 7 December 2026, British thermal intelligence company SatVu released the first images from its third satellite, HotSat-3. The subject was not a city, a forest or a battlefield. It was Ras Laffan in Qatar — the world's largest liquefied natural gas (LNG) export complex — photographed at night, in heat.",
+        "href": "resources/thermal-lng-hotsat-3"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-07",

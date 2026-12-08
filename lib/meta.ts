@@ -335,6 +335,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
       "description": "A Hong Kong-listed satellite maker and China Telecom decoded HD video in orbit from an AI token stream. What the test proves — and what it doesn't."
     }
   },
+  "resources/thermal-lng-hotsat-3": {
+    "zh-hk": {
+      "title": "HotSat-3：熱紅外影像讀懂 LNG 產線動態 | KANTAO",
+      "description": "SatVu 第三顆熱紅外衛星首批影像公布，拍攝卡塔爾拉斯拉凡 LNG 出口設施。熱量揭示的，是光學與雷達看不見的運轉狀態。"
+    },
+    "en": {
+      "title": "HotSat-3: Thermal Imaging Reads LNG Activity | KANTAO",
+      "description": "SatVu's third thermal satellite doubles collection capacity. Its first images of Qatar's Ras Laffan LNG complex show how heat reveals what optical and radar cannot."
+    }
+  },
   "resources/orbital-ai-sar-cross-operator": {
     "zh-hk": {
       "title": "衛星在軌互助算力：雷達影像不再先落地 | KANTAO",

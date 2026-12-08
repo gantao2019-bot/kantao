@@ -37,6 +37,7 @@ const PATHS = [
   "/resources/terra-retires-27-year-record",
   "/resources/orbital-ai-sar-cross-operator",
   "/resources/adaspace-teleai-ai-flow-in-orbit",
+  "/resources/thermal-lng-hotsat-3",
   "/ai-facts",
   "/contact",
   "/privacy",
@@ -59,6 +60,7 @@ const LAST_MODIFIED: Record<string, string> = {
   "/resources/terra-retires-27-year-record": "2026-12-05",
   "/resources/orbital-ai-sar-cross-operator": "2026-12-06",
   "/resources/adaspace-teleai-ai-flow-in-orbit": "2026-12-07",
+  "/resources/thermal-lng-hotsat-3": "2026-12-08",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
