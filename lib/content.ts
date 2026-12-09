@@ -2480,6 +2480,214 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
       "questions": []
     }
   },
+  "resources/vantor-space-sentry-satellites-watch-satellites": {
+      "zh-hk": {
+        "category": "觀點",
+        "title": "衛星看衛星：Vantor Space Sentry 與太空域感知的新生意",
+        "intro": "2026年12月8日，Vantor 推出一款鏡頭朝向不太尋常方向的產品：向上。Space Sentry 是一套 AI 軟件，監看的對象不是地球，而是衛星本身——它把「非地球影像」（non-Earth imagery，即一顆衛星拍攝另一顆在軌物體的影像）與追蹤數據及其他感測器資料結合，持續監測航天器的行為，並標記任何異常。",
+        "date": "2026-12-09",
+        "readTime": "5 分鐘",
+        "audienceLabel": "適合讀者",
+        "audience": "衛星營運商、保險與融資團隊，以及關注太空域感知與在軌風險的香港及亞太讀者。",
+        "boundaryLabel": "聲明",
+        "boundary": "本文僅供一般資訊參考，總結截至 2026 年 12 月 8 日的公開報道，不構成投資、法律或技術建議。公司宣稱及性能數字以相關方公布為準，未經第三方獨立驗證，並可能變更。",
+        "sections": [
+          {
+            "n": "01",
+            "heading": "從軍事職能到商業產品",
+            "kind": "p",
+            "text": "這次發佈的重要性，不在軟件本身，而在它代表的轉向。太空域感知——知道軌道上的物體在哪裡、是什麼、正在做什麼——長期以來是依靠地面雷達與望遠鏡的機密軍事職能。Vantor，也就是前身為 Maxar Intelligence 的公司，現在把它當作商業產品來賣，即時可用，可部署於雲端、客戶自有基礎設施，或兩者並行。",
+            "items": []
+          },
+          {
+            "n": "02",
+            "heading": "一組未曾公開的影像",
+            "kind": "p",
+            "text": "Vantor 為產品提供的證據，是一組此前未曾公開的影像。該公司衛星於2026年11月23日及30日拍攝到中國試驗航天器（外界通稱「空天飛機」）開啟的載荷艙內部；分析人員將新影像與2024年任務的觀測資料對比，辨識出已展開的太陽能電池陣列及艙內一個部件。軌道觀測亦顯示，2026年與2024年兩次任務中都有較小物體從該航天器分離，顯示它可能正在測試部署小型航天器、並在其附近機動的能力。",
+            "items": []
+          },
+          {
+            "n": "03",
+            "heading": "SHIYAN-33 的動態序列",
+            "kind": "p",
+            "text": "Vantor 同時發佈了一組中國「試驗三十三號」（SHIYAN-33）衛星的動態影像序列。該衛星據報涉及10月的一次太空武器試驗。Vantor 表示，Space Sentry 能讓用戶建立航天器隨時間移動的可視化圖像，協助判斷失控或其他異常行為的跡象。",
+            "items": []
+          },
+          {
+            "n": "04",
+            "heading": "異常直接的措辭",
+            "kind": "p",
+            "text": "發佈會的措辭，對一則商業公告而言異常直接。Vantor 美國政府業務執行副總裁兼總經理 Will Cocos 表示：「中國在太空測試了武器，一顆俄羅斯衛星曾接近一顆美國商業衛星至一公里以內。」他補充說：「一張影像能告訴你的有限，你需要了解一顆航天器隨時間的行為。」",
+            "items": []
+          },
+          {
+            "n": "05",
+            "heading": "一張影像與隨時間的行為",
+            "kind": "p",
+            "text": "「一張影像」與「隨時間的行為」之別，正是這款產品的核心概念。Space Sentry 建基於 Vantor 的 Tensorglobe 空間智能平台，與此前兩款針對特定任務的產品——Site Sentry（陸上設施）與 Maritime Sentry（海上船隻）——採用同一套持續監測思路。軟件的公開功能包括：比對影像、量測數據與軌道資訊及既有紀錄，長期識別物體；量測衛星及其部件、追蹤指向，了解航天器的能力；將新觀測與衛星的「行為模式」（pattern of life，即正常行為基線）對比，標記有意義的變化；根據偵測到的變化規劃下一次觀測，形成持續的採集、分析、再任務循環；並生成一致的報告，直接送入客戶現有系統。",
+            "items": []
+          },
+          {
+            "n": "06",
+            "heading": "行為模式",
+            "kind": "p",
+            "text": "「行為模式」借自情報工作，也正是它把一張照片變成產品的關鍵：一顆衛星向來把天線指向某個方向，突然轉向，變化本身就是情報。Space Sentry 利用 Vantor 不斷擴大的非地球影像檔案訓練 AI 模型，建立正常行為的基線，幫助用戶分辨有意義的變化與日常活動。該檔案在2026年5月至11月間擴大了近三倍。",
+            "items": []
+          },
+          {
+            "n": "07",
+            "heading": "並非第一步",
+            "kind": "p",
+            "text": "這並非 Vantor 的第一步。2026年4月，公司在美國國家地理空間情報局（NGA）Luno 計劃下贏得一份230萬美元合約——該框架下的第三份訂單、首份聚焦非地球影像的任務訂單，為低地球軌道優先目標提供自動化洞察與異常警報。美國太空軍亦已簽約，利用其現有衛星觀測地面感測器無法覆蓋區域內的高關注目標。Vantor 表示，其衛星能在數百公里外以優於10厘米的解析度拍攝航天器影像，並可利用慣性系統、無需耗費燃料即可從對地成像切換至在軌成像。",
+            "items": []
+          },
+          {
+            "n": "08",
+            "heading": "商業邏輯",
+            "kind": "p",
+            "text": "商業邏輯很直接。在軌衛星約有16,000顆，數量還在快速增加，每一顆都是可能受損、受干擾或被接近的資產。營運商、保險公司與投資者都會問同一個問題：我衛星附近有沒有什麼東西行為異常？直到最近，唯一誠實的答案來自不對外出售數據的政府系統。Space Sentry 正是嘗試以產品、而非簡報的形式回答這個問題。",
+            "items": []
+          },
+          {
+            "n": "09",
+            "heading": "對香港與亞太的意義",
+            "kind": "p",
+            "text": "對香港與亞太地區的讀者而言，相關性是實務性的。區內的衛星營運商、保險公司與融資方，所承保與融資的資產飛越的正是同樣擁擠的軌道。一次近距離接近、一次非預期機動，或一顆行為突然失常的衛星，都是一宗風險事件——需要證據，而且要快，要以核保人員或營運團隊能夠據以行動的形式呈現。能把一連串影像轉化為行為基線、再把偏離轉化為警報的工具，縮短的正是在軌事件與地面決策之間的距離。",
+            "items": []
+          },
+          {
+            "n": "10",
+            "heading": "公告的限度",
+            "kind": "p",
+            "text": "公告能證明的東西也有限度，值得坦白說明。影像由公司自行發佈，分析亦出自該公司，空天飛機相關發現目前缺乏獨立核實。產品的性能宣稱——分辨威脅與日常活動的可靠程度、警報送達的速度——尚未經過公開檢驗。Space Sentry 是一次軟件發佈，而非新感測器，它的價值將取決於警報是否夠準、夠早。",
+            "items": []
+          },
+          {
+            "n": "11",
+            "heading": "方向明確",
+            "kind": "p",
+            "text": "但方向是明確的，也符合本專欄全年追蹤的模式：地球觀測正從「賣照片」轉向「賣答案」。雷達星座承諾在軌處理船舶偵測；熱紅外衛星報告工廠是否在運轉；如今一家影像公司開始出售衛星本身的行為。市場不再只問衛星能看到什麼，也開始問衛星在做什麼——並且願意為答案付費。",
+            "items": []
+          },
+          {
+            "n": "12",
+            "heading": "來源",
+            "kind": "list",
+            "text": "",
+            "items": [
+              "Vantor, \"Vantor Launches Space Sentry to Automate Space Object Monitoring and Identify Potential Threats\", Business Wire, 2026年12月8日。https://www.businesswire.com/news/home/20261207346291/en/Vantor-Launches-Space-Sentry-to-Automate-Space-Object-Monitoring-and-Identify-Potential-Threats",
+              "SpaceNews（經 Space4Peace 轉載）, \"Vantor wins intelligence agency contract to monitor space objects\", 2026年4月1日。https://space4peace.org/vantor-wins-intelligence-agency-contract-to-monitor-space-objects/",
+              "OnGeo Intelligence, \"Vantor: Revolutionizing Satellite Earth Observation\"（Maxar Intelligence 於2025年10月更名）。https://ongeo-intelligence.com/blog/from-maxar-to-vantor-a-new-era-in-satellite-earth-observation-and-geospatial-intelligence"
+            ]
+          }
+        ],
+        "questionsTitle": "",
+        "questions": []
+      },
+      "en": {
+        "category": "Perspective",
+        "title": "Space Sentry: When Satellites Watch Satellites",
+        "intro": "On 8 December 2026, Vantor launched a product that points its cameras in an unfamiliar direction: up. Space Sentry is AI-powered software that watches satellites rather than the Earth — combining non-Earth imagery, the pictures one satellite takes of another object in orbit, with tracking data and other sensor feeds, to monitor how spacecraft behave over time and flag anything unusual.",
+        "date": "2026-12-09",
+        "readTime": "5 min read",
+        "audienceLabel": "Audience",
+        "audience": "Satellite operators, insurance and financing teams, and Hong Kong and Asia-Pacific readers following space domain awareness and in-orbit risk.",
+        "boundaryLabel": "Disclaimer",
+        "boundary": "This article is for general information only. It summarises public reporting as of 8 December 2026 and does not constitute investment, legal or technical advice. Company claims and performance figures are as announced by the parties involved, have not been independently verified by a third party, and may change.",
+        "sections": [
+          {
+            "n": "01",
+            "heading": "From classified function to commercial product",
+            "kind": "p",
+            "text": "The announcement matters less for the software itself than for what it signals. Space domain awareness — knowing where objects are in orbit, what they are, and what they are doing — has long been a classified military function, built on ground radar and telescopes. Vantor, the company formerly known as Maxar Intelligence, is now selling it as a commercial product, available immediately, running in the cloud, on a customer's own infrastructure, or both.",
+            "items": []
+          },
+          {
+            "n": "02",
+            "heading": "A set of unpublished images",
+            "kind": "p",
+            "text": "The company's evidence for the product is a set of images it had not previously published. Vantor satellites photographed China's test spacecraft, commonly referred to as a spaceplane, on 23 and 30 November 2026, capturing views inside its open payload bay. Using Space Sentry's automated tools, analysts compared the new images with observations from the spacecraft's 2024 mission and identified a deployed solar array and a component inside the open payload bay. Orbital observations also indicated that a smaller object separated from the spaceplane during both the 2026 and the 2024 missions. The findings, Vantor said, suggest the spaceplane may be testing its ability to deploy smaller spacecraft and manoeuvre near them, potentially for inspection or monitoring in orbit.",
+            "items": []
+          },
+          {
+            "n": "03",
+            "heading": "The SHIYAN-33 sequence",
+            "kind": "p",
+            "text": "Vantor also released a sequence of images showing China's SHIYAN-33 satellite in motion. The satellite was reportedly involved in a weapons test in October. Space Sentry, the company said, lets users build visualisations of a spacecraft's movement over time, helping them spot signs of a loss of control or other unusual behaviour.",
+            "items": []
+          },
+          {
+            "n": "04",
+            "heading": "Unusually direct language",
+            "kind": "p",
+            "text": "The language around the launch was unusually direct for a commercial announcement. Will Cocos, executive vice president and general manager of Vantor's US government business, said: \"China tested a weapon in space, and a Russian satellite came within a kilometer of a U.S. commercial satellite.\" One image, he added, \"only tells you so much. You need to understand how a spacecraft is behaving over time.\"",
+            "items": []
+          },
+          {
+            "n": "05",
+            "heading": "One image versus behaviour over time",
+            "kind": "p",
+            "text": "That distinction — a single image versus behaviour over time — is the product's core idea. Space Sentry is built on Vantor's Tensorglobe spatial intelligence platform, and it joins two earlier mission-specific products, Site Sentry and Maritime Sentry, which apply the same persistent-monitoring approach to facilities on land and vessels at sea. The software's stated functions are to identify objects over time by comparing imagery, measurements and orbital information with existing records; to understand spacecraft capabilities by measuring satellites and their components and tracking where they point; to flag meaningful changes by comparing new observations against a satellite's \"pattern of life\", its normal behaviour; to plan follow-up collections from the changes detected; and to generate consistent reports that feed directly into existing systems.",
+            "items": []
+          },
+          {
+            "n": "06",
+            "heading": "Pattern of life",
+            "kind": "p",
+            "text": "The \"pattern of life\" concept is borrowed from intelligence work, and it is what turns a picture into a product. A satellite that has always pointed its antenna one way and suddenly points another has changed its behaviour, and the change itself is the information. Space Sentry draws on Vantor's growing archive of non-Earth imagery to train and refine its AI models and to establish baselines of normal spacecraft behaviour — a history that helps users distinguish meaningful changes from routine activity. Vantor says it expanded that archive by nearly 300 percent between May and November 2026.",
+            "items": []
+          },
+          {
+            "n": "07",
+            "heading": "Not the first step",
+            "kind": "p",
+            "text": "This is not Vantor's first step into the field. In April 2026, the company won a $2.3 million contract from the US National Geospatial-Intelligence Agency under the Luno programme — its third award under that framework, and the first task order focused on non-Earth imaging — to provide automated insights on priority objects in low Earth orbit, including alerts when anomalies are present. The US Space Force has also contracted Vantor for in-space monitoring, using its existing satellites to observe high-interest objects in areas ground-based sensors cannot reach. Vantor has said its satellites can capture imagery of spacecraft at better than 10-centimetre resolution from hundreds of kilometres away, and that they can shift from Earth imaging to in-space imaging using inertial systems rather than burning fuel to reposition.",
+            "items": []
+          },
+          {
+            "n": "08",
+            "heading": "The commercial logic",
+            "kind": "p",
+            "text": "The commercial logic is straightforward. There are roughly 16,000 operational satellites in orbit, and the number is rising fast. Every one of them is an asset that can be damaged, interfered with, or approached by another object — and every operator, insurer and investor with exposure to those assets has the same question: is anything near my satellite behaving strangely? Until recently, the only honest answer came from government systems that do not sell their data. Space Sentry is an attempt to answer it commercially, with a product rather than a briefing.",
+            "items": []
+          },
+          {
+            "n": "09",
+            "heading": "What it means for Hong Kong and Asia-Pacific",
+            "kind": "p",
+            "text": "For Hong Kong and Asia-Pacific readers, the relevance is practical rather than geopolitical. The region's satellite operators, insurers and financiers insure and finance assets that fly through the same crowded orbits. A close approach, an unexpected manoeuvre, or a satellite that stops behaving normally is a risk event — and risk events need evidence, quickly, in a form an underwriter or an operations team can act on. A tool that converts a sequence of images into a behavioural baseline, and a deviation from that baseline into an alert, is a tool that shortens the distance between an event in orbit and a decision on the ground.",
+            "items": []
+          },
+          {
+            "n": "10",
+            "heading": "The limits of the announcement",
+            "kind": "p",
+            "text": "There are limits to what the announcement proves, and they are worth stating plainly. The images are company-released, the analysis is the company's own, and independent verification of the spaceplane findings is not available in the public record. The product's performance claims — how reliably it distinguishes a threat from routine activity, how fast an alert reaches a customer — are untested in public. Space Sentry is a software launch, not a new sensor, and its value will be decided by whether its alerts are right often enough, and early enough, to matter.",
+            "items": []
+          },
+          {
+            "n": "11",
+            "heading": "The direction of travel",
+            "kind": "p",
+            "text": "But the direction of travel is clear, and it fits the pattern this column has tracked all year: Earth observation is becoming less about selling pictures and more about selling answers. Radar constellations now promise vessel detection processed in orbit. Thermal satellites now report whether a plant is running. And now an imagery company is selling the behaviour of the satellites themselves. The market is no longer only asking what a satellite can see. It is asking what a satellite is doing — and paying for the answer.",
+            "items": []
+          },
+          {
+            "n": "12",
+            "heading": "Sources",
+            "kind": "list",
+            "text": "",
+            "items": [
+              "Vantor, \"Vantor Launches Space Sentry to Automate Space Object Monitoring and Identify Potential Threats\", Business Wire, 8 December 2026. https://www.businesswire.com/news/home/20261207346291/en/Vantor-Launches-Space-Sentry-to-Automate-Space-Object-Monitoring-and-Identify-Potential-Threats",
+              "SpaceNews (via Space4Peace), \"Vantor wins intelligence agency contract to monitor space objects\", 1 April 2026. https://space4peace.org/vantor-wins-intelligence-agency-contract-to-monitor-space-objects/",
+              "OnGeo Intelligence, \"Vantor: Revolutionizing Satellite Earth Observation\" (Maxar Intelligence rebrand, October 2025). https://ongeo-intelligence.com/blog/from-maxar-to-vantor-a-new-era-in-satellite-earth-observation-and-geospatial-intelligence"
+            ]
+          }
+        ],
+        "questionsTitle": "",
+        "questions": []
+      }
+  },
   "resources/orbital-ai-sar-cross-operator": {
     "zh-hk":     {
       "category": "觀點",
@@ -4408,6 +4616,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-09",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "衛星看衛星：Vantor Space Sentry 與太空域感知的新生意",
+        "desc": "2026年12月8日，Vantor 推出一款鏡頭朝向不太尋常方向的產品：向上。Space Sentry 是一套 AI 軟件，監看的對象不是地球，而是衛星本身——它把「非地球影像」與追蹤數據及其他感測器資料結合，持續監測航天器的行為，並標記任何異常。",
+        "href": "resources/vantor-space-sentry-satellites-watch-satellites"
+      },
+      {
+        "type": "觀點",
         "date": "2026-12-08",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -4593,6 +4810,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-09",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "Space Sentry: When Satellites Watch Satellites",
+        "desc": "On 8 December 2026, Vantor launched a product that points its cameras in an unfamiliar direction: up. Space Sentry is AI-powered software that watches satellites rather than the Earth — combining non-Earth imagery, the pictures one satellite takes of another object in orbit, with tracking data and other sensor feeds, to monitor how spacecraft behave over time and flag anything unusual.",
+        "href": "resources/vantor-space-sentry-satellites-watch-satellites"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-08",

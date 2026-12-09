@@ -345,6 +345,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
       "description": "SatVu's third thermal satellite doubles collection capacity. Its first images of Qatar's Ras Laffan LNG complex show how heat reveals what optical and radar cannot."
     }
   },
+  "resources/vantor-space-sentry-satellites-watch-satellites": {
+      "zh-hk": {
+        "title": "衛星看衛星：Space Sentry 太空域感知 | KANTAO",
+        "description": "Vantor 推出 Space Sentry，把對地成像衛星的鏡頭轉向太空：以 AI 追蹤其他航天器、標記異常行為，太空域感知正式成為商品。"
+      },
+      "en": {
+        "title": "Space Sentry: When Satellites Watch Satellites | KANTAO",
+        "description": "Vantor's Space Sentry turns Earth-imaging satellites upward: AI software that tracks other spacecraft and flags unusual behaviour in orbit."
+      }
+  },
   "resources/orbital-ai-sar-cross-operator": {
     "zh-hk": {
       "title": "衛星在軌互助算力：雷達影像不再先落地 | KANTAO",

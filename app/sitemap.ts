@@ -38,6 +38,7 @@ const PATHS = [
   "/resources/orbital-ai-sar-cross-operator",
   "/resources/adaspace-teleai-ai-flow-in-orbit",
   "/resources/thermal-lng-hotsat-3",
+  "/resources/vantor-space-sentry-satellites-watch-satellites",
   "/ai-facts",
   "/contact",
   "/privacy",
@@ -61,6 +62,7 @@ const LAST_MODIFIED: Record<string, string> = {
   "/resources/orbital-ai-sar-cross-operator": "2026-12-06",
   "/resources/adaspace-teleai-ai-flow-in-orbit": "2026-12-07",
   "/resources/thermal-lng-hotsat-3": "2026-12-08",
+  "/resources/vantor-space-sentry-satellites-watch-satellites": "2026-12-09",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
