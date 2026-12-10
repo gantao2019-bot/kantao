@@ -355,6 +355,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
         "description": "Vantor's Space Sentry turns Earth-imaging satellites upward: AI software that tracks other spacecraft and flags unusual behaviour in orbit."
       }
   },
+  "resources/equatys-shared-satellite-direct-to-device": {
+    "zh-hk": {
+      "title": "Equatys：共享衛星網直連手機 | KANTAO",
+      "description": "Space42 與 Viasat 成立 Equatys，以共享基建模式建設 160 顆直連手機衛星，2029 年起為普通智能手機提供語音、短信與數據服務。"
+    },
+    "en": {
+      "title": "Equatys: One Satellite Network, Every Phone | KANTAO",
+      "description": "Space42 and Viasat have incorporated Equatys, a shared satellite network that aims to bring voice, text and data to ordinary smartphones from 2029."
+    }
+  },
   "resources/orbital-ai-sar-cross-operator": {
     "zh-hk": {
       "title": "衛星在軌互助算力：雷達影像不再先落地 | KANTAO",

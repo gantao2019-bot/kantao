@@ -2688,6 +2688,174 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
         "questions": []
       }
   },
+  "resources/equatys-shared-satellite-direct-to-device": {
+      "zh-hk": {
+        "category": "觀點",
+        "title": "Equatys共享衛星網——手機直連太空",
+        "intro": "2026 年 12 月 9 日，在都柏林，衛星行業做了一件談論多年、卻很少真正落地的事：兩家公司決定不再各自建網，而是合建一張大家共用的網。阿布扎比 AI 太空科技公司 Space42（阿布扎比證券交易所上市）與美國衛星通訊集團 Viasat（納斯達克上市）宣佈成立 Equatys，定位為全球首家面向直連手機（D2D）與先進移動衛星服務的共享天基與地面基建平台。",
+        "date": "2026-12-10",
+        "readTime": "5 分鐘",
+        "audienceLabel": "適合讀者",
+        "audience": "流動運營商、保險與融資團隊，以及關注直連手機與衛星連接商業模式的香港及亞太讀者。",
+        "boundaryLabel": "聲明",
+        "boundary": "本文僅供一般資訊參考，總結截至 2026 年 12 月 9 日的公開報道，不構成投資、法律或技術建議。公司宣稱及性能數字以相關方公布為準，未經第三方獨立驗證，並可能變更。",
+        "sections": [
+          {
+            "n": "01",
+            "heading": "不是概念，是預算與採購",
+            "kind": "p",
+            "text": "這不是概念發布。Equatys 在同日召開的首次董事會上通過首份預算，並授權採購首批 160 顆衛星。Viasat 獲任命為主承包商，合約金額最高 26 億美元，負責設計、製造並交付這 160 顆衛星及相關地面段。雙方各已注資 2 億美元，各自承諾出資總額為 4 億美元。公司預計於 2029 年底前提供商用服務。",
+            "items": []
+          },
+          {
+            "n": "02",
+            "heading": "模式借自地面",
+            "kind": "p",
+            "text": "這個模式借自地面，而非軌道。在地面，鐵塔公司擁有鐵塔，讓多家流動網絡商共用——因為鐵塔成本由競爭對手分攤，比各自建塔便宜。Equatys 把同一邏輯搬上太空：它提供中立、共享的衛星與地面基層，而使用它的運營商保留各自的頻譜許可、客戶與商業關係。該網絡設計上支援超過 100 MHz 的全球協調移動衛星服務頻譜，創始方稱其商業協議已覆蓋全球 400 多家流動網絡運營商。",
+            "items": []
+          },
+          {
+            "n": "03",
+            "heading": "首批只是第一步",
+            "kind": "p",
+            "text": "首批 160 顆衛星只是第一步。整體架構設計可擴展至 2,800 顆衛星，分佈於 60 個軌道面、三個高度層，首期衛星運行於 1,024 公里高度。服務目標是讓普通智能手機直接使用語音、短信與數據，採用 3GPP 非地面網絡標準 Release 18，無需專用終端。這一點最關鍵：用戶不用買衛星電話，現有的手機在地面網絡覆蓋不到的地方，就能連上衛星。",
+            "items": []
+          },
+          {
+            "n": "04",
+            "heading": "重點在商業模式",
+            "kind": "p",
+            "text": "對香港與亞太地區的讀者而言，重點不在衛星數量，而在商業模式。直連手機至今是一連串獨家配對：一個衛星運營商綁定一個流動運營商、一個市場、一份協議。這種模式擴展慢、複製成本高，因為每段合作都要重建同一套基建。共享平台改變了這筆賬。如果它跑通了，東南亞的流動運營商、南中國海的航運公司、覆蓋偏遠地區資產的保險公司，不再需要各自談一張衛星協議——只需要與一張現成的網絡簽商業協議。",
+            "items": []
+          },
+          {
+            "n": "05",
+            "heading": "時機的戰略信號",
+            "kind": "p",
+            "text": "時機本身也是一個戰略信號。雙方於 2026 年 9 月簽署具約束力的合資協議，10 月又與加拿大主權移動衛星服務運營商 Terrestar Solutions 簽署諒解備忘錄，為 Equatys 與 Terrestar 計劃中的 CaStar 星座建立互通框架。互通——不同星座協同工作，而非爭奪同一頻譜與客戶——是產品與生態的區別。Equatys 的定位是生態的基建，而非又一張專有網絡。",
+            "items": []
+          },
+          {
+            "n": "06",
+            "heading": "野心也是風險",
+            "kind": "p",
+            "text": "但野心本身也是主要風險，值得直言。至今沒有一顆衛星發射。160 顆衛星要製造、發射、調試，地面段要整合，2029 年商用只是一個目標日期，而衛星星座的歷史上，目標延期數年並不罕見。26 億美元合約是上限，不是已花出去的錢；2,800 顆衛星的架構是設計方案，不是承諾。共享模式只有在足夠多的運營商加入時才成立——只有一個客戶的平台，不過是一張多了層治理的專網。",
+            "items": []
+          },
+          {
+            "n": "07",
+            "heading": "競爭進展很快",
+            "kind": "p",
+            "text": "競爭真實存在，而且進展很快。其他直連手機項目已經在軌或接近在軌，最大的衛星運營商 SpaceX 剛獲得美國監管批准建設規模大得多的星座。Equatys 賭的是：中立比規模更重要——運營商會更願意用一張不必擁有、可互通的共享網絡，而不是一張不受自己控制的主導網絡。這是一個合理的賭注，但仍然是賭注。",
+            "items": []
+          },
+          {
+            "n": "08",
+            "heading": "方向可以確定",
+            "kind": "p",
+            "text": "可以確定的是方向。連接正在變成一門太空生意，而不只是電訊生意。對本區的銀行、保險、物流與流動運營商來說，問題不再是衛星連接會不會抵達普通手機，而是它跑在哪張網上、以什麼商業條件、多快到來。一家已注資 4 億美元、簽下 26 億美元建造合約的共享基建公司，是對這個問題的一份認真回答——也值得持續觀察，因為它與首批運營商簽下的條件，將決定未來十年塔外移動連接的價格。",
+            "items": []
+          },
+          {
+            "n": "09",
+            "heading": "資料來源",
+            "kind": "list",
+            "text": "",
+            "items": [
+              "Space42，〈Space42 and Viasat Incorporate Equatys, the first shared space and ground infrastructure company for global Direct-to-Device and advanced MSS connectivity〉，新聞稿，2026 年 12 月 9 日。https://space42.ai/en/press-release/2026/space42-and-viasat-incorporate-equatys/",
+              "Via Satellite，〈Viasat and Space42 Formally Establish Equatys; Name Viasat Prime Contractor〉，2026 年 12 月 9 日。https://www.satellitetoday.com/connectivity/2026/12/09/viasat-and-space42-formally-establish-equatys-name-viasat-prime-contractor/",
+              "SatNews，〈Viasat and Space42 Fund Equatys with $400 Million and Award Viasat Up to $2.6 Billion Satellite Contract〉，2026 年 12 月 9 日。https://satnews.com/2026/12/09/viasat-and-space42-fund-equatys-with-400-million-and-award-viasat-up-to-2-6-billion-satellite-contract/",
+              "Channel News Asia，〈Space42 and Viasat Incorporate Equatys〉，2026 年 12 月 9 日。https://www.channelnewsasia.com/media-release/space42-and-viasat-incorporate-equatys-6645811"
+            ]
+          }
+        ],
+        "questionsTitle": "",
+        "questions": []
+      },
+      "en": {
+        "category": "Perspective",
+        "title": "Equatys: One Satellite Network, Every Phone",
+        "intro": "On 9 December 2026, in Dublin, two companies did something the satellite industry has talked about for years and rarely done: they stopped building a network for themselves and started building one to share. Space42, the Abu Dhabi-based AI-powered SpaceTech company listed on the ADX, and Viasat, the US satellite communications group listed on Nasdaq, announced the incorporation of Equatys — described as the first shared space and ground infrastructure platform for global direct-to-device (D2D) and advanced mobile satellite services.",
+        "date": "2026-12-10",
+        "readTime": "5 min read",
+        "audienceLabel": "Audience",
+        "audience": "Mobile operators, insurance and financing teams, and Hong Kong and Asia-Pacific readers following direct-to-device connectivity and its business model.",
+        "boundaryLabel": "Disclaimer",
+        "boundary": "This article is for general information only. It summarises public reporting as of 9 December 2026 and does not constitute investment, legal or technical advice. Company claims and performance figures are as announced by the parties involved, have not been independently verified by a third party, and may change.",
+        "sections": [
+          {
+            "n": "01",
+            "heading": "Not a concept: budget and procurement",
+            "kind": "p",
+            "text": "The announcement is not a concept. At its inaugural board meeting the same day, Equatys approved its first budget and authorised procurement of its initial constellation: 160 satellites. Viasat was named prime technology contractor under a contract worth up to USD 2.6 billion, to design, build and deliver those satellites and the associated ground segment. Each partner has put in USD 200 million of equity so far, out of USD 400 million committed by each. The company expects to enable commercial service by the end of 2029.",
+            "items": []
+          },
+          {
+            "n": "02",
+            "heading": "Borrowed from the ground",
+            "kind": "p",
+            "text": "The idea is borrowed from the ground, not from orbit. On Earth, tower companies own the masts and let several mobile operators share them; the model works because it spreads the cost of steel and concrete across competitors who would otherwise each build their own. Equatys applies the same logic to space. It will provide a neutral, shared layer of satellites and ground infrastructure, while the operators that use it keep their own spectrum licensing rights, their customers and their commercial relationships. The network is designed to support more than 100 MHz of globally coordinated mobile satellite service spectrum, and the founders say their commercial agreements already cover more than 400 mobile network operators worldwide.",
+            "items": []
+          },
+          {
+            "n": "03",
+            "heading": "Only the opening phase",
+            "kind": "p",
+            "text": "The first 160 satellites are only the opening phase. The architecture is designed to scale to 2,800 satellites across 60 orbital planes and three altitude layers, with the first phase operating at 1,024 kilometres. The service is intended to reach ordinary smartphones — voice, text and data — using 3GPP non-terrestrial network standards, Release 18, with no special terminal hardware required. That is the point that matters most: the customer does not buy a satellite phone. The phone they already own connects to a satellite when the terrestrial network cannot reach it.",
+            "items": []
+          },
+          {
+            "n": "04",
+            "heading": "The business model, not the satellite count",
+            "kind": "p",
+            "text": "For readers in Hong Kong and the Asia-Pacific, the relevance is not the satellite count. It is the business model. D2D has so far been a series of exclusive pairings: one satellite operator tied to one mobile operator, in one market, under one deal. That model is slow to scale and expensive to replicate, because every partnership rebuilds the same infrastructure. A shared platform changes the arithmetic. If it works, a mobile operator in Southeast Asia, a shipping company in the South China Sea, or an insurer covering assets across remote terrain does not need its own satellite deal — it needs a commercial agreement with a network that is already there.",
+            "items": []
+          },
+          {
+            "n": "05",
+            "heading": "A strategic signal in the timing",
+            "kind": "p",
+            "text": "There is also a strategic signal in the timing. The binding agreement to co-found Equatys was signed in September 2026, and in October the partners signed a memorandum of understanding with Terrestar Solutions, Canada's sovereign mobile satellite services operator, to develop an interoperability framework between Equatys and Terrestar's planned CaStar constellation. Interoperability — different constellations working together rather than competing for the same spectrum and customers — is the difference between a product and an ecosystem. Equatys is positioning itself as infrastructure for an ecosystem, not as one more proprietary network.",
+            "items": []
+          },
+          {
+            "n": "06",
+            "heading": "The ambition is the main risk",
+            "kind": "p",
+            "text": "That ambition is also the main risk, and it should be stated plainly. Nothing has launched yet. The 160 satellites must be built, launched and commissioned; the ground segment must be integrated; the 2029 commercial service date is a target, and the history of satellite constellations is full of targets that slipped by years. The USD 2.6 billion contract is a ceiling, not a spend. The 2,800-satellite architecture is a design, not a commitment. And the shared model only works if enough operators actually join it — a platform with one customer is just a private network with extra governance.",
+            "items": []
+          },
+          {
+            "n": "07",
+            "heading": "Competition is moving fast",
+            "kind": "p",
+            "text": "Competition is real and moving fast. Other D2D ventures are already in orbit or close to it, and the largest satellite operator of all, SpaceX, has just received US regulatory approval for a vastly larger constellation. Equatys is betting that neutrality is a better strategy than scale alone: that operators will prefer a shared, interoperable network they do not have to own over a dominant network they do not control. It is a reasonable bet, but it is a bet.",
+            "items": []
+          },
+          {
+            "n": "08",
+            "heading": "The direction of travel",
+            "kind": "p",
+            "text": "What is certain is the direction of travel. Connectivity is becoming a space business, not only a telecom business. The question for banks, insurers, logistics operators and mobile carriers in this region is no longer whether satellite connectivity reaches ordinary phones, but whose network it runs on, on what commercial terms, and how quickly. A shared infrastructure company, funded with USD 400 million of initial equity and a USD 2.6 billion build contract, is a serious answer to that question — and a useful one to watch, because the terms on which it signs up its first operators will set the price of the next decade of mobile connectivity beyond the reach of towers.",
+            "items": []
+          },
+          {
+            "n": "09",
+            "heading": "Sources",
+            "kind": "list",
+            "text": "",
+            "items": [
+              "Space42, \"Space42 and Viasat Incorporate Equatys, the first shared space and ground infrastructure company for global Direct-to-Device and advanced MSS connectivity\", press release, 9 December 2026. https://space42.ai/en/press-release/2026/space42-and-viasat-incorporate-equatys/",
+              "Via Satellite, \"Viasat and Space42 Formally Establish Equatys; Name Viasat Prime Contractor\", 9 December 2026. https://www.satellitetoday.com/connectivity/2026/12/09/viasat-and-space42-formally-establish-equatys-name-viasat-prime-contractor/",
+              "SatNews, \"Viasat and Space42 Fund Equatys with $400 Million and Award Viasat Up to $2.6 Billion Satellite Contract\", 9 December 2026. https://satnews.com/2026/12/09/viasat-and-space42-fund-equatys-with-400-million-and-award-viasat-up-to-2-6-billion-satellite-contract/",
+              "Channel News Asia, \"Space42 and Viasat Incorporate Equatys\", 9 December 2026. https://www.channelnewsasia.com/media-release/space42-and-viasat-incorporate-equatys-6645811"
+            ]
+          }
+        ],
+        "questionsTitle": "",
+        "questions": []
+      }
+  },
   "resources/orbital-ai-sar-cross-operator": {
     "zh-hk":     {
       "category": "觀點",
@@ -4616,6 +4784,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-10",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "Equatys共享衛星網——手機直連太空",
+        "desc": "2026 年 12 月 9 日，在都柏林，衛星行業做了一件談論多年、卻很少真正落地的事：兩家公司決定不再各自建網，而是合建一張大家共用的網。阿布扎比 AI 太空科技公司 Space42（阿布扎比證券交易所上市）與美國衛星通訊集團 Viasat（納斯達克上市）宣佈成立 Equatys，定位為全球首家面向直連手機（D2D）與先進移動衛星服務的共享天基與地面基建平台。",
+        "href": "resources/equatys-shared-satellite-direct-to-device"
+      },
+      {
+        "type": "觀點",
         "date": "2026-12-09",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -4810,6 +4987,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-10",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "Equatys: One Satellite Network, Every Phone",
+        "desc": "On 9 December 2026, in Dublin, two companies did something the satellite industry has talked about for years and rarely done: they stopped building a network for themselves and started building one to share. Space42, the Abu Dhabi-based AI-powered SpaceTech company listed on the ADX, and Viasat, the US satellite communications group listed on Nasdaq, announced the incorporation of Equatys — described as the first shared space and ground infrastructure platform for global direct-to-device (D2D) and advanced mobile satellite services.",
+        "href": "resources/equatys-shared-satellite-direct-to-device"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-09",

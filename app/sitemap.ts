@@ -39,6 +39,7 @@ const PATHS = [
   "/resources/adaspace-teleai-ai-flow-in-orbit",
   "/resources/thermal-lng-hotsat-3",
   "/resources/vantor-space-sentry-satellites-watch-satellites",
+  "/resources/equatys-shared-satellite-direct-to-device",
   "/ai-facts",
   "/contact",
   "/privacy",
@@ -63,6 +64,7 @@ const LAST_MODIFIED: Record<string, string> = {
   "/resources/adaspace-teleai-ai-flow-in-orbit": "2026-12-07",
   "/resources/thermal-lng-hotsat-3": "2026-12-08",
   "/resources/vantor-space-sentry-satellites-watch-satellites": "2026-12-09",
+  "/resources/equatys-shared-satellite-direct-to-device": "2026-12-10",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
