@@ -40,6 +40,7 @@ const PATHS = [
   "/resources/thermal-lng-hotsat-3",
   "/resources/vantor-space-sentry-satellites-watch-satellites",
   "/resources/equatys-shared-satellite-direct-to-device",
+  "/resources/blue-origin-10-billion-series-a",
   "/ai-facts",
   "/contact",
   "/privacy",
@@ -65,6 +66,7 @@ const LAST_MODIFIED: Record<string, string> = {
   "/resources/thermal-lng-hotsat-3": "2026-12-08",
   "/resources/vantor-space-sentry-satellites-watch-satellites": "2026-12-09",
   "/resources/equatys-shared-satellite-direct-to-device": "2026-12-10",
+  "/resources/blue-origin-10-billion-series-a": "2026-12-11",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {

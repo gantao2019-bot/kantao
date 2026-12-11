@@ -2856,6 +2856,190 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
         "questions": []
       }
   },
+  "resources/blue-origin-10-billion-series-a": {
+      "zh-hk": {
+        "category": "觀點",
+        "title": "藍色起源百億美元融資：太空與 AI 資本合流",
+        "intro": "2026 年 12 月 7 日，藍色起源做了一件 26 年來從未做過的事：拿外部的錢。這家由 Jeff Bezos 於 2000 年創立的太空公司宣布，已完成逾 100 億美元的 A 輪融資，估值逾 1,400 億美元，認購超額。領投方為 Coatue 與 Bezos 本人——據《華爾街日報》報道，Bezos 個人出資 20 億美元，累計投入該公司的資金約達 300 億美元。",
+        "date": "2026-12-11",
+        "readTime": "5 分鐘",
+        "audienceLabel": "適合讀者",
+        "audience": "關注發射、軌道算力與太空資本的投資者、保險與衛星行業團隊，以及香港及亞太讀者。",
+        "boundaryLabel": "聲明",
+        "boundary": "本文僅供一般資訊參考，總結截至 2026 年 12 月 7 日的公開報道，不構成投資、法律或技術建議。公司宣稱及性能數字以相關方公布為準，未經第三方獨立驗證，並可能變更。",
+        "sections": [
+          {
+            "n": "01",
+            "heading": "投資人名單本身就是故事",
+            "kind": "p",
+            "text": "投資人名單本身就是故事的一半。除了 Accel、Fidelity、Franklin Templeton、高盛資產與財富管理、摩根大通戰略投資集團、Khosla Ventures、TJC、WCM Investment Management 等機構投資者之外，三家科技公司亦參與其中：Amazon、Nvidia 與 OpenAI。藍色起源未披露任何一方的出資金額、持股比例或投票權，也未說明 1,400 億美元估值是投前還是投後。這是一筆私人交易中議定的價格，不是市場價格——但它已是該行業目前最新的估值基準。",
+            "items": []
+          },
+          {
+            "n": "02",
+            "heading": "資金的兩個去向",
+            "kind": "p",
+            "text": "資金有兩個明確去向。第一是提高 New Glenn 重型火箭的發射頻次，據路透社報道，目標是在本十年末達到每週數次發射。第二是製造並部署該公司正在建設的兩個衛星星座：TeraWave 數據通信網絡（路透社報道規模為 5,408 顆衛星）與 Project Sunrise 軌道數據中心網絡（路透社報道規模為 51,600 顆衛星）。藍色起源未披露資金如何在兩者之間分配。",
+            "items": []
+          },
+          {
+            "n": "03",
+            "heading": "時間點值得留意",
+            "kind": "p",
+            "text": "值得留意的是時間點：這筆錢要讓其更頻繁飛行的火箭，目前正處於停飛狀態。New Glenn 自 2025 年以來已飛行三次，但 5 月的一次爆炸損壞了其佛羅里達發射台，路透社 11 月報道稱復飛已推遲至 2027 年 1 月。12 月 4 日，公司表示 New Glenn 的二級已在 NASA Stennis 完成首次驗收測試——這是邁向復飛的一步，而非復飛本身。換言之，這輪融資建立在一個執行承諾之上：發射台必須修好，火箭必須再次升空，然後必須反覆飛行。",
+            "items": []
+          },
+          {
+            "n": "04",
+            "heading": "需求並非瓶頸",
+            "kind": "p",
+            "text": "需求方面，至少在紙面上並非瓶頸。12 月 3 日，Amazon 為其 Leo 寬頻星座增訂 120 次 New Glenn 發射，自 2029 年起執行。11 月 25 日，藍色起源與 EnduroSat 達成兩次專屬 New Glenn 發射協議，首次定於 2029 年。11 月 19 日，藍色起源與 Google 宣布發射服務協議，為 Google 的 Project Suncatcher 安排一次專屬 New Glenn 任務，目標為 2029 年第一季度。發射訂單再多，也要靠火箭把它們飛完——目前真正的制約是發射頻次，而非需求。",
+            "items": []
+          },
+          {
+            "n": "05",
+            "heading": "為什麼是 AI 資本",
+            "kind": "p",
+            "text": "為什麼一家 AI 實驗室、一家晶片公司和一家衛星寬頻營運商會同時投資同一家發射公司？答案在資金的第二個去向。Project Sunrise 是一個軌道數據中心網絡——把算力放到太空，而非地面。Nvidia 在一週前剛發布 Kyber Galaxy，即與 SpaceX 合作設計的 Vera Rubin 平台太空版本，其參與合乎邏輯；OpenAI 的出現則表明，算力最大的消耗者已把軌道容量視為其供應中真實存在的一環，儘管仍遙遠。當 AI 基礎設施領域最大的三個名字同時向同一家火箭公司投錢，市場得到的訊息是：太空基礎設施與 AI 算力是一個故事，不是兩個。",
+            "items": []
+          },
+          {
+            "n": "06",
+            "heading": "計劃不是產品",
+            "kind": "p",
+            "text": "但這並不意味著故事簡單。一個 51,600 顆衛星的軌道數據中心網絡是一項計劃，不是產品；公告中沒有給出發射日期、單星成本或算力售價。TeraWave 通信網絡面臨同樣的問題。衛星星座的歷史充滿了在製造、發射能力與資金成本面前縮水的計劃。而藍色起源進入的是一場競賽，其主要對手 SpaceX 已在 11 月底獲得美國監管批准，可部署最多一百萬顆衛星，用於其自有的軌道數據中心系統 Starmind，而且其發射頻次是藍色起源尚未證明過的。",
+            "items": []
+          },
+          {
+            "n": "07",
+            "heading": "治理問題",
+            "kind": "p",
+            "text": "還有一個本區投資者會熟悉的治理問題。藍色起源仍為私人持有，行政總裁 Dave Limp 向 CNBC 表示，本輪融資為持有股票期權的員工提供了日後出售股份的途徑，並稱最終結果是「在未來某個時候」上市。1,400 億美元的私人估值是在單一輪次中確立的，它為整個行業提供了一個參照點——對 SpaceX、對已上市的衛星營運商、對每一家以此為基準定價自身股權的供應商都是如此。但在上市或二級市場檢驗它之前，這個數字仍未經考驗。",
+            "items": []
+          },
+          {
+            "n": "08",
+            "heading": "對香港與亞太的實際影響",
+            "kind": "p",
+            "text": "對香港與亞太地區的讀者而言，實際影響比衛星本身更近。一筆 100 億美元的融資，一舉改變了發射、衛星製造、地面基礎設施與軌道算力的支出格局。即使藍色起源只兌現其承諾頻次的一部分，發射名額也會變得不那麼稀缺，本區的衛星營運商將多一個重型運載選擇，把地球觀測與通信能力送入軌道的成本也會面臨競爭壓力。即使兌現不了，這筆錢仍然表明，全球最大的科技公司預期未來十年的算力將建在何處——而依賴衛星數據的保險、銀行與物流營運商，會想知道這種算力是按一個可以規劃的時間表建設，還是按一個無法驗證的承諾建設。",
+            "items": []
+          },
+          {
+            "n": "09",
+            "heading": "正確的解讀方式",
+            "kind": "p",
+            "text": "融資是真實的，估值已達成，火箭與星座仍有待交付。這才是正確的解讀方式——不是把它當作對軌道數據中心的裁決，而是當作迄今為止最大的一筆押注：押注它們值得建設。",
+            "items": []
+          },
+          {
+            "n": "10",
+            "heading": "資料來源",
+            "kind": "list",
+            "text": "",
+            "items": [
+              "藍色起源新聞稿，2026 年 12 月 7 日，經路透社報道：\"Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation\"。https://www.moneycontrol.com/world/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation-article-14098037.html",
+              "Dealroom，\"Blue Origin closes $10B+ first outside round at over $140B valuation, led by Coatue and Jeff Bezos, with Amazon, Nvidia and OpenAI joining\"，2026 年 12 月 7 日。https://dealroom.co/news/137711-blue-origin-lands-10b-in-first-ever-raise-at-130b-valuation/",
+              "SiliconANGLE，\"Jeff Bezos' Blue Origin raises $10B+ in first outside funding round\"，2026 年 12 月 7 日。https://siliconangle.com/2026/12/07/jeff-bezos-blue-origin-raises-10b-in-first-outside-funding-round/",
+              "Akka，\"Blue Origin valuation: $10B Series A at $140B\"，2026 年 12 月 8 日。https://www.akka.app/post/blue-origin-valuation",
+              "Jonathan Stroud，\"Blue Origin's $10B Series A: 5 Lessons for Space Companies\"，2026 年 12 月 7 日。https://www.jonathanstroud.me/b/blue-origin-10b-series-a-space-funding-lessons"
+            ]
+          }
+        ],
+        "questionsTitle": "",
+        "questions": []
+      },
+      "en": {
+        "category": "Perspective",
+        "title": "Blue Origin's $10 Billion Raise: Space Meets AI Capital",
+        "intro": "On 7 December 2026, Blue Origin did something it had not done in 26 years: it took outside money. The space company founded by Jeff Bezos in 2000 announced that it had closed an oversubscribed Series A of more than USD 10 billion, valuing the company at more than USD 140 billion. The round was led by Coatue and by Bezos himself, who put in USD 2 billion of his own money, bringing his total investment in the company to about USD 30 billion, according to The Wall Street Journal.",
+        "date": "2026-12-11",
+        "readTime": "5 min read",
+        "audienceLabel": "Audience",
+        "audience": "Investors, insurers and satellite-industry teams in Hong Kong and Asia-Pacific following launch, orbital computing and space capital.",
+        "boundaryLabel": "Disclaimer",
+        "boundary": "This article is for general information only. It summarises public reporting as of 7 December 2026 and does not constitute investment, legal or technical advice. Company claims and performance figures are as announced by the parties involved, have not been independently verified by a third party, and may change.",
+        "sections": [
+          {
+            "n": "01",
+            "heading": "The investor list is the story",
+            "kind": "p",
+            "text": "The investor list is the story as much as the size. Alongside the institutional names — Accel, Fidelity, Franklin Templeton, Goldman Sachs Asset and Wealth Management, JPMorganChase Strategic Investment Group, Khosla Ventures, TJC and WCM Investment Management — three technology companies took part: Amazon, Nvidia and OpenAI. Blue Origin disclosed no individual amounts, stakes or voting rights, and it did not say whether the USD 140 billion valuation is measured before or after the new money came in. It is a price agreed in one private deal, not a market price — but it is now the freshest benchmark in the sector.",
+            "items": []
+          },
+          {
+            "n": "02",
+            "heading": "Two destinations for the money",
+            "kind": "p",
+            "text": "The money has two stated destinations. The first is launch cadence: flying the New Glenn heavy rocket far more often. Reuters reported the goal is several flights a week by the end of the decade. The second is manufacturing and deploying two satellite constellations the company is building: TeraWave, a data communications network Reuters put at 5,408 satellites, and Project Sunrise, an orbital data centre network Reuters put at 51,600 satellites. Blue Origin did not break down how the funding splits between the two.",
+            "items": []
+          },
+          {
+            "n": "03",
+            "heading": "The timing matters",
+            "kind": "p",
+            "text": "The timing is worth noting because the rocket the money is meant to fly more often is currently grounded. New Glenn has flown three missions since 2025, but an explosion in May damaged its Florida launch pad, and Reuters reported in November that the return to flight had slipped to January 2027. On 4 December the company said New Glenn's second stage had completed its first acceptance test at NASA Stennis — a step toward return to flight, not the return itself. The funding round therefore rests on an execution promise: the pad must be repaired, the rocket must fly again, and then it must fly repeatedly.",
+            "items": []
+          },
+          {
+            "n": "04",
+            "heading": "Demand is not the constraint",
+            "kind": "p",
+            "text": "Demand, at least on paper, is not the constraint. On 3 December Amazon ordered 120 more New Glenn launches, beginning in 2029, for its Leo broadband constellation. On 25 November Blue Origin and EnduroSat agreed two dedicated New Glenn launches, the first scheduled for 2029. On 19 November Blue Origin and Google announced a launch-services agreement for one dedicated New Glenn mission for Google's Project Suncatcher, targeted for the first quarter of 2029. A launch manifest is only as good as the rocket that flies it, but the order book is now large enough that cadence, not demand, is the binding limit.",
+            "items": []
+          },
+          {
+            "n": "05",
+            "heading": "Why AI capital is buying launch",
+            "kind": "p",
+            "text": "Why would an AI lab, a chip maker and a satellite broadband operator all invest in the same launch company? The answer is in the second destination of the money. Project Sunrise is an orbital data centre network — computing in space rather than on the ground. Nvidia, which a week earlier unveiled Kyber Galaxy, a space-qualified version of its Vera Rubin computing platform designed with SpaceX, is an obvious strategic fit. OpenAI's presence signals that the largest consumers of computing now see orbital capacity as a real, if distant, part of their supply. When the three biggest names in AI infrastructure put money into the same rocket company, the market is being told that space infrastructure and AI computing are one story, not two.",
+            "items": []
+          },
+          {
+            "n": "06",
+            "heading": "A plan, not a product",
+            "kind": "p",
+            "text": "That does not make the story simple. A 51,600-satellite orbital data centre network is a plan, not a product; nothing in the announcement gives a launch date, a cost per satellite, or a price for the computing it would sell. The TeraWave communications network faces the same questions. The history of satellite constellations is full of plans that shrank on contact with manufacturing, launch capacity and capital costs. And Blue Origin is entering a race in which its main rival, SpaceX, received US regulatory approval in late November for a constellation of up to one million satellites for its own orbital data centre system, Starmind, and already flies at a cadence Blue Origin has yet to demonstrate.",
+            "items": []
+          },
+          {
+            "n": "07",
+            "heading": "A valuation awaiting a test",
+            "kind": "p",
+            "text": "There is also a governance point that investors in this region will recognise. Blue Origin remains privately held, and chief executive Dave Limp told CNBC that the round gives employees holding stock options a path to eventually sell shares, and that the eventual outcome is to take the company public \"down the road\". A USD 140 billion private valuation, set in a single round, is a reference point for the whole sector — for SpaceX, for the listed satellite operators, and for every supplier that prices its own equity against it. It is also, until a listing or a secondary market tests it, an untested one.",
+            "items": []
+          },
+          {
+            "n": "08",
+            "heading": "What it means for Hong Kong and Asia-Pacific",
+            "kind": "p",
+            "text": "For readers in Hong Kong and the Asia-Pacific, the practical implications are nearer than the satellites. A USD 10 billion raise changes the spending picture for launch, satellite manufacturing, ground infrastructure and orbital computing in a single stroke. If Blue Origin delivers even a fraction of the cadence it promises, launch slots become less scarce, satellite operators in this region get a second heavy-lift option, and the cost of putting Earth-observation and communications capacity in orbit comes under competitive pressure. If it does not, the money still signals where the world's largest technology companies expect the next decade of computing capacity to be built — and the insurers, banks and logistics operators that depend on satellite data will want to know whether that capacity is being built on a schedule they can plan around, or on a promise they cannot.",
+            "items": []
+          },
+          {
+            "n": "09",
+            "heading": "The right way to read it",
+            "kind": "p",
+            "text": "The raise is real; the valuation is agreed; the rockets and the constellations are still to be delivered. That is the right way to read it — not as a verdict on orbital data centres, but as the largest single bet yet that they are worth building.",
+            "items": []
+          },
+          {
+            "n": "10",
+            "heading": "Sources",
+            "kind": "list",
+            "text": "",
+            "items": [
+              "Blue Origin, press release, 7 December 2026, via Reuters: \"Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation\". https://www.moneycontrol.com/world/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation-article-14098037.html",
+              "Dealroom, \"Blue Origin closes $10B+ first outside round at over $140B valuation, led by Coatue and Jeff Bezos, with Amazon, Nvidia and OpenAI joining\", 7 December 2026. https://dealroom.co/news/137711-blue-origin-lands-10b-in-first-ever-raise-at-130b-valuation/",
+              "SiliconANGLE, \"Jeff Bezos' Blue Origin raises $10B+ in first outside funding round\", 7 December 2026. https://siliconangle.com/2026/12/07/jeff-bezos-blue-origin-raises-10b-in-first-outside-funding-round/",
+              "Akka, \"Blue Origin valuation: $10B Series A at $140B\", 8 December 2026. https://www.akka.app/post/blue-origin-valuation",
+              "Jonathan Stroud, \"Blue Origin's $10B Series A: 5 Lessons for Space Companies\", 7 December 2026. https://www.jonathanstroud.me/b/blue-origin-10b-series-a-space-funding-lessons"
+            ]
+          }
+        ],
+        "questionsTitle": "",
+        "questions": []
+      }
+  },
   "resources/orbital-ai-sar-cross-operator": {
     "zh-hk":     {
       "category": "觀點",
@@ -4784,6 +4968,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-11",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "藍色起源百億美元融資：太空與 AI 資本合流",
+        "desc": "2026 年 12 月 7 日，藍色起源做了一件 26 年來從未做過的事：拿外部的錢。這家由 Jeff Bezos 於 2000 年創立的太空公司宣布，已完成逾 100 億美元的 A 輪融資，估值逾 1,400 億美元，認購超額。領投方為 Coatue 與 Bezos 本人——據《華爾街日報》報道，Bezos 個人出資 20 億美元，累計投入該公司的資金約達 300 億美元。",
+        "href": "resources/blue-origin-10-billion-series-a"
+      },
+      {
+        "type": "觀點",
         "date": "2026-12-10",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -4987,6 +5180,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-11",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "Blue Origin's $10 Billion Raise: Space Meets AI Capital",
+        "desc": "On 7 December 2026, Blue Origin did something it had not done in 26 years: it took outside money. The space company founded by Jeff Bezos in 2000 announced that it had closed an oversubscribed Series A of more than USD 10 billion, valuing the company at more than USD 140 billion. The round was led by Coatue and by Bezos himself, who put in USD 2 billion of his own money, bringing his total investment in the company to about USD 30 billion, according to The Wall Street Journal.",
+        "href": "resources/blue-origin-10-billion-series-a"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-10",

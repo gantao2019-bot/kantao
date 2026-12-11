@@ -365,6 +365,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
       "description": "Space42 and Viasat have incorporated Equatys, a shared satellite network that aims to bring voice, text and data to ordinary smartphones from 2029."
     }
   },
+  "resources/blue-origin-10-billion-series-a": {
+    "zh-hk": {
+      "title": "藍色起源百億融資：太空與 AI 資本合流 | KANTAO",
+      "description": "藍色起源完成逾 100 億美元 A 輪融資，估值逾 1,400 億美元，Amazon、Nvidia、OpenAI 均有參與。資金將用於提高 New Glenn 發射頻次與建設軌道數據中心。"
+    },
+    "en": {
+      "title": "Blue Origin's $10B Raise: Space Meets AI Capital | KANTAO",
+      "description": "Blue Origin raised over $10 billion at a $140 billion valuation, with Amazon, Nvidia and OpenAI joining. The money targets launch cadence and orbital AI."
+    }
+  },
   "resources/orbital-ai-sar-cross-operator": {
     "zh-hk": {
       "title": "衛星在軌互助算力：雷達影像不再先落地 | KANTAO",
