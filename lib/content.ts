@@ -3040,6 +3040,158 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
         "questions": []
       }
   },
+  "resources/gaofen-7-02-stereo-mapping": {
+      "zh-hk": {
+        "category": "觀點",
+        "title": "高分七號02星：太空3D相機，今日成雙",
+        "intro": "2026年12月11日上午11時11分，長征四號乙運載火箭在山西太原衛星發射中心升空，將高分七號02星送入預定軌道。這是長征系列運載火箭的第685次飛行。在軌道算力與巨型星座佔據版面的今天，這次發射做的是一件容易被忽略、卻極為基礎的事：把地球量成立體的，量得足夠準，準到可以據此繪圖、建模、做工程決策。",
+        "date": "2026-12-12",
+        "readTime": "5 分鐘",
+        "audienceLabel": "適合讀者",
+        "audience": "關注立體測繪、三維城市建模與災害評估的規劃、保險、基建與衛星行業團隊，以及香港及亞太讀者。",
+        "boundaryLabel": "聲明",
+        "boundary": "本文僅供一般資訊參考，總結截至 2026 年 12 月 11 日的公開報道，不構成投資、法律或技術建議。公司宣稱及性能數字以相關方公布為準，未經第三方獨立驗證，並可能變更。",
+        "sections": [
+          {
+            "n": "01",
+            "heading": "太空3D相機",
+            "kind": "p",
+            "text": "「高分」即高分辨率。高分七號02星由中國空間技術研究院研製，是一顆立體測繪衛星，研製方稱之為「太空3D相機」。它將與七年前發射、已在軌運行的高分七號01星，以及資源三號測繪衛星組網運行。據研製方介紹，新星性能優於01星，能為測繪提供更多信息、令測量更準確，在湖泊水位測量、冰川監測等領域發揮更大作用。",
+            "items": []
+          },
+          {
+            "n": "02",
+            "heading": "高度為何重要",
+            "kind": "p",
+            "text": "立體測繪與一般商業用戶購買的影像，是兩門不同的學問。普通對地觀測影像是一張照片，回答「甚麼在哪裡」；從不同角度拍攝的立體像對，則多給一個維度——高度。由高度而來的是數字高程模型、等高線、建築物體積、坡度與排水分析，是基建設計、洪水模擬、土地管理，以及大量保險風險評估默默依賴的第三維。相關報道指出，雙星組網將提升1:10000比例尺立體測繪生產能力，並支援更大比例尺基礎地理信息產品的更新。這是測量級的工作，過去靠飛機與地面隊伍，如今越來越多在軌道上完成。",
+            "items": []
+          },
+          {
+            "n": "03",
+            "heading": "應用清單",
+            "kind": "p",
+            "text": "官方報道列出的應用清單，值得慢慢讀，因為它幾乎與願意為地理空間數據付費的行業一一對應：高分七號系列可支援三維城市模型建設、量測山峰高度、為極地研究與重大工程鋪路，並及時傳輸影像，支援自然災害救援決策、災後評估與重建。其他報道還提到自然資源、城鄉建設、能源、交通、生態、水利與應急安全。這些都不是概念，而是國家測繪計劃既有的工作量。第二顆衛星的意義，在於產能與連續性：覆蓋更多、更新更密，而且這一層被眾多服務建基其上的數據，不再繫於單一衛星。",
+            "items": []
+          },
+          {
+            "n": "04",
+            "heading": "對香港與亞太的實務意義",
+            "kind": "p",
+            "text": "對香港與亞太地區讀者而言，這件事的相關性是實務的，而非象徵的。這個地區稠密、垂直、臨海，城市向上生長、向海拓展；水浸風險、斜坡穩定、地面沉降、填海進度、工程變化，全是三維問題。三維城市模型不是視覺化玩具，而是規劃、日照與通風研究、資產登記的基礎層，也是地產持有者、公用事業與保險公司日益被要求維護的「數字孿生」的底座。同一套高程數據，量得了冰川與湖泊水位，也量得了水庫、尾礦壩、港口擴建，以及屋邨之上的山坡。國家計劃投資立體測繪能力，投資的正是商業分析用來校準的參照層。",
+            "items": []
+          },
+          {
+            "n": "05",
+            "heading": "三個市場，不是一個",
+            "kind": "p",
+            "text": "市場結構上還有一點值得留意。對地觀測常被當作一個市場談，其實至少是三個：影像、高程、分析。影像如今供應充足，日趨商品化；分析——變化檢測、目標計數、風險評分——是軟件利潤所在；而準確的第三維，即高程，仍然相對稀缺，因為它要求專門的傳感器、嚴謹的幾何與地面控制。新增一顆立體測繪衛星，並不自動變成一件商業產品，高分七號02星是國家計劃資產，不是目錄商品。但國家立體測繪能力的每一次擴充，都在抬高用戶的期望基準：現勢、準確、三維的參照數據，按周期更新，而非十年一測。",
+            "items": []
+          },
+          {
+            "n": "06",
+            "heading": "發射不等於服務",
+            "kind": "p",
+            "text": "保留意見同樣要說清楚。發射不等於服務。衛星須完成在軌測試與調試，數據才進入生產；報道未有給出時間表、數據開放政策或商業條款。立體光學測繪亦有所有光學系統的共同限制：雲層、黑夜與天氣仍會中斷觀測，這正是認真的監測計劃把光學與立體數據配上雷達的原因。而任何精度宣稱，都應對照地面控制點來讀——一幅地圖的好壞，取決於它用甚麼檢查點驗證過。這些都不減損這次發射的價值，只是界定了下一步該看甚麼：調試里程碑、星座實際發布的產品，以及更新周期在實踐中是否真的縮短。",
+            "items": []
+          },
+          {
+            "n": "07",
+            "heading": "正確的解讀方式",
+            "kind": "p",
+            "text": "這正是理解高分七號02星的正確方式：不是一顆孤立的衛星，而是為一套系統添上第二部相機——這套系統的產品，是地面本身的形狀，是城市規劃、災害評估所依賴的底層，也是越來越多金融風險定價所依賴的底層。在一個被「軌道上算力」公告主導的年份，它提醒我們：最有價值的太空基建之中，有一部分仍然向下看，並且在測量。",
+            "items": []
+          },
+          {
+            "n": "08",
+            "heading": "來源",
+            "kind": "list",
+            "text": "",
+            "items": [
+              "新華社，〈Update: China launches new Gaofen satellite〉，2026年12月11日。https://english.news.cn/20261211/68466197d21042ee972dab2117339605/c.html",
+              "《中國日報》，〈China launches high resolution Earth observation satellite to enhance geospatial data capabilities〉，2026年12月11日。https://global.chinadaily.com.cn/a/202612/11/WS6b1bb000e4b03ebf851a1a9e.html",
+              "新華社，〈China launches new Gaofen satellite〉，2026年12月11日。https://english.news.cn/20261211/899e4ee80b604d02b8abdf1c9d73285a/c.html"
+            ]
+          }
+        ],
+        "questionsTitle": "",
+        "questions": []
+      },
+      "en": {
+        "category": "Perspective",
+        "title": "Gaofen-7 02: China's Space 3D Camera Gains a Partner",
+        "intro": "On 11 December 2026, a Long March-4B rocket lifted off from the Taiyuan Satellite Launch Center in Shanxi at 11:11 a.m. Beijing time and placed Gaofen-7 02 into its planned orbit. The launch, the 685th flight of the Long March series, added a second satellite to a programme that is easy to overlook amid the current excitement about orbital computing and mega-constellations: measuring the Earth in three dimensions, accurately enough to build maps, models and engineering decisions on.",
+        "date": "2026-12-12",
+        "readTime": "5 min read",
+        "audienceLabel": "Audience",
+        "audience": "Planning, insurance, infrastructure and satellite-industry teams in Hong Kong and Asia-Pacific following stereo mapping, 3D city models and disaster assessment.",
+        "boundaryLabel": "Disclaimer",
+        "boundary": "This article is for general information only. It summarises public reporting as of 11 December 2026 and does not constitute investment, legal or technical advice. Company claims and performance figures are as announced by the parties involved, have not been independently verified by a third party, and may change.",
+        "sections": [
+          {
+            "n": "01",
+            "heading": "A space 3D camera",
+            "kind": "p",
+            "text": "Gaofen means \"high resolution\" in Chinese. Gaofen-7 02, developed by the China Academy of Space Technology, is a stereo mapping satellite — described by its developer as a \"space 3D camera\". It will join the Gaofen-7 01 satellite already in orbit, launched seven years ago, together with the Ziyuan III mapping satellites, to form a constellation. According to the academy, the new satellite outperforms its predecessor, providing more information for mapping and making measurements more accurate, with a larger role in fields such as lake water level measurement and glacier monitoring.",
+            "items": []
+          },
+          {
+            "n": "02",
+            "heading": "Why height matters",
+            "kind": "p",
+            "text": "Stereo mapping is a different discipline from the imagery most commercial users buy. A conventional Earth-observation image is a picture: it shows what is where. A stereo pair, taken from different angles, adds height. From that height come digital elevation models, contour lines, building volumes, slope and drainage analysis — the third dimension on which infrastructure design, flood modelling, land administration and much of insurance risk assessment quietly depend. Reports on the launch describe the pair as supporting 1:10,000-scale stereo mapping production and the updating of larger-scale basic geographic information products. That is survey-grade work, traditionally done by aircraft and ground crews, increasingly done from orbit.",
+            "items": []
+          },
+          {
+            "n": "03",
+            "heading": "The application list",
+            "kind": "p",
+            "text": "The application list in the official reporting is worth reading slowly, because it maps almost exactly onto the sectors that pay for geospatial data. The Gaofen-7 series can support 3D city model construction, help measure mountain heights, pave the way for polar research and major engineering projects, and transmit images in a timely manner to support natural disaster rescue decisions, post-disaster assessment and reconstruction. Other reporting adds natural resources, urban-rural development, energy, transportation, ecology, water conservancy and emergency safety. None of this is speculative. It is the established workload of national mapping programmes, and the significance of a second satellite is capacity and continuity: more coverage, more frequent updates, and no single point of failure for a data layer that other services are built on.",
+            "items": []
+          },
+          {
+            "n": "04",
+            "heading": "What it means for Hong Kong and Asia-Pacific",
+            "kind": "p",
+            "text": "For Hong Kong and Asia-Pacific readers, the relevance is practical rather than symbolic. This is a dense, vertical, coastal region. Cities here are built upward and reclaimed outward; flood risk, slope stability, subsidence, reclamation progress and construction change are all three-dimensional questions. A 3D city model is not a visualisation toy — it is the base layer for planning, for shadow and ventilation studies, for asset registers, and increasingly for the digital twins that property owners, utilities and insurers are being asked to maintain. The same elevation data that measures a glacier or a lake level also measures a reservoir, a tailings dam, a port expansion or a hillside above a housing estate. When national programmes invest in stereo capacity, they are investing in the reference layer against which commercial analytics are calibrated.",
+            "items": []
+          },
+          {
+            "n": "05",
+            "heading": "Three markets, not one",
+            "kind": "p",
+            "text": "There is also a market-structure point. Earth observation is often discussed as if it were one market, but it is at least three: imagery, elevation and analytics. Imagery is now abundant and increasingly commoditised. Analytics — change detection, object counting, risk scoring — is where software margins sit. Elevation, the accurate third dimension, remains comparatively scarce, because it demands specific sensors, careful geometry and rigorous ground control. A new stereo satellite does not by itself create a commercial product, and Gaofen-7 02 is a national programme asset, not a catalogue item. But every addition to national stereo capacity raises the baseline of what users expect: current, accurate, three-dimensional reference data, refreshed on a schedule rather than surveyed once a decade.",
+            "items": []
+          },
+          {
+            "n": "06",
+            "heading": "A launch is not a service",
+            "kind": "p",
+            "text": "The honest caveats matter too. A launch is not a service. The satellite must complete in-orbit testing and commissioning before its data enters production, and the reporting gives no timetable for that, no data-access policy, and no commercial terms. Stereo optical mapping also shares the limits of all optical systems: cloud, darkness and weather still interrupt it, which is why serious monitoring programmes pair optical and stereo data with radar. And accuracy claims should always be read against ground control — a map is only as good as the checkpoints it was validated against. None of that diminishes the launch; it simply defines what to watch next: commissioning milestones, the products the constellation actually releases, and whether update cycles shorten in practice.",
+            "items": []
+          },
+          {
+            "n": "07",
+            "heading": "The right way to read it",
+            "kind": "p",
+            "text": "That is the right way to read Gaofen-7 02. Not as a single satellite, but as a second camera in a system whose product is the shape of the ground itself — the layer on which cities are planned, disasters are assessed, and a growing share of financial risk is priced. In a year dominated by announcements about computing in orbit, it is a reminder that some of the most valuable space infrastructure still points down, and measures.",
+            "items": []
+          },
+          {
+            "n": "08",
+            "heading": "Sources",
+            "kind": "list",
+            "text": "",
+            "items": [
+              "Xinhua, \"Update: China launches new Gaofen satellite\", 11 December 2026. https://english.news.cn/20261211/68466197d21042ee972dab2117339605/c.html",
+              "China Daily, \"China launches high resolution Earth observation satellite to enhance geospatial data capabilities\", 11 December 2026. https://global.chinadaily.com.cn/a/202612/11/WS6b1bb000e4b03ebf851a1a9e.html",
+              "Xinhua, \"China launches new Gaofen satellite\", 11 December 2026. https://english.news.cn/20261211/899e4ee80b604d02b8abdf1c9d73285a/c.html"
+            ]
+          }
+        ],
+        "questionsTitle": "",
+        "questions": []
+      }
+    },
   "resources/orbital-ai-sar-cross-operator": {
     "zh-hk":     {
       "category": "觀點",
@@ -4968,6 +5120,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-12",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "高分七號02星：太空3D相機，今日成雙",
+        "desc": "2026年12月11日上午11時11分，長征四號乙運載火箭在山西太原衛星發射中心升空，將高分七號02星送入預定軌道。這是長征系列運載火箭的第685次飛行。在軌道算力與巨型星座佔據版面的今天，這次發射做的是一件容易被忽略、卻極為基礎的事：把地球量成立體的，量得足夠準，準到可以據此繪圖、建模、做工程決策。",
+        "href": "resources/gaofen-7-02-stereo-mapping"
+      },
+      {
+        "type": "觀點",
         "date": "2026-12-11",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -5180,6 +5341,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-12",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "Gaofen-7 02: China's Space 3D Camera Gains a Partner",
+        "desc": "On 11 December 2026, a Long March-4B rocket lifted off from the Taiyuan Satellite Launch Center in Shanxi at 11:11 a.m. Beijing time and placed Gaofen-7 02 into its planned orbit. The launch, the 685th flight of the Long March series, added a second satellite to a programme that is easy to overlook amid the current excitement about orbital computing and mega-constellations: measuring the Earth in three dimensions, accurately enough to build maps, models and engineering decisions on.",
+        "href": "resources/gaofen-7-02-stereo-mapping"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-11",

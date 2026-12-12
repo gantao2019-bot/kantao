@@ -375,6 +375,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
       "description": "Blue Origin raised over $10 billion at a $140 billion valuation, with Amazon, Nvidia and OpenAI joining. The money targets launch cadence and orbital AI."
     }
   },
+  "resources/gaofen-7-02-stereo-mapping": {
+    "zh-hk": {
+      "title": "高分七號02星升空：太空3D相機成雙 | KANTAO",
+      "description": "2026年12月11日高分七號02星升空，與01星及資源三號組網，支援立體測繪、三維城市建模與災後評估。"
+    },
+    "en": {
+      "title": "Gaofen-7 02 Joins China's 3D Mapping Fleet | KANTAO",
+      "description": "China launched Gaofen-7 02 on 11 December 2026, pairing it with Gaofen-7 01 for stereo mapping, 3D city models and disaster assessment."
+    }
+  },
   "resources/orbital-ai-sar-cross-operator": {
     "zh-hk": {
       "title": "衛星在軌互助算力：雷達影像不再先落地 | KANTAO",
