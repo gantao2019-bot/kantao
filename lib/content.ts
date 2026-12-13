@@ -3040,6 +3040,170 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
         "questions": []
       }
   },
+  "resources/ai-in-orbit-eight-minutes": {
+    "zh-hk": {
+      "category": "觀點",
+      "title": "在軌AI，八分鐘有答案",
+      "intro": "Planet Labs在2026年12月10日公布季度業績，其中有一句話，比上面的收入數字更能說明地球觀測的走向。這家總部設於三藩市、每日拍攝地球的公司表示，它已成功在一顆Pelican衛星上運行一個第三方的AI目標偵測模型，並在拍攝後不足八分鐘內，把結果送回地面。",
+      "date": "2026-12-13",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "關注在軌AI與地球觀測延遲的保險、港口、公用事業、物流與衛星行業團隊，以及香港及亞太讀者。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至 2026 年 12 月 10 日的公開報道，不構成投資、法律或技術建議。公司宣稱及性能數字以相關方公布為準，未經第三方獨立驗證，並可能變更。包括KANTAO在內的區內服務商，託管模型推論仍在準備階段，未屬正式上線服務。",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "八分鐘為何重要",
+          "kind": "p",
+          "text": "值得記住的是「八分鐘」這個數字。傳統的地球觀測流程天生緩慢：衛星拍下影像，要等地面站過境才下傳整幅畫面，之後才開始處理——校正、篩走雲層、偵測、交付。做常規測繪，遲幾個小時無傷大雅；但面對山火、水浸、一艘不該出現在該處的船，或颱風過後的損毀，延遲本身就是產品的全部。幾小時後才到的結果只是紀錄；幾分鐘內到的結果，還來得及改變一個決定。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "流程倒轉",
+          "kind": "p",
+          "text": "把模型搬上衛星，整個流程便倒轉過來。不再是把影像送回地面再發問，而是衛星自己發問，只把答案送回來——一個偵測結果、一個位置、一個警示。答案的體積很小，可以穿過狹窄的鏈路，不必排在整幅影像後面等候，也能直接送到需要行動的人手上。這才是今次示範背後真正的架構轉變，重要性不亞於任何一塊晶片。",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "硬件路線",
+          "kind": "p",
+          "text": "硬件路線亦已清晰。2026年10月發射的Pelican-12，是Planet首顆具備商業營運條件的Pelican：發射後不足24小時便傳回首批影像，到達工作軌道後可達30厘米級解像度。它搭載NVIDIA Jetson平台作在軌AI處理，同時配備一套原型裝置，測試經SES衛星作星間數據中繼——這是延遲問題的另一半，因為答案再快，也需要一條回家的路。NVIDIA表示，Pelican搭載Jetson AGX Orin，用於GPU加速影像處理及山火偵測等模型；Planet下一代Owl衛星將搭載Jetson Thor，支援更先進的模型。地面方面，Planet正採用NVIDIA的GeoNeMo工具包，加快分析下傳回來的影像。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "關鍵兩字：第三方",
+          "kind": "p",
+          "text": "Planet那句話裡，還有兩個字與「八分鐘」同樣重要：「第三方」。在軌運行的不只是Planet自家的模型，而是客戶或夥伴的模型被託管在衛星上。這指向地球觀測的另一種商業模式——衛星成為平台，用戶帶着針對自身資產、船隻、農作物或基建調校的偵測邏輯上來，營運商提供軌道、感測器與算力。對擁有專有模型的用戶而言，這很有吸引力：是模型去找數據，而不是數據來找模型。但這同時帶來認真買家必須追問的問題：模型上傳前如何驗證、在軌版本如何管理、輸出歸誰所有，以及當一次偵測觸發付款、索償或執法行動時，有沒有完整的審計紀錄。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "不是實驗室玩意",
+          "kind": "p",
+          "text": "同一份業績公告的商業背景說明，這並非實驗室裡的玩意。Planet第三季收入為1.07億美元，按年增長32%；並與一家歐洲國防及情報客戶簽訂4.5億歐元的多年合約擴展，涵蓋專用衛星容量、數據與分析，是公司歷來最大的合約。「專用容量加在軌處理」是一個完整的組合：指派衛星、運行你的模型、幾分鐘內收到答案。政府客戶一如以往率先購買這種組合，但這種模式很少只停留在政府市場。",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "對香港與亞太的意義",
+          "kind": "p",
+          "text": "對香港及亞太區讀者而言，應用場景一點也不抽象。這是一個颱風、水浸、港口密集、航道繁忙、受保資產集中於沿岸的地區。一次偵測的價值，在最初幾小時最高：哪些地區水浸、哪些泊位受阻、哪些山坡出現移位、火線正朝哪個方向推進。這裡的保險公司、港口營運商、公用事業與物流企業，主要欠缺的不是更多影像，而是更早到達、值得信賴、既能據以行動、事後又能交代的訊號。在軌推論正好回應這個需求——前提是整條鏈路，從任務優先次序到警示交付，都按同一標準設計。",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "保留意見",
+          "kind": "p",
+          "text": "保留意見同樣要說清楚。Planet沒有公布客戶或模型的名稱，一次成功運行是示範，不是服務水平承諾。「拍攝後八分鐘」並不包括等待衛星飛到目標上空的時間；光學衛星依然看不穿雲層與黑夜——而颱風期間正是最需要答案的時候，這是實實在在的限制。因此，可信的監測方案會把光學偵測與雷達配搭使用；買家亦應要求多次過境的整體延遲統計、誤報率與可重複性數據，而不是只看一次頭條式示範。對包括KANTAO在內的區內服務商而言，這類託管模型推論仍在準備階段，未屬正式上線服務，在實際營運驗證之前，應如實如此說明。",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "由拍照片到答問題",
+          "kind": "p",
+          "text": "正確理解Planet這八分鐘，它是更長轉變中的一個里程碑：衛星由「拍照片」走向「答問題」。照片依然重要——用於核實、存檔，以及在需要時作證據。但最先抵達地面的，將越來越是答案本身。誰能快速、準確、並附清晰審計紀錄地交付這個答案，誰就會成為其他人被衡量時的那把尺。",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "資料來源",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "Planet Labs PBC（經Business Wire），《Planet Reports Financial Results for Third Quarter of Fiscal Year 2027》，2026年12月10日。https://www.businesswire.com/news/home/20261210881965/en/Planet-Reports-Financial-Results-for-Third-Quarter-of-Fiscal-Year-2027",
+            "Space 402T，《Planet Pelican runs customer AI in orbit in 8 min》，2026年12月。https://space.402t.com/posts/planet-pelican-satellite-runs-customer-ai-model-in-orbit-under-8-minutes"
+          ]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    },
+    "en": {
+      "category": "Perspective",
+      "title": "AI in Orbit, Answers in Eight Minutes",
+      "intro": "Buried in Planet Labs' quarterly results on 10 December 2026 was a single sentence that says more about where Earth observation is heading than the revenue line above it. Planet, the San Francisco company that images the Earth daily, reported that it had successfully run a third-party AI object-detection model in orbit, on board one of its Pelican satellites, and delivered the resulting insight to the ground in under eight minutes from capture.",
+      "date": "2026-12-13",
+      "readTime": "5 min read",
+      "audienceLabel": "Audience",
+      "audience": "Insurance, port, utility, logistics and satellite-industry teams in Hong Kong and Asia-Pacific following on-orbit AI and Earth-observation latency.",
+      "boundaryLabel": "Disclaimer",
+      "boundary": "This article is for general information only. It summarises public reporting as of 10 December 2026 and does not constitute investment, legal or technical advice. Company claims and performance figures are as announced by the parties involved, have not been independently verified by a third party, and may change. Hosted model inference by regional providers, including KANTAO, remains in preparation and is not a live service.",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "Why eight minutes matters",
+          "kind": "p",
+          "text": "Eight minutes is the number to hold on to. The traditional Earth-observation chain is slow by design: a satellite captures an image, waits for a ground station pass, downlinks the full scene, and only then does processing begin — calibration, cloud screening, detection, delivery. For routine mapping that delay hardly matters. For a fire, a flood, a vessel that should not be where it is, or damage after a typhoon, the delay is the product. A result that arrives hours later is a record; a result that arrives in minutes can still change a decision.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "Inverting the chain",
+          "kind": "p",
+          "text": "Running the model on the satellite inverts the chain. Instead of sending the image down and asking questions of it on the ground, the satellite asks the question itself and sends down the answer — a detection, a location, a flag. Answers are small. They fit through narrow links, they do not queue behind full scenes, and they can be routed to whoever needs to act. That, more than any single chip, is the architectural shift on display.",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "The hardware path",
+          "kind": "p",
+          "text": "The hardware path is now explicit. Pelican-12, launched in October 2026, is Planet's first commercial-ready Pelican: it returned first-light imagery in under 24 hours and will be capable of 30-centimetre-class resolution once it reaches its operational orbit. It carries the NVIDIA Jetson platform for AI processing on orbit, alongside a prototype package to test satellite-to-satellite data relay through SES satellites — the other half of the latency problem, since a fast answer still needs a path home. NVIDIA has said Pelicans carry the Jetson AGX Orin, used for GPU-accelerated image processing and detection models such as wildfire detection, and that Planet's next-generation Owl satellites will carry the Jetson Thor for more advanced models. On the ground, Planet is adopting NVIDIA's GeoNeMo toolkit to speed up analysis of the imagery that does come down.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "The two words that matter: third-party",
+          "kind": "p",
+          "text": "Two words in Planet's sentence matter as much as the eight minutes: \"third-party\". This was not only Planet's own model running on Planet's own satellite. A customer's or partner's model was hosted on board. That points to a different business model for Earth observation — the satellite as a platform, where users bring the detection logic tuned to their own assets, vessels, crops or infrastructure, and the operator provides the orbit, the sensor and the compute. For users with proprietary models, that is attractive: the model travels to the data instead of the data travelling to the model. It also raises the questions any serious buyer should ask: how models are validated before upload, how versions are controlled in orbit, who owns the output, and what audit trail exists when a detection triggers a payment, a claim or an enforcement action.",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "Not a laboratory curiosity",
+          "kind": "p",
+          "text": "The commercial context in the same results release underlines that this is not a laboratory curiosity. Planet reported third-quarter revenue of US$107 million, up 32% year on year, and a €450 million multi-year contract expansion with a European defence and intelligence customer for dedicated satellite capacity, data and analytics — the largest deal in the company's history. Dedicated capacity plus on-board processing is a coherent offer: task the satellite, run your model on it, receive the answer in minutes. Government customers are buying that combination first, as they usually do, but the pattern rarely stays confined to government.",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "What it means for Hong Kong and Asia-Pacific",
+          "kind": "p",
+          "text": "For Hong Kong and Asia-Pacific readers, the use cases are not abstract. This is a region of typhoons, floods, dense ports, busy shipping lanes and insured assets concentrated along coasts. The value of a detection is highest in the first hours: which districts are inundated, which berths are blocked, which slopes have moved, where a fire front is heading. Insurers, port operators, utilities and logistics firms here do not primarily need more imagery; they need earlier, trustworthy signals they can act on and defend afterwards. On-orbit inference speaks directly to that need — provided the rest of the chain, from tasking priority to alert delivery, is engineered to the same standard.",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "The caveats",
+          "kind": "p",
+          "text": "The caveats deserve equal weight. Planet did not name the customer or the model, and a single successful run is a demonstration, not a service-level commitment. Eight minutes from capture does not include the wait for the satellite to be over the target in the first place, and optical satellites still cannot see through cloud or darkness — a serious limitation in a typhoon, which is precisely when the answer is wanted most. That is why credible monitoring programmes pair optical detection with radar, and why buyers should ask for repeatability statistics, false-alarm rates and end-to-end latency measured across many passes, not one headline run. For regional providers, including KANTAO, hosted model inference of this kind remains in preparation rather than a live service, and it should be described that way until it is proven in operation.",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "From pictures to answers",
+          "kind": "p",
+          "text": "Read properly, Planet's eight minutes is a milestone in a longer transition: from satellites that take pictures, to satellites that answer questions. The picture will still matter — for verification, for the archive, for the courtroom. But the first thing to reach the ground will increasingly be the answer. Operators who can deliver that answer quickly, accurately and with a clear audit trail will set the standard everyone else is measured against.",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "Planet Labs PBC via Business Wire, \"Planet Reports Financial Results for Third Quarter of Fiscal Year 2027\", 10 December 2026. https://www.businesswire.com/news/home/20261210881965/en/Planet-Reports-Financial-Results-for-Third-Quarter-of-Fiscal-Year-2027",
+            "Space 402T, \"Planet Pelican runs customer AI in orbit in 8 min\", December 2026. https://space.402t.com/posts/planet-pelican-satellite-runs-customer-ai-model-in-orbit-under-8-minutes"
+          ]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    }
+  },
   "resources/gaofen-7-02-stereo-mapping": {
       "zh-hk": {
         "category": "觀點",
@@ -5120,6 +5284,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-13",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "在軌AI，八分鐘有答案",
+        "desc": "Planet Labs在2026年12月10日公布季度業績，其中有一句話，比上面的收入數字更能說明地球觀測的走向。這家總部設於三藩市、每日拍攝地球的公司表示，它已成功在一顆Pelican衛星上運行一個第三方的AI目標偵測模型，並在拍攝後不足八分鐘內，把結果送回地面。",
+        "href": "resources/ai-in-orbit-eight-minutes"
+      },
+      {
+        "type": "觀點",
         "date": "2026-12-12",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -5341,6 +5514,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-13",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "AI in Orbit, Answers in Eight Minutes",
+        "desc": "Buried in Planet Labs' quarterly results on 10 December 2026 was a single sentence that says more about where Earth observation is heading than the revenue line above it. Planet, the San Francisco company that images the Earth daily, reported that it had successfully run a third-party AI object-detection model in orbit, on board one of its Pelican satellites, and delivered the resulting insight to the ground in under eight minutes from capture.",
+        "href": "resources/ai-in-orbit-eight-minutes"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-12",

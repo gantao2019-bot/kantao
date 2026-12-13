@@ -42,6 +42,7 @@ const PATHS = [
   "/resources/equatys-shared-satellite-direct-to-device",
   "/resources/blue-origin-10-billion-series-a",
   "/resources/gaofen-7-02-stereo-mapping",
+  "/resources/ai-in-orbit-eight-minutes",
   "/ai-facts",
   "/contact",
   "/privacy",
@@ -69,6 +70,7 @@ const LAST_MODIFIED: Record<string, string> = {
   "/resources/equatys-shared-satellite-direct-to-device": "2026-12-10",
   "/resources/blue-origin-10-billion-series-a": "2026-12-11",
   "/resources/gaofen-7-02-stereo-mapping": "2026-12-12",
+  "/resources/ai-in-orbit-eight-minutes": "2026-12-13",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {

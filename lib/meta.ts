@@ -375,6 +375,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
       "description": "Blue Origin raised over $10 billion at a $140 billion valuation, with Amazon, Nvidia and OpenAI joining. The money targets launch cadence and orbital AI."
     }
   },
+  "resources/ai-in-orbit-eight-minutes": {
+    "zh-hk": {
+      "title": "在軌AI，八分鐘有答案｜KANTAO",
+      "description": "Planet在Pelican衛星上運行第三方AI模型，拍攝後不足八分鐘把結果送回地面。這對亞太區用戶意味甚麼？"
+    },
+    "en": {
+      "title": "AI in Orbit, Answers in Eight Minutes | KANTAO",
+      "description": "Planet ran a third-party AI model on a Pelican satellite and delivered insight to the ground in under eight minutes. What it means for Asia-Pacific users."
+    }
+  },
   "resources/gaofen-7-02-stereo-mapping": {
     "zh-hk": {
       "title": "高分七號02星升空：太空3D相機成雙 | KANTAO",
