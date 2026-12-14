@@ -375,6 +375,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
       "description": "Blue Origin raised over $10 billion at a $140 billion valuation, with Amazon, Nvidia and OpenAI joining. The money targets launch cadence and orbital AI."
     }
   },
+  "resources/buying-satellite-already-in-orbit": {
+    "zh-hk": {
+      "title": "買一顆已在軌的衛星｜KANTAO",
+      "description": "Satellogic 以 1,300 萬美元出售一顆正在運作的衛星，一年內已是第五宗同類交易。主權地球觀測對亞太買家意味著甚麼。"
+    },
+    "en": {
+      "title": "Buying a Satellite Already in Orbit | KANTAO",
+      "description": "Satellogic sold an operating satellite in orbit for $13m, its fifth such deal in a year. What sovereign Earth observation means for Asia-Pacific buyers."
+    }
+  },
   "resources/ai-in-orbit-eight-minutes": {
     "zh-hk": {
       "title": "在軌AI，八分鐘有答案｜KANTAO",

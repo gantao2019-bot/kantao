@@ -3040,6 +3040,184 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
         "questions": []
       }
   },
+  "resources/buying-satellite-already-in-orbit": {
+    "zh-hk": {
+      "category": "觀點",
+      "title": "買一顆已在軌的衛星",
+      "intro": "大多數衛星計劃由一張設計圖開始，這一宗卻由一次交接開始。2026 年 12 月 10 日，Satellogic 公布與一家國際政府機構達成 1,300 萬美元協議，出售並在軌轉讓一顆已在其星座中運作的 NewSat 衛星，協議涵蓋擁有權與營運的全面轉移。公司表示，轉移程序將即時展開，惟須完成常規的合約與監管里程碑；完成後，衛星將在客戶自身的監管框架下運作。",
+      "date": "2026-12-14",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "關注主權地球觀測、衛星採購模式與亞太太空能力的政府、保險、基建與衛星行業團隊，以及香港及亞太讀者。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至 2026 年 12 月 10 日的公開報道，不構成投資、法律或技術建議。公司宣稱及交易數字以相關方公布為準，未經第三方獨立驗證，並可能變更。包括 KANTAO 在內的區內服務商，託管模型推論仍在準備階段，未屬正式上線服務。",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "一年五宗，不是偶然",
+          "kind": "p",
+          "text": "令一宗合約變成市場訊號的，是背後的數字：這是 Satellogic 過去十二個月內第五宗在軌衛星協議，合共涉及八顆衛星，總值約 8,000 萬美元。一宗出售是交易，一年五宗就是一條產品線，也說明一類正在增長的政府買家真正想要的是甚麼。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "以月計，而非以年計",
+          "kind": "p",
+          "text": "用公司的說法，他們要的是「以月計、而非以年計」的能力。傳統的主權地球觀測計劃，要先定規格、招標建造、經歷整合與測試、安排發射，並承擔任何一步出錯的風險；由立項到第一張影像，往往要等上數年。買一顆已在軌的衛星，則完全避開建造與發射風險：硬件已經驗證，影像質素已知，餘下的工作是法律、監管與營運，而非工業生產。",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "賣家為何賣得起",
+          "kind": "p",
+          "text": "Satellogic 能這樣做，源於其自身的結構：公司自行設計、建造及營運衛星，並表示在交出一顆運作中的衛星之餘，星座仍有充足容量服務現有的數據與分析客戶。最後一點在商業上至關重要——在軌出售要成立，前提是賣家餘下的星座仍能服務那些只買影像、不買航天器的客戶。整個模式建基於工業化節奏：建造與發射夠頻密，單顆衛星才會成為存貨，而不是無可替代的資產。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "由取得影像到擁有能力",
+          "kind": "p",
+          "text": "行政總裁 Emiliano Kargieman 以主權角度解釋這股需求：各國政府正在投資自己擁有和掌控的太空基建，由「取得影像」走向「擁有能力」。負責 Space Systems 銷售的副總裁 David Raskovan 說得更直接：主權客戶等不起數年，他們需要的是今天就能用的能力。兩句話指向同一個轉變——對不少政府而言，地球觀測已由科研資產變成營運資產，用於災害應對、海事監察、邊境與基建監測；而營運資產，容不下以年計的採購週期。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "先租用，後擁有",
+          "kind": "p",
+          "text": "Satellogic 描述的階梯同樣值得留意：客戶可先取得高頻影像，再升級至專用容量，最終全面擁有衛星。這正是其他基建市場成熟買家的做法——先租用，弄清自己真正需要甚麼，需求證實後才投入資本。對賣家而言，階梯把數據訂閱轉化為資本出售；對買家而言，則降低了第一天就定錯規格的風險。",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "擁有不等於省事",
+          "kind": "p",
+          "text": "不過，擁有並不等於省事，亞太讀者在看這類方案時應細讀條款。轉讓得來的衛星，剩餘服務年期並非買家所能控制；它需要地面站、任務規劃、數據處理能力與受訓營運人員，或一份能提供這些支援的服務合約。它的軌道是為賣家的星座而選，未必最適合買家的地理位置。監管責任亦一併轉移：衛星一旦在客戶框架下運作，發牌、責任與壽命終結的義務都落在新擁有人身上。這些都不代表模式不吸引，而是提醒買家：誠實的比較不是「買衛星對訂閱」，而是衛星剩餘壽命內的總成本與掌控程度，包括它退役時的補充安排。",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "對香港與亞太的意義",
+          "kind": "p",
+          "text": "對香港及整個地區而言，這件事的意義在實務，不在儀式。這裡颱風、洪水頻仍，航道繁忙，沿岸受保資產密集，及時的地球觀測是反覆出現的營運需要；區內多個政府亦正在衡量，太空能力應擁有多少、租用多少。Satellogic 的交易顯示，在「逐張買影像」與「由零建立國家計劃」之間，一條中間路線正在成形：買入一件正在運作的資產，在自己的規則下營運，在實踐中學會主權。",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "星座成為可流動資產",
+          "kind": "p",
+          "text": "商業買家同樣值得留意，即使他們永遠不會擁有航天器。每一宗在軌出售都證明，星座正在變成可流動的資產；而可流動的資產，會以不同方式融資、投保和估值。區內的保險公司、貸款機構與基建投資者，將愈來愈多被要求把衛星視為營運設備、而非實驗技術來承保。這正是行業走向成熟的標誌。",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "可以買入的資產",
+          "kind": "p",
+          "text": "今次交易的衛星沒有具名，客戶亦然，這在政府太空銷售中屬常態。但方向已足夠公開：十二個月內五宗協議、八顆衛星、約 8,000 萬美元。地球觀測不再只是訂閱的服務，它正愈來愈成為可以買入的資產——已在軌道上，正在工作，隨時可以易手。",
+          "items": []
+        },
+        {
+          "n": "10",
+          "heading": "資料來源",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "Satellogic Inc. 經 GlobeNewswire 發布，「Satellogic Signs $13 Million Agreement to Deliver In-Orbit NewSat Satellite to an International Government Customer」，2026 年 12 月 10 日。https://www.globenewswire.com/news-release/2026/12/10/3419028/0/en/satellogic-signs-13-million-agreement-to-deliver-in-orbit-newsat-satellite-to-an-international-government-customer.html",
+            "Satellogic 公司網站同一新聞稿，2026 年 12 月 10 日。https://satellogic.com/news/press-releases/satellogic-signs-13-million-agreement-to-deliver-in-orbitnewsat-satellite-to-an-international-government-customer/"
+          ]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    },
+    "en": {
+      "category": "Perspective",
+      "title": "Buying a Satellite Already in Orbit",
+      "intro": "Most satellite programmes begin with a drawing. This one began with a handover. On 10 December 2026, Satellogic announced a US$13 million agreement with an international government agency for the sale and in-orbit transfer of a NewSat satellite already operating in its constellation. The agreement covers full transfer of ownership and operations. The transfer process, the company said, will begin immediately, subject to standard contractual and regulatory milestones, after which the satellite will operate under the customer's own regulatory framework.",
+      "date": "2026-12-14",
+      "readTime": "5 min read",
+      "audienceLabel": "Audience",
+      "audience": "Government, insurance, infrastructure and satellite-industry teams in Hong Kong and Asia-Pacific following sovereign Earth observation and satellite procurement models.",
+      "boundaryLabel": "Disclaimer",
+      "boundary": "This article is for general information only. It summarises public reporting as of 10 December 2026 and does not constitute investment, legal or technical advice. Company claims and transaction figures are as announced by the parties involved, have not been independently verified by a third party, and may change. Hosted model inference by regional providers, including KANTAO, remains in preparation and is not a live service.",
+      "sections": [
+        {
+          "n": "01",
+          "heading": "Five deals in twelve months",
+          "kind": "p",
+          "text": "The detail that turns a single contract into a market signal is the count. This is Satellogic's fifth in-orbit satellite agreement in the past twelve months, covering eight satellites with a combined value of approximately US$80 million. One sale is a transaction. Five in a year is a product line — and a statement about what a growing class of government buyers actually wants.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "Capability in months, not years",
+          "kind": "p",
+          "text": "What they want, in the company's phrasing, is capability in months, not years. A traditional sovereign Earth-observation programme means specifying a satellite, tendering its construction, waiting through integration and testing, securing a launch, and accepting the risk that something fails at any of those steps. That path routinely consumes years before the first image arrives. Buying a satellite that is already in orbit removes the construction and launch risk entirely. The hardware is proven, the imagery is known, and the remaining work is legal, regulatory and operational rather than industrial.",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "Why the model works for the seller",
+          "kind": "p",
+          "text": "Satellogic can offer this because of how it is built. The company designs, builds and operates its satellites in-house, and says it can hand over an operating satellite while keeping ample capacity in its constellation for existing data and analytics customers. That last point matters commercially: in-orbit sales only work if the seller's remaining constellation still serves the customers who buy imagery rather than spacecraft. The model depends on industrial cadence — building and launching often enough that individual satellites become inventory rather than irreplaceable assets.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "From accessing imagery to owning capability",
+          "kind": "p",
+          "text": "Chief executive Emiliano Kargieman framed the demand in sovereignty terms: governments are investing in space infrastructure they own and control, moving from accessing imagery to owning the capability. David Raskovan, the company's vice-president for Space Systems sales, was blunter: sovereign customers cannot wait years for a capability they need today. Both statements point at the same shift. For many governments, Earth observation has moved from a scientific asset to an operational one — used for disaster response, maritime awareness, border and infrastructure monitoring — and operational assets create impatience with multi-year procurement cycles.",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "Rent first, own later",
+          "kind": "p",
+          "text": "The ladder Satellogic describes is also instructive: customers can start with access to high-frequency imagery, move to dedicated capacity, and eventually take full satellite ownership. That progression mirrors how serious buyers in other infrastructure markets behave. They rent first to learn what they actually need, then commit capital once the requirement is proven. For vendors, the ladder converts a data subscription into a capital sale. For buyers, it lowers the risk of specifying the wrong satellite on day one.",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "Ownership is not effortlessness",
+          "kind": "p",
+          "text": "Ownership, however, is not the same as effortlessness, and Asia-Pacific readers should read the fine print of any such offer with care. A transferred satellite comes with a remaining service life that the buyer does not control. It needs a ground segment, tasking arrangements, data-processing capacity and trained operators, or a contracted service that provides them. Its orbit was chosen for the seller's constellation, not necessarily for the buyer's geography. Regulatory responsibility transfers too: once the satellite operates under the customer's framework, licensing, liability and end-of-life obligations sit with the new owner. None of this makes the model unattractive. It means the honest comparison is not \"satellite versus subscription\" but total cost and control over the satellite's remaining life, including replenishment when it retires.",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "What it means for Hong Kong and Asia-Pacific",
+          "kind": "p",
+          "text": "For Hong Kong and the wider region, the relevance is practical rather than ceremonial. This is a part of the world where typhoons, floods, dense shipping lanes and coastal insured assets make timely Earth observation a recurring operational need, and where several governments are weighing how much space capability to own versus rent. The Satellogic deals suggest a middle path is emerging between buying imagery by the scene and building a national programme from scratch: acquire a working asset, operate it under your own rules, and learn sovereignty by doing it.",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "Constellations as liquid assets",
+          "kind": "p",
+          "text": "Commercial buyers should take note as well, even if they never own a spacecraft. Every in-orbit sale proves that constellations are becoming liquid assets, and liquid assets get financed, insured and valued differently. Insurers, lenders and infrastructure investors in this region will increasingly be asked to underwrite satellites as operating equipment rather than experimental technology. That is a sign of maturity for the sector.",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "An asset you can buy",
+          "kind": "p",
+          "text": "The satellite in this deal was not named, and neither was the customer. That discretion is normal in government space sales. But the direction of travel is public enough: five agreements, eight satellites, roughly US$80 million in twelve months. Earth observation is no longer only a service you subscribe to. Increasingly, it is an asset you can buy — already in orbit, already working, ready to change hands.",
+          "items": []
+        },
+      {
+          "n": "10",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "Satellogic Inc. via GlobeNewswire, \"Satellogic Signs $13 Million Agreement to Deliver In-Orbit NewSat Satellite to an International Government Customer\", 10 December 2026. https://www.globenewswire.com/news-release/2026/12/10/3419028/0/en/satellogic-signs-13-million-agreement-to-deliver-in-orbit-newsat-satellite-to-an-international-government-customer.html",
+            "Satellogic, same release on company site, 10 December 2026. https://satellogic.com/news/press-releases/satellogic-signs-13-million-agreement-to-deliver-in-orbitnewsat-satellite-to-an-international-government-customer/"
+          ]
+        }
+      ],
+      "questionsTitle": "",
+      "questions": []
+    }
+  },
   "resources/ai-in-orbit-eight-minutes": {
     "zh-hk": {
       "category": "觀點",
@@ -3108,7 +3286,7 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
           "text": "正確理解Planet這八分鐘，它是更長轉變中的一個里程碑：衛星由「拍照片」走向「答問題」。照片依然重要——用於核實、存檔，以及在需要時作證據。但最先抵達地面的，將越來越是答案本身。誰能快速、準確、並附清晰審計紀錄地交付這個答案，誰就會成為其他人被衡量時的那把尺。",
           "items": []
         },
-        {
+      {
           "n": "09",
           "heading": "資料來源",
           "kind": "list",
@@ -5282,6 +5460,24 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "先確認數據適配，再評估交付價值。",
     "intro": "透過示範案例、白皮書、FAQ、樣本報告及方法論，評估您的關注區域、更新需求、驗證方法與交付邊界，為試點及採購準備可核查的問題。",
     "items": [
+      {
+        "type": "觀點",
+        "date": "2026-12-14",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "買一顆已在軌的衛星",
+        "desc": "大多數衛星計劃由一張設計圖開始，這一宗卻由一次交接開始。2026 年 12 月 10 日，Satellogic 公布與一家國際政府機構達成 1,300 萬美元協議，出售並在軌轉讓一顆已在其星座中運作的 NewSat 衛星，協議涵蓋擁有權與營運的全面轉移。公司表示，轉移程序將即時展開，惟須完成常規的合約與監管里程碑；完成後，衛星將在客戶自身的監管框架下運作。",
+        "href": "resources/buying-satellite-already-in-orbit"
+      },
+      {
+        "type": "Perspective",
+        "date": "2026-12-14",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "Buying a Satellite Already in Orbit",
+        "desc": "Most satellite programmes begin with a drawing. This one began with a handover. On 10 December 2026, Satellogic announced a US$13 million agreement with an international government agency for the sale and in-orbit transfer of a NewSat satellite already operating in its constellation. The agreement covers full transfer of ownership and operations. The transfer process, the company said, will begin immediately, subject to standard contractual and regulatory milestones, after which the satellite will operate under the customer's own regulatory framework.",
+        "href": "resources/buying-satellite-already-in-orbit"
+      },
       {
         "type": "觀點",
         "date": "2026-12-13",

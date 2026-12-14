@@ -43,6 +43,7 @@ const PATHS = [
   "/resources/blue-origin-10-billion-series-a",
   "/resources/gaofen-7-02-stereo-mapping",
   "/resources/ai-in-orbit-eight-minutes",
+  "/resources/buying-satellite-already-in-orbit",
   "/ai-facts",
   "/contact",
   "/privacy",
@@ -71,6 +72,7 @@ const LAST_MODIFIED: Record<string, string> = {
   "/resources/blue-origin-10-billion-series-a": "2026-12-11",
   "/resources/gaofen-7-02-stereo-mapping": "2026-12-12",
   "/resources/ai-in-orbit-eight-minutes": "2026-12-13",
+  "/resources/buying-satellite-already-in-orbit": "2026-12-14",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
