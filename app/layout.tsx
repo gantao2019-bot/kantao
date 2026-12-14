@@ -34,6 +34,11 @@ export const metadata: Metadata = {
   title: "KANTAO TECHNOLOGY (HK) LIMITED",
   description:
     "Satellite data and earth observation applications — KANTAO TECHNOLOGY (HK) LIMITED.",
+  verification: {
+    other: {
+      "baidu-site-verification": "codeva-zLlDboFErm",
+    },
+  },
   icons: {
     icon: [
       { url: "/favicon.ico" },
