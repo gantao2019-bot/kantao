@@ -3040,6 +3040,184 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
         "questions": []
       }
   },
+    "resources/confidential-satellite-launch-cadence": {
+      "zh-hk": {
+        "category": "觀點",
+        "title": "凌晨升空的保密衛星",
+        "intro": "沒有倒數造勢，沒有在整流罩上印客戶標誌，也沒有事前公布、招攬觀眾。2026年12月15日紐西蘭時間凌晨1時34分，Rocket Lab 的 Electron 火箭自馬希亞半島的 Launch Complex 1 升空，將一顆地球成像衛星送入470公里的低地球軌道。客戶身分只以「保密」二字交代；任務名稱「Insight In Shining Armor」大概是整份公布中最具體的資訊，而它其實甚麼也沒有透露。",
+        "date": "2026-12-15",
+        "readTime": "5 分鐘",
+        "audienceLabel": "適合讀者",
+        "audience": "關注地球觀測採購、星座補星與數據服務連續性的保險、航運、基建、政府及衛星行業團隊，以及香港及亞太讀者。",
+        "boundaryLabel": "聲明",
+        "boundary": "本文僅供一般資訊參考，總結截至 2026 年 12 月 15 日的公開報道，不構成投資、法律或技術建議。公司宣稱及發射數字以相關方公布為準，未經第三方獨立驗證，並可能變更；文中對載荷擁有人身分的猜測未經證實。包括 KANTAO 在內的區內服務商，託管模型推論仍在準備階段，未屬正式上線服務。",
+        "sections": [
+          {
+            "n": "01",
+            "heading": "第二十三次，本身就是訊號",
+            "kind": "p",
+            "text": "保密，是這宗新聞的一部分。另一部分，是一個數字：這是 Rocket Lab 2026年第23次 Electron 發射，也是其歷來第102次任務，刷新了公司自身的年度發射紀錄；公司表示，今年任務成功率維持百分之百。Rocket Lab 同時供應了釋放衛星的 Motorized Lightband 分離系統，並以此展示其垂直整合模式——火箭與分離硬件，由同一家供應商包辦。",
+            "items": []
+          },
+          {
+            "n": "02",
+            "heading": "猜測歸猜測，事實歸事實",
+            "kind": "p",
+            "text": "外界有猜測認為，載荷屬於總部位於美國維珍尼亞州的地理空間情報公司 BlackSky，Rocket Lab 此前亦曾為其發射新一代 Gen-3 衛星。但 Rocket Lab 並未證實這一說法，讀者應視之為推測，而非事實。已確認的資訊範圍較窄，卻對商業買家更有參考價值：一枚專用小型火箭，把一顆成像衛星準確送到其擁有人想要的位置，而且時間表無須對外公布。",
+            "items": []
+          },
+          {
+            "n": "03",
+            "heading": "由特例變成產品",
+            "kind": "p",
+            "text": "十年前，這樣的安排屬於政府採購的特例。如今，它是一件產品。過去，專用發射是共乘發射的昂貴替代品：客戶為了省錢，接受共享軌道與共享時間表。這筆賬今天仍然存在，但地球觀測營運商的價值計算已經改變。一個星座不是一堆衛星的集合，而是一個承諾——承諾某個地點多久能再被看見一次，也承諾當個別衛星老化、故障或退役時，服務不會中斷。一顆在正確時間進入正確軌道面的衛星，對這個承諾的價值，可能高於幾顆便宜但位置不對的衛星。",
+            "items": []
+          },
+          {
+            "n": "04",
+            "heading": "節奏與性能同樣重要",
+            "kind": "p",
+            "text": "這正是發射節奏與衛星性能同樣重要的原因。一款小型火箭一年飛23次，意味營運商可以像航空公司規劃機隊更新一樣規劃補星：那是常規營運事件，不再是十年一遇的工程。談判的籌碼也隨之改變。當發射機會稀缺，衛星要等火箭；當供應商大約每兩星期就能飛一次，討論的重點便轉移到軌道面、時機與整合的簡便程度——這些細節，決定新增的容量究竟真正改善了數據服務，還是只是在太空多放了一件硬件。",
+            "items": []
+          },
+          {
+            "n": "05",
+            "heading": "保密是第二件產品",
+            "kind": "p",
+            "text": "保密，則是這次發射展示的第二件產品。越來越多購買地球成像能力的客戶，不希望競爭對手、交易對手或對手方知道自己能看見甚麼、多久看一次、由何時開始看。發射後才公布、不具名客戶，正好在利用商業基礎設施的同時保護這些資訊。對香港及亞太區讀者而言，這一點不限於國防。評估巨災風險的保險公司、盯着港口與庫存的大宗商品交易商、航運集團、基建擁有人、以至監測海岸線的政府，都有理由重視不對外張揚的成像能力。在這個市場，低調是一項有價格的功能，儘管價格不會公開。",
+            "items": []
+          },
+          {
+            "n": "06",
+            "heading": "更少的接口",
+            "kind": "p",
+            "text": "Rocket Lab 的公布中還有第三點，較不起眼：它同時供應分離系統。整合聽起來像工程瑣事，直到項目延期為止。供應商之間每一個接口——機械、電氣、合約——都是時間表容易出事的地方。一家同時出售火箭、分離硬件、甚至衛星部件的供應商，賣的其實是更少的接口。對收入取決於數據流動、而非硬件存在的星座營運商而言，「入軌所需時間」是一個財務變量，不是公關里程碑。",
+            "items": []
+          },
+          {
+            "n": "07",
+            "heading": "發射次數不能代替答案",
+            "kind": "p",
+            "text": "當然，購買地球觀測數據的客戶，不應單憑發射次數就被說服。火箭紀錄不保證影像質素、任務排程的反應速度、數據權利或交付速度；一顆不具名的衛星，更無法向準客戶證明其中任何一項。該問的問題依然不花巧：誰可以下達拍攝任務？需求衝突時，誰有優先權？影像多快能變成可用的答案，以甚麼形式交付？買家對自己付費建立的影像檔案擁有哪些權利？若一顆衛星損失，服務連續性如何？發射節奏令好的答案更可信，因為補星確實做得到；但它不能代替答案本身。",
+            "items": []
+          },
+          {
+            "n": "08",
+            "heading": "對亞太的實際意義",
+            "kind": "p",
+            "text": "對亞太區而言，實際意義在於時機。本區從不缺乏頻繁觀測地球的理由：颱風與洪水、繁忙航道、港口、能源基建、沿岸受保資產，以及快速變化的城市。制約從來不是需求，而是「想要一張影像」與「能依靠下一張影像」之間的距離。能夠按可預測節奏補充、又願意低調發射的星座，正逐步收窄這段距離。",
+            "items": []
+          },
+          {
+            "n": "09",
+            "heading": "一個服務水平",
+            "kind": "p",
+            "text": "今晨在黑暗中離開馬希亞的那顆衛星，將在沒有新聞稿的情況下工作，其擁有人正是如此打算。但這次飛行本身，公開說明了地球觀測走到哪一步：一年之內第二十三次，準時、私下地把一顆成像衛星送上軌道，已經不是噱頭，而是一個服務水平。",
+            "items": []
+          },
+          {
+            "n": "10",
+            "heading": "資料來源",
+            "kind": "list",
+            "text": "",
+            "items": [
+              "Rocket Lab Corporation 經 GlobeNewswire 發布，「MISSION SUCCESS: Rocket Lab Launches 102nd Electron Mission and 23rd Launch in 2026」，2026年12月15日。https://www.tradingview.com/news/globenewswire:9cbba73ed094b:0-mission-success-rocket-lab-launches-102nd-electron-mission-and-23rd-launch-in-2026/",
+              "Space.com，「Surprise! Rocket Lab launches mystery satellite for confidential customer」，2026年12月14日。https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-electron-surprise-launch-confidential-customer-insight-in-shining-armor"
+]
+          }
+        ],
+        "questionsTitle": "",
+        "questions": []
+      },
+      "en": {
+        "category": "Perspective",
+        "title": "A Confidential Satellite at 1:34 a.m.",
+        "intro": "There was no countdown campaign, no customer logo on the fairing, and no advance announcement to build an audience. At 1:34 a.m. New Zealand time on 15 December 2026, Rocket Lab's Electron rocket lifted off from Launch Complex 1 on the Mahia Peninsula and placed a single Earth-imaging satellite into a 470-kilometre low Earth orbit. The customer was described only as confidential. The mission name, \"Insight In Shining Armor,\" was the most revealing detail released — and it revealed very little.",
+        "date": "2026-12-15",
+        "readTime": "5 min read",
+        "audienceLabel": "Audience",
+        "audience": "Insurance, shipping, infrastructure, government and satellite-industry teams in Hong Kong and Asia-Pacific following Earth-observation procurement, constellation replenishment and data-service continuity.",
+        "boundaryLabel": "Disclaimer",
+        "boundary": "This article is for general information only. It summarises public reporting as of 15 December 2026 and does not constitute investment, legal or technical advice. Company claims and launch figures are as announced by the parties involved, have not been independently verified by a third party, and may change; speculation about the payload owner's identity is unconfirmed. Hosted model inference by regional providers, including KANTAO, remains in preparation and is not a live service.",
+        "sections": [
+          {
+            "n": "01",
+            "heading": "The twenty-third launch is the signal",
+            "kind": "p",
+            "text": "That discretion is part of the story. The other part is the number. This was Rocket Lab's 23rd Electron launch of 2026 and its 102nd mission overall, extending the company's annual launch record, with the company reporting a 100% mission success rate for the year. Rocket Lab also supplied the Motorized Lightband separation system that released the satellite, presenting the flight as an example of its vertically integrated approach: one provider for the rocket and for the hardware that lets the spacecraft go.",
+            "items": []
+          },
+          {
+            "n": "02",
+            "heading": "Speculation is not fact",
+            "kind": "p",
+            "text": "Outside observers have speculated that the payload belongs to the Virginia-based geospatial intelligence company BlackSky, whose next-generation Gen-3 satellites Rocket Lab has launched before. That attribution has not been confirmed by Rocket Lab, and readers should treat it as speculation, not fact. What is confirmed is narrower and, for commercial buyers, arguably more useful: a dedicated small-lift rocket put one imaging satellite exactly where its owner wanted it, on a schedule the owner did not have to publicise.",
+            "items": []
+          },
+          {
+            "n": "03",
+            "heading": "From exception to product",
+            "kind": "p",
+            "text": "A decade ago, that sentence would have described an exceptional government procurement. Today it describes a product. Dedicated launch used to be the expensive exception to rideshare; a customer accepted a shared orbit and a shared timetable in exchange for a lower bill. The economics have not disappeared, but the value calculation has changed for Earth-observation operators. A constellation is not a collection of satellites. It is a promise about revisit — how often a place can be seen again — and about continuity when an individual spacecraft ages, fails or is retired. One satellite launched into the right orbital plane at the right time can be worth more to that promise than several launched cheaply into the wrong one.",
+            "items": []
+          },
+          {
+            "n": "04",
+            "heading": "Cadence matters as much as capability",
+            "kind": "p",
+            "text": "This is why cadence matters as much as capability. Twenty-three launches in a year from one small-lift vehicle means an operator can plan replenishment the way an airline plans fleet renewal: as a recurring operational event, not a once-a-decade programme. It also changes negotiation. When launch slots are scarce, the satellite waits for the rocket. When a provider flies roughly every two weeks, the conversation shifts to orbital plane, timing and integration simplicity — the details that determine whether new capacity actually improves a data service or merely adds hardware in space.",
+            "items": []
+          },
+          {
+            "n": "05",
+            "heading": "Confidentiality is the second product",
+            "kind": "p",
+            "text": "Confidentiality is the second product on display. Earth-imaging capacity is increasingly bought by customers who do not want competitors, counterparties or adversaries to know exactly what they can see, how often, or from when. A launch that is announced only after deployment, with no named customer, protects that information while still using commercial infrastructure. For Hong Kong and Asia-Pacific readers, the lesson is not limited to defence. Insurers assessing catastrophe exposure, commodity traders watching ports and stockpiles, shipping groups, infrastructure owners and governments monitoring coastlines all have reasons to value imaging capacity that is not advertised. Discretion, in this market, is a feature with a price, even if that price is not published.",
+            "items": []
+          },
+          {
+            "n": "06",
+            "heading": "Fewer interfaces",
+            "kind": "p",
+            "text": "There is a third, quieter point in Rocket Lab's release: it supplied the separation system as well as the launch. Integration sounds like engineering trivia until a programme slips. Every interface between vendors — mechanical, electrical, contractual — is a place where schedules go to die. A provider that sells the rocket, the separation hardware and, increasingly, satellite components is selling fewer interfaces. For a constellation operator whose revenue depends on data flowing rather than hardware existing, time-to-orbit is a financial variable, not a public-relations milestone.",
+            "items": []
+          },
+          {
+            "n": "07",
+            "heading": "Launch counts do not replace answers",
+            "kind": "p",
+            "text": "None of this means buyers of Earth-observation data should be impressed by launch counts alone. A rocket record does not guarantee image quality, tasking responsiveness, data rights or delivery speed, and an unnamed satellite tells a prospective data customer nothing verifiable about any of those. The right questions remain unglamorous. Who can task the satellite, and with what priority when demand conflicts? How quickly does an image become a usable answer, and in what form? What rights does the buyer hold over the archive it pays to create? What happens to service continuity if one spacecraft is lost? Launch cadence makes good answers more credible, because replenishment is demonstrably possible. It does not substitute for the answers.",
+            "items": []
+          },
+          {
+            "n": "08",
+            "heading": "What it means for Asia-Pacific",
+            "kind": "p",
+            "text": "For this region, the practical significance is timing. Asia-Pacific has no shortage of reasons to look at the Earth often: typhoons and floods, dense shipping lanes, ports, energy infrastructure, insured coastal assets and fast-changing cities. The constraint has rarely been interest. It has been the gap between wanting an image and being able to rely on the next one. Constellations that can be topped up on a predictable cadence, by providers willing to fly quietly, narrow that gap.",
+            "items": []
+          },
+          {
+            "n": "09",
+            "heading": "A service level",
+            "kind": "p",
+            "text": "The satellite that left Mahia in the dark this morning will do its work without a press release. Its owner prefers it that way. But the flight itself says something public about where Earth observation has arrived: launching one imaging satellite, on time, in private, for the twenty-third time in a year, is no longer a stunt. It is a service level.",
+            "items": []
+          },
+          {
+            "n": "10",
+            "heading": "Sources",
+            "kind": "list",
+            "text": "",
+            "items": [
+              "Rocket Lab Corporation via GlobeNewswire, \"MISSION SUCCESS: Rocket Lab Launches 102nd Electron Mission and 23rd Launch in 2026\", 15 December 2026. https://www.tradingview.com/news/globenewswire:9cbba73ed094b:0-mission-success-rocket-lab-launches-102nd-electron-mission-and-23rd-launch-in-2026/",
+              "Space.com, \"Surprise! Rocket Lab launches mystery satellite for confidential customer\", 14 December 2026. https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-electron-surprise-launch-confidential-customer-insight-in-shining-armor"
+]
+          }
+        ],
+        "questionsTitle": "",
+        "questions": []
+      }
+    },
   "resources/buying-satellite-already-in-orbit": {
     "zh-hk": {
       "category": "觀點",
@@ -5462,6 +5640,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-15",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "凌晨升空的保密衛星",
+        "desc": "沒有倒數造勢，沒有在整流罩上印客戶標誌，也沒有事前公布、招攬觀眾。2026年12月15日紐西蘭時間凌晨1時34分，Rocket Lab 的 Electron 火箭自馬希亞半島的 Launch Complex 1 升空，將一顆地球成像衛星送入470公里的低地球軌道。客戶身分只以「保密」二字交代；任務名稱「Insight In Shining Armor」大概是整份公布中最具體的資訊，而它其實甚麼也沒有透露。",
+        "href": "resources/confidential-satellite-launch-cadence"
+      },
+      {
+        "type": "觀點",
         "date": "2026-12-14",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -5710,6 +5897,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-15",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "A Confidential Satellite at 1:34 a.m.",
+        "desc": "There was no countdown campaign, no customer logo on the fairing, and no advance announcement to build an audience. At 1:34 a.m. New Zealand time on 15 December 2026, Rocket Lab's Electron rocket lifted off from Launch Complex 1 on the Mahia Peninsula and placed a single Earth-imaging satellite into a 470-kilometre low Earth orbit. The customer was described only as confidential. The mission name, \"Insight In Shining Armor,\" was the most revealing detail released — and it revealed very little.",
+        "href": "resources/confidential-satellite-launch-cadence"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-13",

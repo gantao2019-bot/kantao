@@ -44,6 +44,7 @@ const PATHS = [
   "/resources/gaofen-7-02-stereo-mapping",
   "/resources/ai-in-orbit-eight-minutes",
   "/resources/buying-satellite-already-in-orbit",
+  "/resources/confidential-satellite-launch-cadence",
   "/ai-facts",
   "/contact",
   "/privacy",
@@ -73,6 +74,7 @@ const LAST_MODIFIED: Record<string, string> = {
   "/resources/gaofen-7-02-stereo-mapping": "2026-12-12",
   "/resources/ai-in-orbit-eight-minutes": "2026-12-13",
   "/resources/buying-satellite-already-in-orbit": "2026-12-14",
+  "/resources/confidential-satellite-launch-cadence": "2026-12-15",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {

@@ -375,6 +375,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
       "description": "Blue Origin raised over $10 billion at a $140 billion valuation, with Amazon, Nvidia and OpenAI joining. The money targets launch cadence and orbital AI."
     }
   },
+    "resources/confidential-satellite-launch-cadence": {
+      "zh-hk": {
+        "title": "凌晨1時34分升空的保密衛星｜KANTAO",
+        "description": "Rocket Lab 今年第23次 Electron 發射，將一顆保密客戶的地球成像衛星送入470公里軌道。節奏與保密，為何成了賣點。"
+      },
+      "en": {
+        "title": "A Confidential Satellite at 1:34 a.m. | KANTAO",
+        "description": "Rocket Lab's 23rd Electron launch of 2026 put a confidential Earth-imaging satellite into a 470 km orbit. Why cadence and discretion now sell."
+      }
+    },
   "resources/buying-satellite-already-in-orbit": {
     "zh-hk": {
       "title": "買一顆已在軌的衛星｜KANTAO",
