@@ -375,6 +375,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
       "description": "Blue Origin raised over $10 billion at a $140 billion valuation, with Amazon, Nvidia and OpenAI joining. The money targets launch cadence and orbital AI."
     }
   },
+    "resources/satellite-data-transport-bottleneck": {
+          "zh-hk": {
+                "title": "衛星數據的瓶頸，已從鏡頭轉到傳輸｜KANTAO",
+                "description": "SpaceX 為美國太空軍第八次發射太空數據骨幹網衛星，說明激光鏈路與互通標準，而非鏡頭本身，正決定衛星數據的價值。"
+          },
+          "en": {
+                "title": "The Satellite Bottleneck Is Now Data Transport | KANTAO",
+                "description": "SpaceX's eighth Space Data Network launch shows why laser links and interoperability, not cameras alone, now decide satellite data value."
+          }
+    },
     "resources/confidential-satellite-launch-cadence": {
       "zh-hk": {
         "title": "凌晨1時34分升空的保密衛星｜KANTAO",

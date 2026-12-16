@@ -3040,6 +3040,170 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
         "questions": []
       }
   },
+    "resources/satellite-data-transport-bottleneck": {
+          "zh-hk": {
+                "category": "觀點",
+                "title": "衛星數據的瓶頸，已從鏡頭轉到傳輸",
+                "intro": "本週最值得留意的一次衛星發射，載荷並不是甚麼值得大書特書的鏡頭。今晚美國時間，一枚獵鷹9號將從加州范登堡太空軍基地升空，執行 USSF-491 任務——這是支援美國太空軍「太空數據網絡骨幹網」（Space Data Network Backbone）的第八次飛行。送上低地球軌道的這批衛星，工作不是觀測地球，而是透過衛星之間的激光鏈路傳輸數據，支援戰術與寬頻軍事通訊。",
+                "date": "2026-12-16",
+                "readTime": "5 分鐘",
+                "audienceLabel": "適合讀者",
+                "audience": "關注地球觀測數據延遲、系統整合與供應商互通性的保險、航運、港口、基建、政府及衛星行業團隊，以及香港及亞太讀者。",
+                "boundaryLabel": "聲明",
+                "boundary": "本文僅供一般資訊參考，總結截至 2026 年 12 月 16 日的公開報道，不構成投資、法律或技術建議。合約金額、發射數字及計劃時間表以相關方公布為準，未經第三方獨立驗證，並可能變更。包括 KANTAO 在內的區內服務商，託管模型推論仍在準備階段，未屬正式上線服務。",
+                "sections": [
+                      {
+                            "n": "01",
+                            "heading": "瓶頸已經轉移",
+                            "kind": "p",
+                            "text": "這個區別，正是整件事的重點。過去二十年，商業地球觀測的討論幾乎被感測器主導：解像度、波段、重訪周期。這些當然仍然重要。但太空軍今次的投入規模，清楚告訴市場瓶頸已經轉移。2026年5月26日，SpaceX 獲得 22.9 億美元合約建造這條骨幹網，目標是 2027 年底前建立原型能力。8 月中首飛搭載 9 顆衛星，其後六次飛行每次在軌編目的衛星均為 23 顆。今晚的助推器 B1093 將是第 19 次飛行。美國空軍部長 Troy Meink 於 12 月 9 日表示，區域覆蓋實際上已經達成，網絡每兩天便接上新的飛機，全球覆蓋預計 2027 年中實現。",
+                            "items": []
+                      },
+                      {
+                            "n": "02",
+                            "heading": "稀缺的不是「看見」",
+                            "kind": "p",
+                            "text": "換句話說，一支幾乎可以買任何感測器的軍隊，結論是：稀缺的不是「看見」，而是「傳送」。一幅影像、一條航跡、一次預警，如果要等下一個地面站過境，或者在擠塞的下行鏈路排隊，其價值會以分鐘計流失。一個以激光互連的擴散式星座，本質上是承認：衛星之間的網絡，已經與兩端的衛星本身同樣具戰略重要性。",
+                            "items": []
+                      },
+                      {
+                            "n": "03",
+                            "heading": "商業版的同一個問題",
+                            "kind": "p",
+                            "text": "商業買家應該在這番承認中，看見自己較小規模的同一個問題。颱風過後的保險公司、盯着擠塞的港口營運商、追蹤船隻的航運集團、監察海岸線的政府，很少是因為像素不足而受困。反覆出現的失敗是延遲與整合：影像明明存在，卻在決策之後才到；格式與風險系統接不上；或者授權條款不容許分享給真正需要行動的人。重訪承諾很容易印在宣傳冊上。由下達任務到取得可用答案的端到端時間，則難得多——而合約的成敗，往往就靜靜地取決於此。",
+                            "items": []
+                      },
+                      {
+                            "n": "04",
+                            "heading": "標準：較不舒服的教訓",
+                            "kind": "p",
+                            "text": "第二個教訓較不舒服，關乎標準。11 月以來的報道指出，五角大樓自身的架構出現互通問題：SpaceX 建造的骨幹網所用激光終端，與太空發展局運輸層及追蹤層衛星採用的光學標準並不直接兼容，其他導彈追蹤星座的終端又與兩者都不兼容。提出的補救辦法，是一類「太空交換點」翻譯衛星，在軌道上充當路由器，連接互不相通的網絡；8 月已有數家公司獲得相關介面工作的合約。",
+                            "items": []
+                      },
+                      {
+                            "n": "05",
+                            "heading": "披着性能外衣的綁定",
+                            "kind": "p",
+                            "text": "撇開國防背景，商業上的寓意，任何買過企業軟件的人都熟悉：一個只能與自己通話的高速網絡，是披着性能外衣的綁定。互通性不是技術註腳；它決定能否加入第二家供應商、一組星座的數據能否引導另一組、以及架構究竟屬於客戶還是供應商。五角大樓先以單一供應商的專有激光技術快速推進，如今再付一次價錢去填補縫隙。速度先買，兼容後買，而且是第二個價錢。",
+                            "items": []
+                      },
+                      {
+                            "n": "06",
+                            "heading": "對亞太的實際意義",
+                            "kind": "p",
+                            "text": "對香港與亞太區讀者而言，這兩個教訓都不需要對美國導彈防禦表態。本區對衛星的需求——颱風與水浸應對、受保的沿岸資產、港口與航道、能源基建、快速變化的城市——需要的是及時、可組合的資訊。一幅無法與保險公司風險敞口模型合併的水浸圖，或一條在泊位決策之後才送達的船隻航跡，都不是數據產品，只是檔案庫裏的一條記錄。",
+                            "items": []
+                      },
+                      {
+                            "n": "07",
+                            "heading": "買家現在該問的問題",
+                            "kind": "p",
+                            "text": "所以，向任何地球觀測供應商提出的問題，正在改變。不只是：影像有多清晰、多久可以重訪？還要問：數據如何由衛星傳到我的系統，實測時間是多少，而非理論時間？你的數據可以引導、或被哪些其他星座與地面系統引導？以甚麼格式、甚麼分享權利交付？一顆衛星或一個地面站不可用時，連續性如何？如果我們更換供應商，甚麼會中斷？",
+                            "items": []
+                      },
+                      {
+                            "n": "08",
+                            "heading": "鏡頭與網絡",
+                            "kind": "p",
+                            "text": "今晚的獵鷹9號不會替商業買家回答這些問題。但它背後的計劃——8 月以來八次發射、22.9 億美元合約、2027 年中全球覆蓋的目標，以及同步建造不兼容激光標準之間的翻譯衛星——是全球最大衛星客戶發出的清晰訊號。鏡頭把我們帶到今天；網絡將決定誰能從中取得價值。",
+                            "items": []
+                      },
+                      {
+                            "n": "09",
+                            "heading": "資料來源",
+                            "kind": "list",
+                            "text": "",
+                            "items": [
+                                  "Spaceflight Now，〈Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force〉，2026年12月16日。https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+                                  "SpaceNews，〈Space Force speeds satellite network launches〉，2026年11月。https://app.spacenews.com/story/629146/content.html"
+                            ]
+                      }
+                ],
+                "questionsTitle": "",
+                "questions": []
+          },
+          "en": {
+                "category": "Perspective",
+                "title": "The Satellite Bottleneck Is Now Data Transport",
+                "intro": "The most consequential satellite launch scheduled this week carries no camera worth writing about. Tonight, United States time, a Falcon 9 is due to lift off from Vandenberg Space Force Base in California on mission USSF-491, the eighth flight supporting the U.S. Space Force's Space Data Network Backbone. The payload is another batch of low Earth orbit satellites whose job is not to observe the Earth, but to move data — through laser links between spacecraft — for tactical and broadband military communications.",
+                "date": "2026-12-16",
+                "readTime": "5 min read",
+                "audienceLabel": "Audience",
+                "audience": "Insurance, shipping, port, infrastructure, government and satellite-industry teams in Hong Kong and Asia-Pacific concerned with Earth-observation latency, systems integration and supplier interoperability.",
+                "boundaryLabel": "Disclaimer",
+                "boundary": "This article is for general information only. It summarises public reporting as of 16 December 2026 and does not constitute investment, legal or technical advice. Contract values, launch figures and programme timelines are as announced by the parties involved, have not been independently verified by a third party, and may change. Hosted model inference by regional providers, including KANTAO, remains in preparation and is not a live service.",
+                "sections": [
+                      {
+                            "n": "01",
+                            "heading": "The constraint has moved",
+                            "kind": "p",
+                            "text": "That distinction is the story. For two decades, the commercial Earth-observation conversation has been dominated by the sensor: resolution, spectral bands, revisit. Those still matter. But the Space Force is now spending at a scale that tells buyers where the constraint has moved. On 26 May 2026, SpaceX received a US$2.29 billion contract to build the Backbone, with prototype capability to be established by the end of 2027. The first mission in mid-August carried nine satellites; each of the following six had 23 catalogued after flight. Tonight's booster, B1093, will be flying for the 19th time. Air Force Secretary Troy Meink said on 9 December that regional coverage had effectively been achieved, that new aircraft were being connected to the network every two days, and that global coverage is expected by mid-2027.",
+                            "items": []
+                      },
+                      {
+                            "n": "02",
+                            "heading": "Sensing is not the scarce resource",
+                            "kind": "p",
+                            "text": "In other words, a military that can buy almost any sensor it wants has concluded that sensing is not the scarce resource. Transport is. An image, a track or a warning that waits for the next ground-station pass, or queues behind a congested downlink, loses value by the minute. A proliferated constellation linked by lasers is, in effect, an admission that the network between satellites is now as strategically important as the satellites at either end of it.",
+                            "items": []
+                      },
+                      {
+                            "n": "03",
+                            "heading": "The commercial version of the problem",
+                            "kind": "p",
+                            "text": "Commercial buyers should recognise their own problem in that admission, at a smaller scale and without the uniforms. An insurer after a typhoon, a port operator watching congestion, a shipping group tracking a vessel, or a government monitoring a coastline rarely suffers from a shortage of pixels. The recurring failure is latency and integration: the image exists, but it arrives after the decision, in a format the risk system cannot ingest, or under licence terms that prevent it being shared with the people who need to act. Revisit promises are easy to print in a brochure. End-to-end time from tasking to a usable answer is harder, and it is where contracts quietly succeed or fail.",
+                            "items": []
+                      },
+                      {
+                            "n": "04",
+                            "heading": "Standards: the uncomfortable lesson",
+                            "kind": "p",
+                            "text": "The second lesson is less comfortable, and it is about standards. Reporting since November has described a connectivity problem inside the Pentagon's own architecture: the laser terminals on the SpaceX-built Backbone are not directly compatible with the optical standard used by the Space Development Agency's transport and tracking satellites, and other missile-tracking fleets use terminals incompatible with both. The proposed remedy is a class of translator spacecraft — Space Exchange Points — acting as routers in orbit between networks that cannot talk to each other, with several companies awarded work on those interfaces in August.",
+                            "items": []
+                      },
+                      {
+                            "n": "05",
+                            "heading": "Lock-in dressed as performance",
+                            "kind": "p",
+                            "text": "Strip away the defence context and the commercial moral is familiar to anyone who has bought enterprise software. A fast network that only talks to itself creates lock-in dressed up as performance. Interoperability is not a technical footnote; it determines whether a second supplier can be added, whether data from one constellation can cue another, and whether the customer or the vendor owns the architecture. The Pentagon, having moved quickly with a single provider's proprietary laser technology, is now paying again to bridge the gaps. Speed bought first, compatibility bought later, at a second price.",
+                            "items": []
+                      },
+                      {
+                            "n": "06",
+                            "heading": "What it means for Asia-Pacific",
+                            "kind": "p",
+                            "text": "For Hong Kong and Asia-Pacific readers, neither lesson requires taking a view on American missile defence. The region's satellite demand — typhoon and flood response, insured coastal assets, ports and shipping lanes, energy infrastructure, fast-changing cities — is a demand for timely, combinable information. A flood map that cannot be merged with an insurer's exposure model, or a vessel track that arrives after a berthing decision, is not a data product. It is an archive entry.",
+                            "items": []
+                      },
+                      {
+                            "n": "07",
+                            "heading": "Questions buyers should now ask",
+                            "kind": "p",
+                            "text": "So the questions worth asking any Earth-observation provider are shifting. Not only: how sharp is the image, and how often can you revisit? Also: how does data travel from the spacecraft to my system, and what is the measured time, not the theoretical one? Which other constellations and ground systems can your data cue, or be cued by? In what formats, under what sharing rights, and with what continuity if one satellite or one ground station is unavailable? And if we change supplier, what breaks?",
+                            "items": []
+                      },
+                      {
+                            "n": "08",
+                            "heading": "The camera got us here",
+                            "kind": "p",
+                            "text": "Tonight's Falcon 9 will not answer those questions for commercial buyers. But the programme behind it — eight launches since August, a US$2.29 billion contract, global coverage targeted for mid-2027, and a parallel effort to build translators between incompatible laser standards — is a clear signal from the world's largest satellite customer. The camera got us here. The network will decide who gets value from it.",
+                            "items": []
+                      },
+      {
+                            "n": "09",
+                            "heading": "Sources",
+                            "kind": "list",
+                            "text": "",
+                            "items": [
+                                  "Spaceflight Now, \"Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force\", 16 December 2026. https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+                                  "SpaceNews, \"Space Force speeds satellite network launches\", November 2026. https://app.spacenews.com/story/629146/content.html"
+                            ]
+                      }
+                ],
+                "questionsTitle": "",
+                "questions": []
+          }
+    },
     "resources/confidential-satellite-launch-cadence": {
       "zh-hk": {
         "category": "觀點",
@@ -3115,7 +3279,7 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
             "text": "今晨在黑暗中離開馬希亞的那顆衛星，將在沒有新聞稿的情況下工作，其擁有人正是如此打算。但這次飛行本身，公開說明了地球觀測走到哪一步：一年之內第二十三次，準時、私下地把一顆成像衛星送上軌道，已經不是噱頭，而是一個服務水平。",
             "items": []
           },
-          {
+      {
             "n": "10",
             "heading": "資料來源",
             "kind": "list",
@@ -5639,6 +5803,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "intro": "透過示範案例、白皮書、FAQ、樣本報告及方法論，評估您的關注區域、更新需求、驗證方法與交付邊界，為試點及採購準備可核查的問題。",
     "items": [
       {
+              "type": "觀點",
+              "date": "2026-12-16",
+              "readTime": "5 分鐘",
+              "category": "衛星行業觀點",
+              "title": "衛星數據的瓶頸，已從鏡頭轉到傳輸",
+              "desc": "本週最值得留意的一次衛星發射，載荷並不是甚麼值得大書特書的鏡頭。今晚美國時間，一枚獵鷹9號將從加州范登堡太空軍基地升空，執行 USSF-491 任務——這是支援美國太空軍「太空數據網絡骨幹網」（Space Data Network Backbone）的第八次飛行。送上低地球軌道的這批衛星，工作不是觀測地球，而是透過衛星之間的激光鏈路傳輸數據，支援戰術與寬頻軍事通訊。",
+              "href": "resources/satellite-data-transport-bottleneck"
+      },
+      {
         "type": "觀點",
         "date": "2026-12-15",
         "readTime": "5 分鐘",
@@ -5897,6 +6070,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+              "type": "Perspective",
+              "date": "2026-12-16",
+              "readTime": "5 min read",
+              "category": "Satellite industry perspective",
+              "title": "The Satellite Bottleneck Is Now Data Transport",
+              "desc": "The most consequential satellite launch scheduled this week carries no camera worth writing about. Tonight, United States time, a Falcon 9 is due to lift off from Vandenberg Space Force Base in California on mission USSF-491, the eighth flight supporting the U.S. Space Force's Space Data Network Backbone. The payload is another batch of low Earth orbit satellites whose job is not to observe the Earth, but to move data — through laser links between spacecraft — for tactical and broadband military communications.",
+              "href": "resources/satellite-data-transport-bottleneck"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-15",
