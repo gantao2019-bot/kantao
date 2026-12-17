@@ -375,6 +375,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
       "description": "Blue Origin raised over $10 billion at a $140 billion valuation, with Amazon, Nvidia and OpenAI joining. The money targets launch cadence and orbital AI."
     }
   },
+    "resources/taijing-6-sar-deformation-monitoring": {
+      "zh-hk": {
+            "title": "泰景六號：SAR 從災後測繪走向事前預警 | KANTAO",
+            "description": "泰景六號宣稱毫米級形變監測與重點區域兩日重訪。買家在相信「事前預警」之前，應先核實哪些數字？"
+      },
+      "en": {
+            "title": "Taijing-6: SAR Moves From Damage Maps to Warnings | KANTAO",
+            "description": "China's Taijing-6 SAR satellite claims millimetre deformation monitoring. What buyers should verify before trusting pre-disaster warnings."
+      }
+},
     "resources/satellite-data-transport-bottleneck": {
           "zh-hk": {
                 "title": "衛星數據的瓶頸，已從鏡頭轉到傳輸｜KANTAO",

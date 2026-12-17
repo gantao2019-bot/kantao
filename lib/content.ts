@@ -3040,6 +3040,156 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
         "questions": []
       }
   },
+    "resources/taijing-6-sar-deformation-monitoring": {
+      "zh-hk": {
+            "category": "觀點",
+            "title": "泰景六號：SAR 從災後測繪走向事前預警",
+            "intro": "12 月 16 日上午 11 時 21 分，力箭一號遙十六運載火箭在山東日照附近海域升空，一箭搭載兩顆性質迥異的衛星：中國移動 03 星，一顆太空移動寬頻試驗星；以及由微納星空研製的合成孔徑雷達（SAR）遙感衛星泰景六號。據報兩星均進入 530 公里、傾角 55 度的軌道。這是中科宇航力箭一號第二次海上發射，距離首次僅相隔兩週多。",
+            "date": "2026-12-17",
+            "readTime": "5 分鐘",
+            "audienceLabel": "適合讀者",
+            "audience": "關注斜坡、填海、基建與受保資產形變監測的保險、基建、政府工程及衛星行業團隊，以及香港及亞太讀者。",
+            "boundaryLabel": "聲明",
+            "boundary": "本文僅供一般資訊參考，總結截至 2026 年 12 月 17 日的公開報道，不構成投資、法律或技術建議。衛星性能數字為研製方公布口徑，未經第三方獨立驗證，並可能變更。包括 KANTAO 在內的區內服務商，託管模型推論仍在準備階段，未屬正式上線服務。",
+            "sections": [
+                  {
+                        "n": "01",
+                        "heading": "一副折疊起來的大天線",
+                        "kind": "p",
+                        "text": "這次發射的主角是一副天線。泰景六號搭載多折疊傘狀天線，展開後面積超過 30 平方米，研製方稱其為目前公開披露同類天線中最大的一副。微納星空表示，其收攏高度較現有輻射肋構型降低約 45%，型面精度控制在 0.8 毫米以內，展開面積達國際同類產品兩倍以上。這些都是廠商數字，應以廠商口徑看待。但方向十分清楚：雷達所需的功率與靈敏度來自大口徑，而大口徑正被折疊進比以往小得多的衛星平台。",
+                        "items": []
+                  },
+                  {
+                        "n": "02",
+                        "heading": "鏈條上更早一步",
+                        "kind": "p",
+                        "text": "口徑用來做甚麼，比口徑本身更重要。SAR 不依賴陽光、能穿透雲層，因此早已成為洪水測繪與災後評估的主力。泰景六號瞄準的是鏈條上更早一步。微納星空宣稱其具備毫米級地表形變監測能力，重點區域可達兩日重訪，支援對地面沉降、滑坡位移與形變梯度的定量分析與趨勢預警。用該公司的說法，這是把災害監測從「事後評估」推向「事前預警」。",
+                        "items": []
+                  },
+                  {
+                        "n": "03",
+                        "heading": "真正新的是組合",
+                        "kind": "p",
+                        "text": "這一宣稱分量不輕，值得精確解讀。從軌道上量測毫米級形變，原理上並不新鮮：干涉 SAR 量測地面位移已有數十年歷史。商業上較新的是這次嘗試的組合——高頻重訪、靈活的多模式成像（聚束、條帶、沿道路河流海岸線的曲線軌跡跟蹤、重軌干涉），加上星上智能處理與自主任務規劃，令採集、處理與分發形成更緊密的閉環。至於在某個具體斜坡、填海地段或鐵路走廊上，交付精度是否與宣傳一致，只能由實際任務數據與地面驗證回答。發射報道亦指出，該星初期屬系統驗證任務，這正是理解其首數月在軌表現的恰當背景。",
+                        "items": []
+                  },
+                  {
+                        "n": "04",
+                        "heading": "亞太買家為何在意",
+                        "kind": "p",
+                        "text": "對香港與亞太買家而言，應用場景不難列舉，因為本區的風險既具體又密集：住宅上方的山坡、沉降不均的填海土地、隧道、橋樑、碼頭堆場、電力與供水基建，以及集中在颱風海岸線上的受保資產。一條能在失效前數週提示位移加速的形變時間序列，價值遠高於事後一張更清晰的影像。保險公司、基建業主與政府工程人員原則上想要的是同一種產品：不是一張圖片，而是一條誤差範圍清楚、可辯護的趨勢線。",
+                        "items": []
+                  },
+                  {
+                        "n": "05",
+                        "heading": "採購紀律",
+                        "kind": "p",
+                        "text": "這也正是採購紀律所在。形變產品的質素取決於參考點、重訪一致性、大氣校正，以及用甚麼地面真值去核對。評估任何 SAR 形變服務——不論來自泰景六號的運營方還是其他供應商——都應追問：有否與測量基準點對照的驗證結果；在你的關注區域實際達到的重訪，而非星座的最佳情況；在植被覆蓋或快速變化地形下如何處理相干性損失；以及一顆衛星不可用時，時間序列如何延續。「重點區域兩日重訪」與「你的資產兩日重訪」，並不是同一回事。",
+                        "items": []
+                  },
+                  {
+                        "n": "06",
+                        "heading": "供應正在擴張",
+                        "kind": "p",
+                        "text": "這次發射還有第二個較低調的訊號：中國商業星座的競爭已不再只比解像度。泰景六號明確是「高解像、高效率、星上智能」星座戰略的一環，搭載它的商業火箭在首次海上發射十五天後便完成第二次。供應正同時在多個維度擴張：更大口徑、更密重訪、更多星上處理。對買家而言，這應意味著更多選擇與逐步改善的條款——前提是合約圍繞可量測的表現來寫，而不是圍繞發射日的宣稱。",
+                        "items": []
+                  },
+                  {
+                        "n": "07",
+                        "heading": "盡職調查的起點",
+                        "kind": "p",
+                        "text": "泰景六號本身不會為任何人預警一幅即將失效的斜坡，沒有任何一顆衛星能做到。但它是一個可信的標誌，顯示地球觀測的價值正往哪裡移動：從事後測繪損傷，走向及早監測變化、及早行動。真正受益的買家，是把毫米級宣稱視為盡職調查的起點、而非終點的人。",
+                        "items": []
+                  },
+                  {
+                        "n": "08",
+                        "heading": "資料來源",
+                        "kind": "list",
+                        "text": "",
+                        "items": [
+                              "微納星空發射新聞稿（經 Tiger Brokers / ETASphere 發布），2026 年 12 月 16 日。https://www.etasphere.com/news/1109463813",
+                              "Friends of NASA，〈China CAS Space Lijian-1 Rocket Sea Launch of Radar & Communication Satellites〉，2026 年 12 月 16 日。https://www.friendsofnasa.org/2026/12/china-cas-space-lijian-1-rocket-sea.html"
+                        ]
+                  }
+            ],
+            "questionsTitle": "",
+            "questions": []
+      },
+      "en": {
+            "category": "Perspective",
+            "title": "Taijing-6: SAR Moves From Damage Maps to Warnings",
+            "intro": "At 11:21 a.m. Beijing time on 16 December, a Lijian-1 Y16 rocket lifted off from waters near Rizhao, Shandong, carrying two very different payloads: China Mobile 03, a space-based mobile broadband test satellite, and Taijing-6, a synthetic aperture radar (SAR) remote-sensing satellite developed by MinoSpace. Both were reported released into a 530-kilometre orbit inclined at 55 degrees. It was CAS Space's second sea launch of the Lijian-1, just over two weeks after its first.",
+            "date": "2026-12-17",
+            "readTime": "5 min read",
+            "audienceLabel": "Audience",
+            "audience": "Insurance, infrastructure, government-engineering and satellite-industry teams in Hong Kong and Asia-Pacific concerned with deformation monitoring of slopes, reclamation, infrastructure and insured assets.",
+            "boundaryLabel": "Disclaimer",
+            "boundary": "This article is for general information only. It summarises public reporting as of 17 December 2026 and does not constitute investment, legal or technical advice. Satellite performance figures are as announced by the developer, have not been independently verified by a third party, and may change. Hosted model inference by regional providers, including KANTAO, remains in preparation and is not a live service.",
+            "sections": [
+                  {
+                        "n": "01",
+                        "heading": "A very large antenna, folded small",
+                        "kind": "p",
+                        "text": "The headline hardware is an antenna. Taijing-6 carries a multi-fold umbrella antenna that, once deployed, covers more than 30 square metres — described by its maker as the largest publicly disclosed antenna of its type. MinoSpace says the stowed height is about 45 per cent lower than existing radial-rib designs, that surface accuracy is controlled within 0.8 millimetres, and that the deployed area is more than twice that of comparable international products. Those are vendor figures, and they should be read as such. But the direction of travel is clear: a large aperture, which radar needs for power and sensitivity, is being folded into a satellite far smaller than the large platforms that used to carry it.",
+                        "items": []
+                  },
+                  {
+                        "n": "02",
+                        "heading": "One step earlier in the chain",
+                        "kind": "p",
+                        "text": "What that aperture is for matters more than its size. SAR does not need sunlight and sees through cloud, which is why it has become the workhorse for flood mapping and post-disaster assessment. Taijing-6 is aimed one step earlier in the chain. MinoSpace claims millimetre-level surface deformation monitoring, with two-day revisit over key areas, supporting quantitative analysis and trend warnings for subsidence, slope slippage and deformation gradients. In the company's framing, that moves disaster monitoring from post-event assessment toward pre-event warning.",
+                        "items": []
+                  },
+                  {
+                        "n": "03",
+                        "heading": "What is actually new",
+                        "kind": "p",
+                        "text": "That is a consequential claim, and it deserves a precise reading. Millimetre-level deformation measurement from orbit is not new in principle: interferometric SAR has measured ground movement for decades. What is commercially new is the combination being attempted here — high-frequency revisit, agile multi-mode imaging (spotlight, stripmap, curved-path tracking along roads, rivers and coastlines, repeat-track interferometry), and onboard intelligent processing with autonomous mission planning, so that acquisition, processing and distribution happen in a tighter loop. Whether the delivered accuracy over a specific slope, reclamation site or rail corridor matches the brochure is a question only tasking data and ground validation can answer. Reporting on the launch notes the satellite initially works as a systems verification mission, which is the right context for its first months in orbit.",
+                        "items": []
+                  },
+                  {
+                        "n": "04",
+                        "heading": "Why Asia-Pacific buyers care",
+                        "kind": "p",
+                        "text": "For Hong Kong and Asia-Pacific buyers, the use cases are easy to name because the region's risks are physical and dense: hillside slopes above housing, reclaimed land that settles unevenly, tunnels, bridges, port aprons, power and water infrastructure, and insured assets concentrated along typhoon-exposed coastlines. A deformation time series that flags accelerating movement weeks before failure is worth far more than a sharper image after the event. Insurers, infrastructure owners and government engineers all, in principle, want the same product: not a picture, but a defensible trend line with known error bars.",
+                        "items": []
+                  },
+                  {
+                        "n": "05",
+                        "heading": "Procurement discipline",
+                        "kind": "p",
+                        "text": "That is also where procurement discipline comes in. A deformation product is only as good as its reference points, its revisit consistency, its atmospheric correction, and the ground truth it is checked against. Buyers evaluating any SAR deformation service — from Taijing-6's operator or anyone else — should ask for validation against surveyed benchmarks, the revisit actually achieved over their area of interest rather than the constellation's best case, how coherence loss in vegetated or fast-changing terrain is handled, and what happens to the time series if a satellite is unavailable. A two-day revisit claim over \"key areas\" is not the same as a two-day revisit over your asset.",
+                        "items": []
+                  },
+                  {
+                        "n": "06",
+                        "heading": "Supply is scaling",
+                        "kind": "p",
+                        "text": "There is a second, quieter signal in this launch. China's commercial constellations are no longer competing only on resolution. Taijing-6 is explicitly part of a constellation strategy built around high resolution, high efficiency and onboard intelligence, launched on a commercial rocket that flew its second sea mission fifteen days after its first. Supply is scaling on several axes at once: more apertures, more revisit, more processing in orbit. For buyers, that should mean more choice and, over time, better terms — provided contracts are written around measured performance rather than launch-day claims.",
+                        "items": []
+                  },
+                  {
+                        "n": "07",
+                        "heading": "Due diligence starts here",
+                        "kind": "p",
+                        "text": "Taijing-6 will not, by itself, warn anyone about a failing slope. No single satellite does. But it is a credible marker of where Earth observation value is moving: from mapping damage after the fact to monitoring change early enough to act. The buyers who benefit will be those who treat millimetre claims as the start of due diligence, not the end of it.",
+                        "items": []
+                  },
+                  {
+                        "n": "08",
+                        "heading": "Sources",
+                        "kind": "list",
+                        "text": "",
+                        "items": [
+                              "MinoSpace launch release via Tiger Brokers / ETASphere, \"MinoSpace Ultra-Fine Agile SAR Satellite Successfully Launched\", 16 December 2026. https://www.etasphere.com/news/1109463813",
+                              "Friends of NASA, \"China CAS Space Lijian-1 Rocket Sea Launch of Radar & Communication Satellites\", 16 December 2026. https://www.friendsofnasa.org/2026/12/china-cas-space-lijian-1-rocket-sea.html"
+                        ]
+                  }
+            ],
+            "questionsTitle": "",
+            "questions": []
+      }
+},
     "resources/satellite-data-transport-bottleneck": {
           "zh-hk": {
                 "category": "觀點",
@@ -5803,6 +5953,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "intro": "透過示範案例、白皮書、FAQ、樣本報告及方法論，評估您的關注區域、更新需求、驗證方法與交付邊界，為試點及採購準備可核查的問題。",
     "items": [
       {
+      "type": "觀點",
+      "date": "2026-12-17",
+      "readTime": "5 分鐘",
+      "category": "衛星行業觀點",
+      "title": "泰景六號：SAR 從災後測繪走向事前預警",
+      "desc": "12 月 16 日上午 11 時 21 分，力箭一號遙十六運載火箭在山東日照附近海域升空，一箭搭載兩顆性質迥異的衛星：中國移動 03 星，一顆太空移動寬頻試驗星；以及由微納星空研製的合成孔徑雷達（SAR）遙感衛星泰景六號。據報兩星均進入 530 公里、傾角 55 度的軌道。這是中科宇航力箭一號第二次海上發射，距離首次僅相隔兩週多。",
+      "href": "resources/taijing-6-sar-deformation-monitoring"
+},
+      {
               "type": "觀點",
               "date": "2026-12-16",
               "readTime": "5 分鐘",
@@ -6070,6 +6229,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+      "type": "Perspective",
+      "date": "2026-12-17",
+      "readTime": "5 min read",
+      "category": "Satellite industry perspective",
+      "title": "Taijing-6: SAR Moves From Damage Maps to Warnings",
+      "desc": "At 11:21 a.m. Beijing time on 16 December, a Lijian-1 Y16 rocket lifted off from waters near Rizhao, Shandong, carrying two very different payloads: China Mobile 03, a space-based mobile broadband test satellite, and Taijing-6, a synthetic aperture radar (SAR) remote-sensing satellite developed by MinoSpace. Both were reported released into a 530-kilometre orbit inclined at 55 degrees. It was CAS Space's second sea launch of the Lijian-1, just over two weeks after its first.",
+      "href": "resources/taijing-6-sar-deformation-monitoring"
+},
       {
               "type": "Perspective",
               "date": "2026-12-16",

@@ -46,6 +46,7 @@ const PATHS = [
   "/resources/buying-satellite-already-in-orbit",
   "/resources/confidential-satellite-launch-cadence",
   "/resources/satellite-data-transport-bottleneck",
+  "/resources/taijing-6-sar-deformation-monitoring",
   "/ai-facts",
   "/contact",
   "/privacy",
@@ -77,6 +78,7 @@ const LAST_MODIFIED: Record<string, string> = {
   "/resources/buying-satellite-already-in-orbit": "2026-12-14",
   "/resources/confidential-satellite-launch-cadence": "2026-12-15",
   "/resources/satellite-data-transport-bottleneck": "2026-12-16",
+  "/resources/taijing-6-sar-deformation-monitoring": "2026-12-17",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
