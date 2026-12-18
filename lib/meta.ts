@@ -375,6 +375,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
       "description": "Blue Origin raised over $10 billion at a $140 billion valuation, with Amazon, Nvidia and OpenAI joining. The money targets launch cadence and orbital AI."
     }
   },
+  "resources/metop-sg-b1-weather-data-infrastructure": {
+    "zh-hk": {
+      "title": "Metop-SG-B1發射叫停：氣象數據是基礎設施 | KANTAO",
+      "description": "歐洲MetOp-SG-B1今晨發射叫停。極軌氣象數據的連續性，為何牽動亞洲保險、航運與金融的日常決策。"
+    },
+    "en": {
+      "title": "Metop-SG-B1 Scrub: Weather Data Is Infrastructure | KANTAO",
+      "description": "Europe's Metop-SG-B1 launch was scrubbed on 18 Dec. Why polar weather data continuity matters for insurance, shipping and finance in Asia."
+    }
+  },
     "resources/taijing-6-sar-deformation-monitoring": {
       "zh-hk": {
             "title": "泰景六號：SAR 從災後測繪走向事前預警 | KANTAO",

@@ -3040,6 +3040,150 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
         "questions": []
       }
   },
+  "resources/metop-sg-b1-weather-data-infrastructure": {
+    "zh-hk": {
+      "category": "觀點",
+      "title": "Metop-SG-B1發射叫停：氣象數據是基礎設施",
+      "intro": "歐洲下一顆極軌氣象衛星，今晨沒有離開地面。阿麗亞娜6號原定於12月18日00:36（UTC，即香港時間早上08:36）從法屬圭亞那庫魯升空，搭載歐洲氣象衛星組織（EUMETSAT）的MetOp-SG-B1，約65分鐘後送入太陽同步軌道。結果，發射在倒數尾聲因發射場問題被叫停——這是NASASpaceFlight的報道用語。截至本文寫作時，報道尚未公布新的發射日期。",
+      "date": "2026-12-18",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "關注氣象與地球觀測數據連續性的保險、航運、航空、能源及金融團隊，以及香港及亞太讀者。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至2026年12月18日的公開報道，不構成投資、法律或技術建議。發射安排可能變更，請以EUMETSAT、ESA及Arianespace公布為準。包括KANTAO在內的區內服務商，託管模型推論仍在準備階段，未屬正式上線服務。",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "叫停不是失敗",
+          "kind": "p",
+          "text": "叫停不是失敗，而是系統按設計運作：在地面發現的問題，總比在軌道上發現便宜。但這一幕提醒了一件亞太企業很少計入成本的事：保險、航運、航空、能源交易和港口營運每天依賴的天氣預報，背後只靠少數幾顆極軌衛星、少數幾款火箭、少數幾個發射場。其中一環暫停，整條鏈都會感受到——不是即時斷供，而是每一份預報背後的連續性規劃被迫改寫。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "補齊一對衛星",
+          "kind": "p",
+          "text": "MetOp-SG-B1的重要性，在於它要補齊一對衛星。它是第二代MetOp的第二顆，也是首顆「B型」衛星，將與2025年8月發射的MetOp-SG-A1搭檔。整個計劃以三對A/B衛星接力，在未來二十年維持歐洲的極軌氣象能力，接替2006、2012和2018年發射的第一代MetOp。其中MetOp-A已於2021年退役，MetOp-B與MetOp-C仍在服役。換句話說，新一代不是在寬裕的艦隊上擴編，而是一次交接；交接的期限，由正在老化的舊衛星決定。",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "雷達與微波觀測",
+          "kind": "p",
+          "text": "B型衛星負責這一對中的雷達與微波觀測。這顆重3,851公斤的衛星由歐洲太空總署（ESA）為EUMETSAT採購、空中巴士防務與航天製造，搭載五台儀器：散射計量度海面風速風向，並支援土壤濕度、積雪與海冰監測；微波成像儀穿透雲層量度降雨與降雪；冰雲成像儀研究高雲中的冰粒子，為雨雪模型提供輸入；無線電掩星探測儀利用導航衛星訊號穿越大氣時的彎曲，反演溫度、濕度與氣壓廓線；第五套Argos-4系統則收集並轉發偏遠測站、海洋浮標與追蹤標籤的數據。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "從儀器到決策",
+          "kind": "p",
+          "text": "這些聽起來與香港金融無關，直到把它們翻譯成決策：海面風場影響颱風與風暴潮模型、船舶航線和海上作業；穿雲降雨量度影響洪水風險估算；大氣廓線是數值天氣預報最有價值的輸入之一，而預報模型正是推動能源價格、農產品預期和巨災損失估算的引擎。EUMETSAT的極軌系統同時與美國的極軌衛星以夥伴形式協同運作，所以歐洲的延誤不只是歐洲的事——它牽動全球各大預報中心共同依賴的觀測系統。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "簽約前先問連續性",
+          "kind": "p",
+          "text": "對亞洲的地球觀測與氣象衍生數據買家而言，教訓不是盯着一支火箭，而是簽約前先問連續性問題：供應商的產品實際依賴哪幾顆上游衛星？其中一顆延遲、退化或退役時，重訪、延遲與精度會變成怎樣？有沒有第二來源——另一組星座、另一家機構的數據、地面網絡——還是產品默默假設某一顆衛星永遠都在？數據出現缺口時會否標示，還是根本不標？一份沒有交代數據來源的預報、洪水圖或風場產品，等於要客戶在不知情下承擔發射風險。",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "兩個互補的層次",
+          "kind": "p",
+          "text": "還有一個較少人談的重點：公共氣象衛星與商業地球觀測衛星常被當成兩個世界，實際上它們互補。商業影像能以高解像度顯示颱風對港口、倉庫區或海岸線做了什麼；極軌氣象儀器則解釋大氣在事前、事中、事後正在做什麼——解像度較粗，卻提供模型所需的物理量度。在大灣區為颱風風險定價的保險公司，或圍繞季風干擾做規劃的物流營運商，兩層都需要，而且需要知道每個數字來自哪一層。",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "基礎設施，停了才被注意",
+          "kind": "p",
+          "text": "MetOp-SG-B1大概率會在之後的嘗試中升空：倒數尾聲叫停是發射作業的常態，而據NASASpaceFlight報道，阿麗亞娜6號在首飛之後已有九次完全成功的飛行，沒有理由把一次暫停戲劇化。衛星本身已於12月15日封入整流罩，處於待發狀態。今晨真正暴露的，是多數用戶視為免費且永久的服務背後，那份脆弱。",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "先問的企業，處境更好",
+          "kind": "p",
+          "text": "氣象數據是基礎設施。像電力或海底電纜一樣，它通常在停止供應時才被注意到。把這一點當真的企業——在需要之前先問連續性、數據來源與後備方案——會比那些在颱風季才發現自家預報原來押在法屬圭亞那一個發射窗口上的企業，處境好得多。",
+          "items": []
+        }
+      ]
+    },
+    "en": {
+      "category": "Perspective",
+      "title": "Metop-SG-B1 Scrub: Weather Data Is Infrastructure",
+      "intro": "Europe's next polar weather satellite did not leave the ground this morning. Arianespace's Ariane 6 was due to lift off from Kourou, French Guiana, at 00:36 UTC on 18 December — 08:36 in Hong Kong — carrying EUMETSAT's MetOp-SG-B1, with separation into a sun-synchronous orbit expected about 65 minutes later. Instead, the launch was scrubbed following what NASASpaceFlight described as a launch site issue near the end of the countdown. At the time of writing, reporting had not yet given a new launch date.",
+      "date": "2026-12-18",
+      "readTime": "5 min read",
+      "audienceLabel": "Who this is for",
+      "audience": "Insurance, shipping, aviation, energy and finance teams in Hong Kong and Asia-Pacific who depend on weather and Earth-observation data continuity.",
+      "boundaryLabel": "Disclaimer",
+      "boundary": "For general information only, summarising public reporting as of 18 December 2026. Not investment, legal or technical advice. Launch schedules may change; refer to EUMETSAT, ESA and Arianespace announcements. Hosted model inference by regional providers including KANTAO remains in preparation and is not a live service.",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "A scrub is not a failure",
+          "kind": "p",
+          "text": "A scrub is not a failure. It is the system working as designed: a problem found on the ground is cheaper than a problem found in orbit. But the episode is a useful reminder of something Asia-Pacific businesses rarely price in. The weather forecasts that insurers, shipping lines, airlines, energy traders and port operators rely on every day rest on a small number of polar-orbiting satellites, launched on a small number of rockets, from a small number of spaceports. When one link pauses, the whole chain feels it — not immediately, but in the continuity planning behind every forecast.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "Completing the pair",
+          "kind": "p",
+          "text": "MetOp-SG-B1 matters because it completes a pair. It is the second of EUMETSAT's MetOp Second Generation satellites and the first of the \"B\" type, joining MetOp-SG-A1, launched in August 2025. The programme plans three successive A/B pairs to maintain Europe's polar weather capability over the next two decades, replacing first-generation MetOp satellites launched in 2006, 2012 and 2018. MetOp-A was decommissioned in 2021; MetOp-B and MetOp-C remain in service. In other words, the new generation is not an expansion of a comfortable fleet. It is a handover, and handovers have deadlines set by ageing hardware.",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "Radar and microwave",
+          "kind": "p",
+          "text": "The B satellite carries the radar and microwave side of the pair. The 3,851-kilogram spacecraft, procured for EUMETSAT by the European Space Agency and built by Airbus Defence and Space, carries five instruments. A scatterometer measures ocean surface wind speed and direction, and also supports soil-moisture, snow-cover and sea-ice monitoring. A microwave imager measures rain and snowfall through cloud. An ice cloud imager studies the ice particles inside high clouds, which feed into snow and rainfall models. A radio occultation sounder derives temperature, humidity and pressure profiles from how navigation-satellite signals bend through the atmosphere. A fifth system, Argos-4, collects and relays data from remote stations, ocean buoys and tracking tags.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "From instruments to decisions",
+          "kind": "p",
+          "text": "None of that sounds like a Hong Kong finance story, until it is translated into decisions. Ocean wind fields shape typhoon and storm-surge modelling, vessel routing and offshore operations. Rainfall measurement through cloud shapes flood exposure estimates. Atmospheric profiles are among the most valuable inputs to numerical weather prediction — the models behind the forecasts that move energy prices, agricultural expectations and catastrophe-loss estimates. EUMETSAT's polar system also operates alongside the United States' polar satellites under a joint partnership, so a European delay is not only a European issue; it affects the shared global observing system that every major forecast centre draws on.",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "Ask continuity questions",
+          "kind": "p",
+          "text": "For buyers of Earth-observation and weather-derived data in Asia, the lesson is not to watch one rocket. It is to ask continuity questions before signing. Which upstream satellites does a vendor's product actually depend on? What happens to revisit, latency and accuracy if one of them is delayed, degraded or retired? Is there a second source — another constellation, another agency feed, a ground network — or does the product quietly assume a single satellite will always be there? How are gaps flagged in the delivered data, and are they flagged at all? A forecast, a flood map or a wind product with no stated data lineage is asking the customer to carry the launch risk without knowing it.",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "Two complementary layers",
+          "kind": "p",
+          "text": "There is a second, quieter point. Public weather satellites and commercial Earth-observation satellites are often discussed as separate worlds. In practice they are complements. Commercial imagery can show what a storm did to a port, a warehouse district or a coastline at high resolution. Polar weather instruments help explain what the atmosphere is doing before, during and after — at coarser resolution but with the physical measurements models need. Insurers pricing typhoon risk in the Greater Bay Area, or logistics operators planning around monsoon disruption, need both layers, and need to know which layer each number came from.",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "Infrastructure, noticed when it stops",
+          "kind": "p",
+          "text": "MetOp-SG-B1 will presumably fly on a later attempt; scrubs near the end of a countdown are a normal part of launch operations, and Ariane 6's recent record — nine completely successful flights after its maiden mission, according to NASASpaceFlight — gives no reason to dramatise a single hold. The satellite itself, encapsulated in its fairing on 15 December, is ready. What the morning usefully exposed is the fragility behind a service most users treat as free and permanent.",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "The businesses that ask early",
+          "kind": "p",
+          "text": "Weather data is infrastructure. Like power or undersea cables, it is noticed mainly when it stops. The businesses that treat it that way — asking about continuity, lineage and fallback before they need them — will be better placed than those who discover, during typhoon season, that their forecast rested on a single launch window in French Guiana.",
+          "items": []
+        }
+      ]
+    }
+  },
     "resources/taijing-6-sar-deformation-monitoring": {
       "zh-hk": {
             "category": "觀點",
@@ -5954,6 +6098,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
       "type": "觀點",
+      "date": "2026-12-18",
+      "readTime": "5 分鐘",
+      "category": "衛星行業觀點",
+      "title": "Metop-SG-B1發射叫停：氣象數據是基礎設施",
+      "desc": "歐洲下一顆極軌氣象衛星，今晨沒有離開地面。阿麗亞娜6號原定於12月18日00:36（UTC，即香港時間早上08:36）從法屬圭亞那庫魯升空，搭載歐洲氣象衛星組織（EUMETSAT）的MetOp-SG-B1，約65分鐘後送入太陽同步軌道。結果，發射在倒數尾聲因發射場問題被叫停——這是NASASpaceFlight的報道用語。截至本文寫作時，報道尚未公布新的發射日期。",
+      "href": "resources/metop-sg-b1-weather-data-infrastructure"
+},
+      {
+      "type": "觀點",
       "date": "2026-12-17",
       "readTime": "5 分鐘",
       "category": "衛星行業觀點",
@@ -6229,6 +6382,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+      "type": "Perspective",
+      "date": "2026-12-18",
+      "readTime": "5 min read",
+      "category": "Satellite industry perspective",
+      "title": "Metop-SG-B1 Scrub: Weather Data Is Infrastructure",
+      "desc": "Europe's next polar weather satellite did not leave the ground this morning. Arianespace's Ariane 6 was due to lift off from Kourou, French Guiana, at 00:36 UTC on 18 December — 08:36 in Hong Kong — carrying EUMETSAT's MetOp-SG-B1, with separation into a sun-synchronous orbit expected about 65 minutes later. Instead, the launch was scrubbed following what NASASpaceFlight described as a launch site issue near the end of the countdown. At the time of writing, reporting had not yet given a new launch date.",
+      "href": "resources/metop-sg-b1-weather-data-infrastructure"
+},
       {
       "type": "Perspective",
       "date": "2026-12-17",
