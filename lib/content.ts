@@ -3040,6 +3040,151 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
         "questions": []
       }
   },
+
+  "resources/planet-15-satellites-dedicated-capacity": {
+    "zh-hk": {
+      "category": "觀點",
+      "title": "十五顆衛星，三種生意：買家買的是產能",
+      "intro": "# 十五顆衛星，三種生意：買家買的是產能",
+      "date": "2026-12-19",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "關注專屬衛星產能與地球觀測採購的保險、能源、港口、物流及基建團隊，以及香港及亞太讀者。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至2026年12月19日的公開報道，不構成投資、法律或技術建議。衛星性能與服務條款為營運方公布口徑，可能變更。包括KANTAO在內的區內服務商，託管模型推論仍在準備階段，未屬正式上線服務。",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "同批三種航天器",
+          "kind": "p",
+          "text": "12月18日，Planet Labs 沒有發射衛星，卻做了一件對數據買家可能更重要的事：把十五顆衛星運往加州范登堡太空軍基地，準備搭乘 SpaceX 即將進行的 Transporter-19 共乘任務。一批貨運、三種航天器，正好是三種答案，回答同一問題——客戶到底在買甚麼。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "一份產品目錄",
+          "kind": "p",
+          "text": "最受注目的，是 Pelican-13 與 Pelican-14 兩顆第二代 Pelican 衛星。按 Planet 公布的設計，第二代可拍攝 30 厘米級影像，較第一代的 50 厘米級再進一步；其中一顆是首顆為 SKY Perfect JSAT Group 提供的第二代 Pelican，公司亦明言，這是它首次為「專屬產能」客戶交付 30 厘米級衛星。同批還有 Tanager-3，是 Planet 與非牟利組織 Carbon Mapper 合作建造的第三顆高光譜衛星，專門探測甲烷與二氧化碳的點源排放；最後是十二顆 SuperDove 組成的 Flock 4K，用來補充每日全球監測的 PlanetScope 星座。",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "專屬產能值得亞洲留意",
+          "kind": "p",
+          "text": "把這批衛星當成一份產品目錄來看，商業地球觀測的走向便一目了然。SuperDove 代表最原始的模式：高頻率、大範圍監測，以訂閱形式出售，價值在於看見隨時間發生的變化，而非單一畫面的細節。Tanager 代表分析型模式：一台專門儀器——按 Planet 的說法，426 個連續光譜波段、約 5 納米光譜解像度、30 米空間解像度——產出的不是照片，而是量度結果，即甲烷羽流的位置與來源。Planet 表示，Tanager 任務至今已探測到來自 6,117 個獨特來源的 17,927 條甲烷羽流，並經 Carbon Mapper 的公開平台發布。Pelican 則代表第三種、也是最新的一種模式：專屬產能。客戶不再只是向一個共享星座買影像，而是取得屬於自己的、保證可用的衛星產能。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "含意遠不止於防務",
+          "kind": "p",
+          "text": "第三種模式值得亞洲留意。按 Planet 的描述，其 Constellation Services 由專屬使用權延伸至整個星座的擁有權，讓政府與商業營運者按需取得影像，並掌控數據接收與保安。Planet 已與日本、瑞典及德國簽訂支援國家安全的衛星服務協議；今年5月，簽約後四個多月，它便把瑞典武裝部隊首顆主權衛星送入軌道。今次 JSAT 的衛星把同一邏輯延伸至日本商業營運者：有速度與掌控權，毋須從零建造星座。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "採購對話已改變",
+          "kind": "p",
+          "text": "對香港與亞太區而言，含意遠不止於防務。為颱風、洪水與營業中斷定價的保險公司，需要覆蓋整個組合的每日變化紀錄，也需要在事故後定點拍攝港口、工業區或海岸線。能源、航運與基建業主須證明甲烷排放，而不只是估算；可供第三方查核的量度，與自行申報，是兩個等級的證據。港口與物流營運者亦逐漸明白，危機時的瓶頸不是檔案庫有沒有影像，而是能否即時指派衛星拍攝自己的資產、優先權多高、交付條款能否通過合規審核。",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "速度提高審查標準",
+          "kind": "p",
+          "text": "正因如此，由出售影像轉向出售產能，徹底改變了採購時的對話。仍在比較每平方公里存檔影像價格的買家，問的是昨天的問題。今天真正重要的，是合約與營運層面的問題：客戶實際擁有多高的拍攝優先權？當兩名客戶爭同一趟過境時如何處理？影像及其形成的檔案歸誰所有，能否與保險公司、貸款人、核數師或監管機構分享？數據如何交付與加密、受哪個司法管轄區規管？交付時延有何承諾，雲層遮擋或拍攝失敗如何處理？若衛星延誤、性能下降甚至損失，又有何連續性保證？這些問題沒有放諸四海皆準的答案，更不應憑宣傳冊自行假設；專屬產能方案之間的真正分別，恰恰就在這些條款上。",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "清晰的訊號",
+          "kind": "p",
+          "text": "生產速度是故事的另一半。Planet 剛完成第三季 21 顆衛星的調試入役，包括10月的 Pelican-12；兩個月後再運送兩顆同型衛星。其柏林新廠房設計產能為每年最多 60 顆 Pelican，2027年亦計劃更多發射。這種節奏讓替補產能與以月計算的交付成為合理要求，也提高了審查標準：運到發射場是里程碑，入軌調試與持續拍攝表現仍須實證。",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "買的是保證可用的產能",
+          "kind": "p",
+          "text": "十五顆運往范登堡的衛星，本身不會改變任何一張香港的資產負債表。但這批貨運的結構，是一個清晰的訊號：每日監測、專門量度與專屬高解像度產能，正匯合為同一個採購決定；而率先行動的客戶——在日本、在歐洲——買的是保證可用的使用權與掌控權，不是照片。仍把衛星數據當作偶爾買一張影像的亞太區保險、能源、港口與基建業主，應該預期：競爭對手，以至日後的監管機構與交易對手，都會問一句——為甚麼？",
+          "items": []
+        }
+      ]
+    },
+    "en": {
+      "category": "Perspective",
+      "title": "Fifteen Satellites, Three Businesses: Capacity Is the Product",
+      "intro": "# Fifteen Satellites, Three Businesses: Capacity Is the Product",
+      "date": "2026-12-19",
+      "readTime": "5 min read",
+      "audienceLabel": "Who this is for",
+      "audience": "Insurance, energy, port, logistics and infrastructure teams in Hong Kong and Asia-Pacific evaluating dedicated satellite capacity and Earth-observation procurement.",
+      "boundaryLabel": "Disclaimer",
+      "boundary": "For general information only, summarising public reporting as of 19 December 2026. Not investment, legal or technical advice. Satellite performance and service terms are as described by the operator and may change. Hosted model inference by regional providers including KANTAO remains in preparation and is not a live service.",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "What is on the manifest",
+          "kind": "p",
+          "text": "Planet Labs launched nothing on 18 December. It did something that may matter more to buyers of Earth-observation data: it shipped fifteen satellites to Vandenberg Space Force Base, ahead of SpaceX's upcoming Transporter-19 rideshare. One shipment, three spacecraft types, three answers to what a customer is actually buying.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "Three models in one shipment",
+          "kind": "p",
+          "text": "The headline items are Pelican-13 and Pelican-14, two second-generation Pelican satellites designed to capture imagery in the 30-centimetre class, up from the 50-centimetre class of the first generation. One of them is the first Gen 2 Pelican for SKY Perfect JSAT Group, and Planet describes the shipment as the first time it is delivering 30 cm class satellites for dedicated-capacity customers. Alongside them sits Tanager-3, the third hyperspectral spacecraft Planet is building with the nonprofit Carbon Mapper, designed to detect methane and carbon dioxide point sources. Completing the manifest are twelve SuperDoves, Flock 4K, to refresh the daily, global PlanetScope monitoring fleet.",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "Dedicated capacity in Asia",
+          "kind": "p",
+          "text": "Read as a product catalogue, the shipment is a map of where commercial Earth observation is going. The SuperDoves represent the original model: frequent, wide-area monitoring sold as a subscription, valuable because it shows change over time rather than detail in a single frame. Tanager represents the analytical model: a specialised instrument — 426 contiguous spectral bands at roughly 5 nm spectral resolution and 30 m spatial resolution, by Planet's description — whose output is not a picture but a measurement, in this case methane plumes. Planet says the Tanager mission has so far detected 17,927 methane plumes from 6,117 unique sources, published through Carbon Mapper's public portal. The Pelicans represent the third and newest model: dedicated capacity, in which the customer does not simply buy images from a shared fleet but obtains assured access to its own satellite capacity.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "Beyond defence",
+          "kind": "p",
+          "text": "That third model deserves attention in Asia. Planet's Constellation Services, as described by the company, range from dedicated access to full constellation ownership, giving governments and commercial operators on-demand imagery and control over how data is received and secured. Planet says it has signed satellite services agreements supporting national security needs with Japan, Sweden and Germany, and in May brought the Swedish Armed Forces' first sovereign satellite to orbit just over four months after signing. The JSAT satellite extends that logic to a Japanese commercial operator: speed and control, without building a constellation from scratch.",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "Procurement questions change",
+          "kind": "p",
+          "text": "For Hong Kong and Asia-Pacific readers, the commercial implications run well beyond defence. Insurers and reinsurers pricing typhoon, flood and business-interruption risk increasingly need two things at once: a daily record of change across a whole portfolio, and high-resolution tasking over a specific port, industrial estate or coastline after an event. Energy companies, shipping groups and infrastructure owners face growing pressure to evidence methane and other emissions, not merely estimate them; a hyperspectral measurement that a third party can inspect is a different class of evidence from a self-reported figure. Port operators, logistics groups and property owners, meanwhile, are learning that the binding constraint in a crisis is rarely whether imagery exists somewhere in an archive. It is whether they can task a satellite over their asset, at the resolution they need, with priority over other customers, and receive the data under terms their compliance team accepts.",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "Pace raises the diligence bar",
+          "kind": "p",
+          "text": "That is why the shift from selling imagery to selling capacity changes the procurement conversation. A buyer comparing archive prices per square kilometre is asking yesterday's question. The questions that matter now are contractual and operational. What tasking priority does the customer actually hold, and what happens when two customers want the same pass? Who owns the imagery and the archive it creates, and can it be shared with insurers, lenders, auditors or regulators? How is data delivered and secured, and under which jurisdiction? What latency is committed, how are cloudy or failed collects handled, and what continuity is promised if a satellite is delayed, degraded or lost? None of these questions has a universal answer, and none should be assumed from a brochure. They are precisely the points on which dedicated-capacity offers differ.",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "The signal in the shipment",
+          "kind": "p",
+          "text": "The pace is the other half of the story. Planet has just finished commissioning the 21 satellites it launched in the third quarter, including Pelican-12 in October — and two months later is shipping two more Gen 2 Pelicans. Its Berlin facility, opened this autumn, is designed to produce up to 60 Pelicans a year, with more launches planned for 2027. That cadence changes what customers can ask for: replacement capacity and delivery in months, not programme cycles. It also raises the diligence bar: shipment to a launch site is a milestone, not yet a service, until commissioning and sustained tasking are demonstrated in orbit.",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "Buying assured access",
+          "kind": "p",
+          "text": "Fifteen satellites on a truck to Vandenberg will not, by themselves, change any Hong Kong balance sheet. But the structure of the shipment is a clear signal. Daily monitoring, specialised measurement and dedicated high-resolution capacity are converging into a single procurement decision, and the customers moving first — in Japan and in Europe — are buying assured access and control, not pictures. Asia-Pacific insurers, energy groups, ports and infrastructure owners who still buy satellite data as an occasional image purchase should expect their competitors, and eventually their regulators and counterparties, to ask why.",
+          "items": []
+        }
+      ]
+    }
+  },
   "resources/metop-sg-b1-weather-data-infrastructure": {
     "zh-hk": {
       "category": "觀點",
@@ -6097,6 +6242,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "intro": "透過示範案例、白皮書、FAQ、樣本報告及方法論，評估您的關注區域、更新需求、驗證方法與交付邊界，為試點及採購準備可核查的問題。",
     "items": [
       {
+        "type": "觀點",
+        "date": "2026-12-19",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "十五顆衛星，三種生意：買家買的是產能",
+        "desc": "# 十五顆衛星，三種生意：買家買的是產能",
+        "href": "resources/planet-15-satellites-dedicated-capacity"
+      },
+      {
       "type": "觀點",
       "date": "2026-12-18",
       "readTime": "5 分鐘",
@@ -6382,6 +6536,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-19",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "Fifteen Satellites, Three Businesses: Capacity Is the Product",
+        "desc": "# Fifteen Satellites, Three Businesses: Capacity Is the Product",
+        "href": "resources/planet-15-satellites-dedicated-capacity"
+      },
       {
       "type": "Perspective",
       "date": "2026-12-18",

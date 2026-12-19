@@ -48,6 +48,7 @@ const PATHS = [
   "/resources/satellite-data-transport-bottleneck",
   "/resources/taijing-6-sar-deformation-monitoring",
   "/resources/metop-sg-b1-weather-data-infrastructure",
+  "/resources/planet-15-satellites-dedicated-capacity",
   "/ai-facts",
   "/contact",
   "/privacy",
@@ -81,6 +82,7 @@ const LAST_MODIFIED: Record<string, string> = {
   "/resources/satellite-data-transport-bottleneck": "2026-12-16",
   "/resources/taijing-6-sar-deformation-monitoring": "2026-12-17",
   "/resources/metop-sg-b1-weather-data-infrastructure": "2026-12-18",
+  "/resources/planet-15-satellites-dedicated-capacity": "2026-12-19",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {

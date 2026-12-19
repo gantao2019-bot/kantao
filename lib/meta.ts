@@ -375,6 +375,17 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
       "description": "Blue Origin raised over $10 billion at a $140 billion valuation, with Amazon, Nvidia and OpenAI joining. The money targets launch cadence and orbital AI."
     }
   },
+
+  "resources/planet-15-satellites-dedicated-capacity": {
+    "zh-hk": {
+      "title": "十五顆衛星三種生意：買的是專屬產能 | KANTAO",
+      "description": "Planet 12月18日運送15顆衛星往發射場，包括首顆供專屬客戶的30厘米級 Pelican。為何買家如今買的是產能，而不只是影像。"
+    },
+    "en": {
+      "title": "Planet Ships 15 Satellites: Capacity Is the Product | KANTAO",
+      "description": "Planet shipped 15 satellites on 18 Dec, including its first 30 cm Pelican for a dedicated customer. Why buyers now purchase capacity, not just imagery."
+    }
+  },
   "resources/metop-sg-b1-weather-data-infrastructure": {
     "zh-hk": {
       "title": "Metop-SG-B1發射叫停：氣象數據是基礎設施 | KANTAO",
