@@ -376,6 +376,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
     }
   },
 
+  "resources/sar-analytics-night-cloud-monitoring": {
+    "zh-hk": {
+      "title": "雷達影像自動判讀：夜裡雲下持續監測｜KANTAO",
+      "description": "Vantor 將於2027年1月把 SATIM 雷達影像自動判讀整合進 Sentry。全天候監測正由買影像，變成買一套工作流程。"
+    },
+    "en": {
+      "title": "SAR Analytics: Seeing Through Night and Cloud | KANTAO",
+      "description": "Vantor will add SATIM's automated SAR analysis to Sentry in Jan 2027. Why all-weather monitoring is becoming a workflow, not an image purchase."
+    }
+  },
   "resources/planet-15-satellites-dedicated-capacity": {
     "zh-hk": {
       "title": "十五顆衛星三種生意：買的是專屬產能 | KANTAO",

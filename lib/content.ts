@@ -3041,6 +3041,184 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
       }
   },
 
+  "resources/sar-analytics-night-cloud-monitoring": {
+    "zh-hk": {
+      "category": "觀點",
+      "title": "夜裡和雲下也要看見：雷達判讀走進監測工作流程",
+      "intro": "光學衛星影像有一個明顯弱點：它需要日光，也需要大致晴朗的天空。對要盯船舶動向的港口營運商、要評估颱風登陸影響的保險公司，或要在風暴後檢查偏遠設施的基建業主來說，資訊最關鍵的時刻，往往正是光學影像最難取得的時刻。12月17日宣布的一項合作，正是衝著這個缺口而來。",
+      "date": "2026-12-20",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "關注全天候監測的港口、航運、保險、能源、物流及基建團隊，以及香港及亞太讀者。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至2026年12月20日的公開報道，不構成投資、法律或技術建議。Sentry 雷達自動判讀為供應商公布的計劃功能，預計2027年1月推出，性能與條款以供應商公布為準，並可能變更。包括KANTAO在內的區內服務商，託管模型推論仍在準備階段，未屬正式上線服務。",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "Vantor 與 SATIM 的整合",
+          "kind": "p",
+          "text": "Vantor 表示，將透過與波蘭公司 SATIM 的整合，把合成孔徑雷達（SAR）影像的自動判讀加入其 AI 持續監測方案 Sentry。SATIM 專門從事雷達影像的自動分析。SAR 是一種主動式雷達技術：衛星不是記錄反射的陽光，而是主動發射微波脈衝，再以回波拼出影像。正因如此，雷達影像可以在夜間和厚雲之下採集——這些正是普通相機無能為力的條件。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "真正重要的是判讀層",
+          "kind": "p",
+          "text": "商業上真正重要的，不是雷達本身，而是判讀這一層。Sentry 用戶此前已可透過 Vantor 與 Umbra 的既有合作訂購和查看雷達影像；做不到的，是讓系統自動把影像中的目標找出來。按公布內容，SATIM 的 OREC 引擎將在雷達影像中自動偵測和分類數以百計不同類型的船舶、飛機和地面車輛，把用戶目前要靠人手完成的工作自動化。Vantor 表示，這項功能將於2027年1月在 Sentry 上線——這是計劃中的推出時間，並非今日已經可用的服務。",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "進入同一個工作流程",
+          "kind": "p",
+          "text": "Sentry 本身由 Vantor 的 Tensorglobe 平台驅動，按公司描述，可同時監測數以千計的地點，包括港口、機場和關鍵基礎設施；它把自動衛星任務排程與 AI 結合，新影像一到便即時分析，偵測目標、識別變化、生成報告，並標記需要人工覆核的活動。把雷達自動判讀加進來，等於讓 SAR 進入與光學影像相同的工作流程，而不是留作一個要分析員另外打開、解讀、再人手對照的獨立產品。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "瓶頸在人力，不只在採集",
+          "kind": "p",
+          "text": "這一點才是真正的重點。正如 SATIM 行政總裁 Jacek Strzelczyk 在公布中所說，監測的地點越多、頻率越高，產生的影像就越多，但負責覆核的分析員並不會隨之增加。持續監測的瓶頸很少只在採集本身，而在把採集結果變成決策所需的人力時間。監測計劃每多加一種傳感器——光學、雷達、熱紅外、訊號——這份負擔便成倍增加，除非偵測和分類能夠自動化，結果進入同一條隊列、同一套警報和同一條審計軌跡。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "香港與亞太的具體場景",
+          "kind": "p",
+          "text": "對香港和亞太區讀者而言，應用場景十分具體。本區的港口、航道和能源碼頭要在季候風雲層和颱風季節中運作，而這正是光學重訪最不可靠的時候。承保海事、能源和財產風險的保險及再保險公司，需要知道船舶有否移動、設施有否停運、活動有否恢復——這類證據若不必等到下一個晴朗的早晨，價值便高得多。物流集團、機場營運商和分散式基建的業主面對同一道算術：漏掉一次變化的代價通常大於影像本身的成本，但靠分析員逐張人手覆核每一次採集，根本無法擴展規模。",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "雷達不是光學的替代品",
+          "kind": "p",
+          "text": "這並不意味雷達可以取代光學影像。雷達影像與照片的呈現方式不同，解讀較不直觀，分類表現亦取決於目標類型、幾何條件和環境。公布稱 OREC 的偵測和分類準確度高，但與任何供應商的說法一樣，買家應追問：準確度如何量度、用甚麼數據量度、誤報率是多少。一套產生無人信任之警報的監測流程，比沒有警報更差，因為它消耗的正是它本應節省的分析員時間。",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "五項盡職審查",
+          "kind": "p",
+          "text": "由此可以整理出一份實用的盡職審查清單，適用於任何採購全天候監測的機構，不論身在香港還是其他地方。第一，工作流程：光學與雷達的偵測結果是否進入同一個系統、同一套地點定義和報告格式，還是兩條分開的資訊流？第二，證據鏈：分析員能否由一則警報點回底層採集、其時間和傳感器，並把記錄匯出給保險公司、貸款方、核數師或監管機構？第三，表現：對買家真正關心的目標類別，在與買家場地相近的條件下，偵測率和誤報率有甚麼實證？第四，任務排程與延遲：雲層籠罩時，雷達採集多快可以排程和交付，客戶相對其他需求享有甚麼優先次序？第五，數據權利：影像和衍生偵測結果歸誰所有，可以與誰分享？",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "由賣影像到賣受監測地點",
+          "kind": "p",
+          "text": "Vantor 與 SATIM 的整合，是其中一家供應商對這些問題的答案，預計1月推出。更廣泛的訊號是結構性的。地球觀測正由「賣影像」轉向「賣受監測的地點」：一份明確的資產清單，跨傳感器持續盯守，自動偵測，由人覆核例外情況，而不是逐個像素看原始影像。仍以偶爾買一張圖片的方式採購衛星數據的買家——只用光學、看天氣行事——應預期自己能拿出的證據，與競爭對手、交易對手和監管機構假設他們應知的事情之間，差距會愈來愈大。",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "不是持續監測，而是好天氣抽樣",
+          "kind": "p",
+          "text": "夜晚和雲層在亞洲不是邊緣情況，而是半個日曆和大半的天氣。日落便停、一下雨便停的監測，不是持續監測，而是好天氣抽樣。這個行業如今正按此建造產品，並按此定價。",
+          "items": []
+        },
+        {
+          "n": "10",
+          "heading": "資料來源",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "Vantor / SATIM，《Vantor and SATIM Partner to Expand Space-based Monitoring at Night and Through Clouds》，Business Wire，2026年12月17日。https://www.morningstar.com/news/business-wire/20261217202873/vantor-and-satim-partner-to-expand-space-based-monitoring-at-night-and-through-clouds",
+            "Satellite Evolution，《Vantor and SATIM partner to expand space-based monitoring at night and through clouds》，2026年12月18日。https://www.satelliteevolution.com/post/vantor-and-satim-partner-to-expand-space-based-monitoring-at-night-and-through-clouds"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "category": "Perspective",
+      "title": "Seeing Through Night and Cloud: SAR Analytics Joins the Monitoring Workflow",
+      "intro": "Optical satellite imagery has an obvious weakness: it needs daylight and a reasonably clear sky. For a port operator watching vessel movements, an insurer assessing a typhoon landfall, or an infrastructure owner checking a remote site after a storm, the moment information matters most is often the moment optical imagery is least available. A partnership announced on 17 December speaks directly to that gap.",
+      "date": "2026-12-20",
+      "readTime": "5 min read",
+      "audienceLabel": "Who this is for",
+      "audience": "Port, shipping, insurance, energy, logistics and infrastructure teams in Hong Kong and Asia-Pacific evaluating all-weather monitoring.",
+      "boundaryLabel": "Disclaimer",
+      "boundary": "For general information only, summarising public reporting as of 20 December 2026. Not investment, legal or technical advice. Automated SAR analysis in Sentry is a planned vendor capability due in January 2027; performance and terms are as described by the vendor and may change. Hosted model inference by regional providers including KANTAO remains in preparation and is not a live service.",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "The Vantor–SATIM integration",
+          "kind": "p",
+          "text": "Vantor said it will add automated synthetic aperture radar (SAR) imagery analysis to Sentry, its AI-powered persistent monitoring solution, through an integration with SATIM, a Polish company specialising in automated SAR analysis. SAR is an active radar technique: instead of recording reflected sunlight, the satellite transmits microwave pulses and builds an image from the echoes. That is why radar imagery can be collected at night and through heavy cloud cover, conditions that defeat conventional cameras.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "The analysis layer is the point",
+          "kind": "p",
+          "text": "The technical detail that matters commercially is not the radar itself, but the analysis layer. Sentry users could already order and view SAR imagery through Vantor's existing partnership with Umbra; what they could not do was have the objects in that imagery found for them automatically. According to the announcement, SATIM's OREC engine will detect and classify hundreds of different types of vessels, aircraft and ground vehicles in SAR imagery, automating work that users currently perform manually. Vantor says the capability will be available in Sentry in January 2027 — a planned release date, not a live service today.",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "One workflow, not a separate product",
+          "kind": "p",
+          "text": "Sentry itself, powered by Vantor's Tensorglobe platform, is described as monitoring thousands of sites simultaneously — ports, airfields and critical infrastructure among them — combining automated satellite tasking with AI that analyses new imagery as it arrives, detects objects, identifies changes, generates reports and flags activity for review. Adding automated radar analysis puts SAR into the same workflow as optical imagery, rather than leaving it as a separate product that an analyst must open, interpret and reconcile by hand.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "The bottleneck is analyst time",
+          "kind": "p",
+          "text": "That last point is the real story. As SATIM's chief executive Jacek Strzelczyk put it in the announcement, monitoring more sites more often generates more imagery, but not more analysts to review it. The bottleneck in persistent monitoring is rarely collection alone; it is the human time required to turn collections into decisions. Every additional sensor type added to a monitoring programme — optical, radar, thermal, signals — multiplies that burden unless detection and classification are automated and the results arrive in one queue, with one set of alerts and one audit trail.",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "Concrete cases in Hong Kong and Asia-Pacific",
+          "kind": "p",
+          "text": "For Hong Kong and Asia-Pacific readers, the use cases are concrete. The region's ports, shipping lanes and energy terminals operate through monsoon cloud and typhoon season, precisely when optical revisit is least reliable. Insurers and reinsurers underwriting marine, energy and property risk need to know whether vessels moved, whether a facility shut down, and whether activity resumed — evidence that is far more valuable when it does not wait for the next clear morning. Logistics groups, airport operators and owners of dispersed infrastructure face the same arithmetic: the cost of a missed change is usually larger than the cost of the imagery, but the cost of analysts manually reviewing every collection does not scale.",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "SAR is not a replacement for optical",
+          "kind": "p",
+          "text": "None of this makes SAR a replacement for optical imagery. Radar images look different from photographs, interpretation is less intuitive, and classification performance depends on the object types, geometries and conditions involved. The announcement claims high accuracy for OREC's detection and classification, but, as with any vendor claim, buyers should ask how that accuracy was measured, on what data, and with what false-alarm rate. A monitoring workflow that generates alerts nobody trusts is worse than no alerts at all, because it consumes the scarce analyst time it was meant to save.",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "A five-point diligence list",
+          "kind": "p",
+          "text": "That suggests a practical diligence list for any organisation buying all-weather monitoring, in Hong Kong or elsewhere. First, workflow: do optical and radar detections arrive in the same system, with the same site definitions and reporting, or as separate feeds? Second, evidence: can an analyst click from an alert back to the underlying collection, its time and its sensor, and export that record for an insurer, lender, auditor or regulator? Third, performance: what detection and false-alarm rates are demonstrated for the object classes the buyer actually cares about, in conditions resembling the buyer's sites? Fourth, tasking and latency: when cloud closes in, how quickly can a radar collection be tasked and delivered, and what priority does the customer hold against competing demand? Fifth, data rights: who owns the imagery and the derived detections, and who may they be shared with?",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "From selling images to selling monitored sites",
+          "kind": "p",
+          "text": "The Vantor–SATIM integration is one vendor's answer to those questions, due in January. The broader signal is structural. Earth observation is moving from selling images to selling monitored sites: a defined list of assets, watched continuously across sensor types, with automated detection and a human reviewing exceptions rather than raw pixels. Buyers who still procure satellite data as occasional picture purchases — optical only, weather permitting — should expect a growing gap between what they can evidence and what competitors, counterparties and regulators will assume they know.",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "Fair-weather sampling is not persistent monitoring",
+          "kind": "p",
+          "text": "Night and cloud are not edge cases in Asia. They are half the calendar and much of the weather. Monitoring that stops at sunset or at the first rain band is not persistent monitoring; it is fair-weather sampling. The industry is now building, and pricing, accordingly.",
+          "items": []
+        },
+        {
+          "n": "10",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "Vantor / SATIM, \"Vantor and SATIM Partner to Expand Space-based Monitoring at Night and Through Clouds\", Business Wire, 17 December 2026. https://www.morningstar.com/news/business-wire/20261217202873/vantor-and-satim-partner-to-expand-space-based-monitoring-at-night-and-through-clouds",
+            "Satellite Evolution, \"Vantor and SATIM partner to expand space-based monitoring at night and through clouds\", 18 December 2026. https://www.satelliteevolution.com/post/vantor-and-satim-partner-to-expand-space-based-monitoring-at-night-and-through-clouds"
+          ]
+        }
+      ]
+    }
+  },
   "resources/planet-15-satellites-dedicated-capacity": {
     "zh-hk": {
       "category": "觀點",
@@ -6243,6 +6421,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-20",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "夜裡和雲下也要看見：雷達判讀走進監測工作流程",
+        "desc": "光學衛星影像有一個明顯弱點：它需要日光，也需要大致晴朗的天空。對要盯船舶動向的港口營運商、要評估颱風登陸影響的保險公司，或要在風暴後檢查偏遠設施的基建業主來說，資訊最關鍵的時刻，往往正是光學影像最難取得的時刻。12月17日宣布的一項合作，正是衝著這個缺口而來。",
+        "href": "resources/sar-analytics-night-cloud-monitoring"
+      },
+      {
+        "type": "觀點",
         "date": "2026-12-19",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -6536,6 +6723,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-20",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "Seeing Through Night and Cloud: SAR Analytics Joins the Monitoring Workflow",
+        "desc": "Optical satellite imagery has an obvious weakness: it needs daylight and a reasonably clear sky. For a port operator watching vessel movements, an insurer assessing a typhoon landfall, or an infrastructure owner checking a remote site after a storm, the moment information matters most is often the moment optical imagery is least available. A partnership announced on 17 December speaks directly to that gap.",
+        "href": "resources/sar-analytics-night-cloud-monitoring"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-19",
