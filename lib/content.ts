@@ -3041,6 +3041,404 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
       }
   },
 
+  "resources/jsat-penguin-owning-tasking": {
+    "zh-hk": {
+      "category": "觀點",
+      "title": "通訊營運商，買下自己的眼睛",
+      "intro": "一顆還未升空的衛星，有時比已在軌的更能說明行業走向。12月21日，SKY Perfect JSAT 宣布，旗下新一代地球觀測衛星系列的首顆衛星 JSAT Penguin-1 已完成出廠前檢查，並運往加州范登堡太空軍基地，準備搭乘 SpaceX 即將執行的 Transporter-19 共乘任務升空。這顆衛星向 Planet Labs 採購，將由集團旗下 JSAT Beyond Innovation LLC 持有。",
+      "date": "2026-12-22",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "評估專屬衛星容量與調度權的保險、港口、基建及政府相關團隊，以及香港及亞太讀者。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至2026年12月22日的公開報道，不構成投資、法律或技術建議。JSAT Penguin-1 尚未發射，星座計劃、規格與服務條款以營運商公布為準，並可能變更。包括KANTAO在內的區內服務商，託管模型推論仍在準備階段，未屬正式上線服務。",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "名字背後的商業決定",
+          "kind": "p",
+          "text": "名字取得輕鬆。公司解釋，企鵝習慣群體協作，正如星座中的多顆衛星共同觀測地球；而供應商 Planet 一向以鳥類為衛星命名。名字背後的商業決定卻一點不輕鬆。SKY Perfect JSAT 以衛星通訊起家，如今選擇自有地球觀測衛星，並計劃在首顆之後繼續擴充，組建自己的星座，而不是只轉售別人拍下的影像。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "公開規格與同批衛星",
+          "kind": "p",
+          "text": "公開規格很簡潔：質量 250 公斤、30 厘米級解像度，收納狀態下高約一米多。Planet 三天前的公告提供了有用的背景：同一批運往范登堡的，還有兩顆第二代 Pelican 衛星，其中首顆正是為 SKY Perfect JSAT 集團建造；另有負責甲烷與二氧化碳監測的高光譜衛星 Tanager-3，以及一批支援 Planet 每日全球監測的小型 SuperDove。換言之，同一班共乘火箭上，載著對同一個問題的幾種不同答案：按自己的時間表看地球，究竟值多少？",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "優先權才是主題",
+          "kind": "p",
+          "text": "這個問題，才是「企鵝」公告的真正主題。影像本身愈來愈像大宗商品：存檔深厚、調度平台齊備，一名在香港的分析師，要買區內任何港口、工業區或海岸線近期的高解像度影像，並不困難。真正難以在貨架上買到的，是優先權——當颱風登陸、橋樑出現異常位移，或客戶要求在指定時段內拍下指定地點時，你的需求是排在隊伍最前面，還是只是排進隊伍裡。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "賣的是觀測過程的控制權",
+          "kind": "p",
+          "text": "SKY Perfect JSAT 公布的目標正指向這一點。集團希望在「需要觀測的時間和地點」提供高解像度觀測；隨星座擴大，對特定地區作更頻密的覆蓋；並以靈活的衛星操作，在正確時機拍下目標。它還希望提供一體化服務，由衛星調度、影像獲取，一路做到數據分析與應用，面向災害應對、基礎設施監測，以及安全與防務。仔細讀，這不是賣照片的計劃，而是賣「觀測過程的控制權」，再附上分析。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "Planet 的星座服務生意",
+          "kind": "p",
+          "text": "Planet 一方，則正在把供應這種控制權做成一門生意。其 Constellation Services 模式為客戶提供專屬 Pelican 容量，直至完整星座擁有權，公司稱這是比自行研建更快的自有能力之路。Planet 提到已與日本、瑞典、德國簽訂支援國家安全需求的衛星服務協議，其柏林新廠房設計年產最多 60 顆 Pelican。無論是否接受這套行銷語言，產業訊號都很清楚：高解像度衛星正變成一條可量產的產品線，買家是打算營運它們的營運商與政府，不再只是發明它們的公司。",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "市場分成兩層",
+          "kind": "p",
+          "text": "對香港與亞太讀者而言，啟示不是每家保險公司、港口營運商或基建基金都該買衛星——大多數不應該。啟示是市場正在分成兩層：一層買影像與分析服務，競爭在詮釋能力；另一層買「有保證的使用權」——專屬容量、調度權、數據控制——競爭在確定性。「企鵝」計劃屬於第二層，它的進展，將是檢驗這種確定性價值的一個好試金石，尤其當買家是商業營運商而非政府的時候。",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "已發生與未發生",
+          "kind": "p",
+          "text": "同時也要分清甚麼已發生、甚麼未發生。Penguin-1 通過了出廠檢查並已付運，但尚未發射。SKY Perfect JSAT 對後續步驟說得很明確：先做初步健康與安全檢查，再進行校準，然後獲取並驗證觀測數據，其後再添置更多衛星。星座在這些步驟完成之前只是一個承諾；要等第二、第三顆衛星入軌並協同工作，才成為真正的能力。任何買家評估同類方案時，都應把這條次序放在心上，問清楚眼前的提案究竟走到哪一步。",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "實務問題",
+          "kind": "p",
+          "text": "實務問題由此而來。當兩個客戶同時需要同一顆衛星，誰掌握調度優先權，又如何以文件訂明？原始數據與衍生產品歸誰所有，能否未經額外許可便分享予保險公司、貸款方或監管機構？在影像被用於工程或理賠決定之前，會提供甚麼校準與驗證證據？衛星與地面系統日常由誰營運；若一顆衛星故障或在替代衛星升空前退役，服務連續性如何保障？這些問題都不會出現在解像度數字裡，卻決定了「有保證的使用權」是否真實。",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "亞太的再平衡",
+          "kind": "p",
+          "text": "對這個地區而言，還有更廣的一層。亞太從不缺觀測自身的理由：颱風與洪水、繁忙航道、填海海岸、老化基建，以及集中在高風險地帶的受保資產。過去，覆蓋本區的觀測能力多由區外擁有、按景購買。JSAT Penguin 這類計劃顯示一種漸進的再平衡：區內營運商開始自有至少部分所依賴的容量，並把衛星調度視為一項營運資產。",
+          "items": []
+        },
+        {
+          "n": "10",
+          "heading": "結語",
+          "kind": "p",
+          "text": "正如公司不無幽默地指出，企鵝不會飛。但一群企鵝有組織、有耐性，總能到達要去的地方。這恰好形容地球觀測的走向：由單顆明星衛星，轉向艦隊、隊列與優先權。價值將愈來愈不屬於擁有最銳利相機的人，而屬於能保證在關鍵時刻拍到正確地點的正確影像——並在事後證明這幅影像值得信任的人。",
+          "items": []
+        },
+        {
+          "n": "11",
+          "heading": "資料來源",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "SKY Perfect JSAT Corporation, \"SKY Perfect JSAT Names Its Next-Generation Earth Observation Satellite 'JSAT Penguin'\", 21 December 2026. https://en.skyperfectjsat.space/en/news/20261221",
+            "Planet Labs PBC, \"Planet Ships Pelican-13, Pelican-14, Tanager-3, and Flock 4K to Launch Site\", 18 December 2026. https://investors.planet.com/news/news-details/2026/Planet-Ships-Pelican-13-Pelican-14-Tanager-3-and-Flock-4K-to-Launch-Site/default.aspx"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "category": "Perspective",
+      "title": "A Communications Operator Buys Its Own Eyes",
+      "intro": "A satellite that has not yet launched can still tell you where an industry is going. On 21 December, SKY Perfect JSAT announced that JSAT Penguin-1, the first in a new series of Earth observation satellites, had completed its pre-shipment inspection and been sent to Vandenberg Space Force Base in California. It is due to fly on SpaceX's upcoming Transporter-19 rideshare mission. The satellite was procured from Planet Labs and will be owned by JSAT Beyond Innovation LLC, a SKY Perfect JSAT Group company.",
+      "date": "2026-12-22",
+      "readTime": "5 min read",
+      "audienceLabel": "Who this is for",
+      "audience": "Insurance, port, infrastructure and government-related teams in Hong Kong and Asia-Pacific evaluating dedicated satellite capacity and tasking rights.",
+      "boundaryLabel": "Disclaimer",
+      "boundary": "For general information only, summarising public reporting as of 22 December 2026. Not investment, legal or technical advice. JSAT Penguin-1 has not yet launched; constellation plans, specifications and service terms are as described by the operators and may change. Hosted model inference by regional providers including KANTAO remains in preparation and is not a live service.",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "The business decision behind the name",
+          "kind": "p",
+          "text": "The name is light — penguins cooperate in groups, much as constellation satellites work together, and Planet has a tradition of naming spacecraft after birds. The business decision underneath is not. SKY Perfect JSAT built its name in satellite communications. It is now choosing to own Earth observation spacecraft, expand the series beyond the first unit, and build a constellation of its own rather than simply reselling imagery collected by others.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "Published specification and the same shipment",
+          "kind": "p",
+          "text": "The published specification is concise: a mass of 250 kilograms and 30 cm-class resolution. Planet's announcement three days earlier adds context: the same shipment included two second-generation Pelican satellites, the first built for the SKY Perfect JSAT Group, alongside Tanager-3, a hyperspectral spacecraft for methane monitoring, and smaller SuperDoves for daily global monitoring. One rideshare, in other words, carries several answers to the same question: what is it worth to look at the Earth on your own schedule?",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "Priority is the real subject",
+          "kind": "p",
+          "text": "That question is the real subject of the Penguin announcement. Imagery itself is increasingly a commodity. Archives are deep, tasking marketplaces exist, and a competent analyst in Hong Kong can buy a recent high-resolution scene of almost any port, industrial estate or coastline in the region. What cannot be bought off the shelf so easily is priority: the assurance that when a typhoon makes landfall, a bridge shows unexpected movement, or a client needs a specific site imaged inside a specific window, your request goes to the front of the queue rather than into it.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "Selling control over the observing process",
+          "kind": "p",
+          "text": "SKY Perfect JSAT's stated aims point exactly there. The group says it wants high-resolution observation \"when and where observations are needed\", more frequent coverage of specific areas as the constellation grows, and agile operations that capture target locations at the right time. It also wants an integrated offer, from tasking and image acquisition through to data analysis and use, aimed at disaster response, infrastructure monitoring, and security and defence. Read carefully, that is not a plan to sell pictures. It is a plan to sell control over the observing process, with analysis attached.",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "Planet's constellation-services business",
+          "kind": "p",
+          "text": "Planet is building a business around supplying that control. Its Constellation Services model offers dedicated Pelican capacity up to full constellation ownership, which it describes as a faster route to sovereign capability than building independently. It cites agreements supporting national security needs in Japan, Sweden and Germany, and a Berlin facility designed to produce up to 60 Pelicans a year. The industrial signal is clear: high-resolution satellites are becoming a manufactured product line, ordered by operators and governments that intend to run them.",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "A market separating into two tiers",
+          "kind": "p",
+          "text": "For Hong Kong and Asia-Pacific readers, the lesson is not that every insurer, port operator or infrastructure fund should buy a satellite. Most should not. The lesson is that the market is separating into two tiers. In one tier, customers buy imagery and analytics as a service, and compete on interpretation. In the other, customers buy assured access — dedicated capacity, tasking rights, data control — and compete on certainty. The Penguin programme sits in the second tier, and its progress will be a useful test of how much that certainty is worth when the buyer is a commercial operator rather than a government.",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "What has and has not happened",
+          "kind": "p",
+          "text": "It is also worth being precise about what has and has not happened. Penguin-1 has passed a factory inspection and been shipped. It has not launched, and SKY Perfect JSAT is explicit about the sequence that follows: initial health and safety checks, then calibration, then acquisition and validation of observation data, with additional satellites to follow. A constellation is a promise that only becomes a capability after those steps, and after the second and third spacecraft are in orbit and working together. Buyers evaluating similar offers from any vendor should hold that sequence in mind and ask where, exactly, a given proposal sits on it.",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "The practical questions",
+          "kind": "p",
+          "text": "The practical questions follow from there. Who controls tasking when two customers want the same satellite at the same time, and how is that priority documented? Who owns the raw data and the derived products, and can they be shared with an insurer, lender or regulator without further permission? What calibration and validation evidence will be provided before the imagery is relied on for engineering or claims decisions? Who operates the spacecraft and the ground segment day to day, and what happens to service continuity if a satellite fails or reaches end of life before its replacement flies? None of these questions appears in a resolution figure, and all of them determine whether assured access is real.",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "A gradual rebalancing in Asia-Pacific",
+          "kind": "p",
+          "text": "There is a wider point for this region. Asia-Pacific has no shortage of reasons to observe itself: typhoons, floods, dense shipping lanes, reclaimed coastlines and insured assets in exposed places. Much of the observing capacity over the region has historically been owned elsewhere and bought by the scene. Programmes like JSAT Penguin suggest a gradual rebalancing, in which regional operators own part of the capacity they depend on and treat tasking as an operational asset.",
+          "items": []
+        },
+        {
+          "n": "10",
+          "heading": "Conclusion",
+          "kind": "p",
+          "text": "A penguin, as the company cheerfully notes, cannot fly. But a group of them, organised and persistent, gets where it needs to go. That is a fair description of where Earth observation is heading: away from single heroic spacecraft and towards fleets, queues and priorities. The value will belong less to whoever owns the sharpest camera, and more to whoever can guarantee the right image, of the right place, at the moment it matters — and prove afterwards that it can be trusted.",
+          "items": []
+        },
+        {
+          "n": "11",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "SKY Perfect JSAT Corporation, \"SKY Perfect JSAT Names Its Next-Generation Earth Observation Satellite 'JSAT Penguin'\", 21 December 2026. https://en.skyperfectjsat.space/en/news/20261221",
+            "Planet Labs PBC, \"Planet Ships Pelican-13, Pelican-14, Tanager-3, and Flock 4K to Launch Site\", 18 December 2026. https://investors.planet.com/news/news-details/2026/Planet-Ships-Pelican-13-Pelican-14-Tanager-3-and-Flock-4K-to-Launch-Site/default.aspx"
+          ]
+        }
+      ]
+    }
+  },
+  "resources/insar-foundation-model-ground-motion": {
+    "zh-hk": {
+      "category": "觀點",
+      "title": "AI學會看地面如何移動，而不只是它長甚麼樣",
+      "intro": "大多數為地球觀測而建的人工智能，學的是影像。它們被訓練去辨認海岸線、屋頂、船隻、農田和道路——也就是地表從上空看起來的樣子。本週發布的一個模型，起點完全不同。它不學外觀，它學移動。",
+      "date": "2026-12-21",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "關注地面形變監測的基建、保險、融資及資產管理團隊，以及香港及亞太讀者。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至2026年12月21日的公開報道與論文，不構成投資、法律或技術建議。InFORM 為研究模型，性能與適用範圍以作者公布為準；任何災害或損壞評估用途須先以獨立紀錄驗證。包括KANTAO在內的區內服務商，託管模型推論仍在準備階段，未屬正式上線服務。",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "InFORM 模型",
+          "kind": "p",
+          "text": "來自弗吉尼亞理工大學及合作機構的研究人員，發布了名為 InFORM 的模型，全名是 InSAR Foundation Model for Observation and Risk Monitoring（用於觀測與風險監測的 InSAR 基礎模型）。根據 12 月 15 日上載 arXiv、並於 12 月 20 日被報道的論文，該模型以約 5.75 億條 InSAR 位移時間序列訓練——即地面上個別測點隨時間移動的長期紀錄。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "InSAR 的難題",
+          "kind": "p",
+          "text": "InSAR，即干涉合成孔徑雷達，透過比較重複的雷達衛星觀測來量度地面形變。它早已用於追蹤城市沉降、斜坡與斷層移動、火山形變，以及基建緩慢的沉降。困難從來不是取得一次量度，而是如何理解數以百萬計參差不齊、時有中斷的歷史紀錄——它們在不同地方、為不同目的記錄，存放在本來就不是為互通而設計的檔案庫裏。",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "模型如何訓練",
+          "kind": "p",
+          "text": "這正是 InFORM 想解決的問題。模型是一個緊湊的 Transformer，主版本約有 490 萬個參數，另有一個 58 萬參數的輕量版本；訓練方式是遮起一段位移歷史的其中一部分，讓模型學習填補。訓練數據涵蓋八個形變領域，包括城市、海岸、火山、地震帶和受沉降影響的乾旱地區，來源包括歐洲地面運動服務（European Ground Motion Service）和 COMET LiCSAR 等。模型為每條時間序列輸出一組緊湊的數字表示——實際上，就是該測點如何移動的「指紋」。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "一套編碼器，多項任務",
+          "kind": "p",
+          "text": "研究團隊表示，同一套編碼器其後可用於多項任務：重建缺失的觀測、預測未來的位移、把移動模式相近的地點分組，以及偵測行為在何時改變。這一點重要，是因為地面形變工作通常是逐個項目度身訂造的：一個城市的沉降研究、一條走廊的斜坡研究、一個地區的斷層研究，往往由專家各自從零開始。如果移動方式能有一套共享的表示方法，並且經得起驗證，這些研究便有機會更容易互相比較、起步成本也更低。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "測試結果與限制",
+          "kind": "p",
+          "text": "已報道的測試結果令人鼓舞，但限制也很清楚。在未被納入預訓練的卡斯卡迪亞俯衝帶，模型在六組未見過的 Sentinel-1 數據集上，預測誤差為 4.85 至 4.93 毫米；與「假設不變」的簡單預測相比，180 天的誤差改善 10.6%，365 天改善 17.2%，但 90 天則未有改善。在里奇克萊斯特（Ridgecrest），模型在未獲提供事件標籤的情況下，偵測到的最強變化點中，有 69.4% 落在 2019 年地震前後 30 天內。而在洛杉磯和香港，研究人員利用這些指紋，把移動模式相近的地區分組。",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "香港結果須小心閱讀",
+          "kind": "p",
+          "text": "香港這個結果，值得小心閱讀。它不代表模型已經評估了香港的樓宇、斜坡或填海土地，也不是一個災害預警產品。作者自己說得很清楚：不同領域之間的誤差差異很大；模型目前是逐個地點獨立分析，不考慮鄰近測點；任何用於災害或損壞評估的用途，都必須先以獨立紀錄驗證。在一座密集的垂直城市裏，一個測點可能落在屋頂、路面或斜坡上，驗證這一步不是形式，而是實質工作本身。",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "對亞太資產持有者的意義",
+          "kind": "p",
+          "text": "即便如此，這個方向與香港及亞太區的資產持有者息息相關。區內大量建設位於填海土地、人工斜坡和鬆軟的沿岸地質之上；保險、融資和營運所依賴的資產，其價值都建基於一個假設——地面是不動的。港口、鐵路走廊、隧道、水塘、數據中心和海濱發展項目，都背負着同一個緩慢浮現的問題，而單一次測量無法回答：這個地點在移動嗎？速度多快？是甚麼模式？模式有沒有在改變？InSAR 檔案庫其實已經能協助回答，欠缺的，是一套實用的方法，去篩選極大量的歷史紀錄，先把異常的那些交到人類專家手上。",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "篩選，而非取代專家",
+          "kind": "p",
+          "text": "這種篩選角色，正是 InFORM 一類模型可能站得住的位置——不是取代岩土工程判斷，而是為它排優先次序。基建持有者不需要地圖上每個測點的預測；它需要的是一份站得住腳的短名單：哪些地區的移動方式與同類不同、哪條走廊的模式在某個日期之後改變、哪個地點的歷史與日後需要介入處理的地方相似。這樣使用時，模型的產出是一個分流工具，價值以節省的專家工時和提早發現的問題來衡量，而不是以宣傳式的準確率數字來衡量。",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "買方應問的問題",
+          "kind": "p",
+          "text": "因此，買方應該問一些不時髦的問題。模型在與我們相近的地形上，曾以哪些獨立紀錄驗證——水準測量、GNSS，還是現場儀器？測點如何歸屬到樓宇、地面和斜坡？在雷達回波稀疏或含糊的地方會如何處理？在我們真正用來做規劃的預測期距上，誤差應預期是多少，與簡單假設「維持現狀」相比如何？衍生出的指紋和警示歸誰所有，能否連同原始時間序列一併匯出，交給保險公司、貸款方或審計人員？而當模型標示出一個變化，議定的下一步是甚麼——現場巡查、儀器覆核，還是只是等下一次衛星過境再看？",
+          "items": []
+        },
+        {
+          "n": "10",
+          "heading": "開放與可檢查",
+          "kind": "p",
+          "text": "開放性在這裏有幫助。InFORM 的源代碼以 Apache 2.0 授權在 GitHub 上公開；團隊亦以 CC BY 4.0 發布了約 99 GB（壓縮後）的嵌入數據——須遵守原始 InSAR 數據集的條款——並提供一個可在空間上探索這些數據的檢視工具。這不代表模型已可直接投入生產，但代表它可被檢查。在一個監測宣稱往往難以審核的市場裏，這是一個實質的分別。",
+          "items": []
+        },
+        {
+          "n": "11",
+          "heading": "結語",
+          "kind": "p",
+          "text": "地球觀測常常以「更清晰的影像」來銷售。InFORM 提醒我們，一些最有價值的衛星數據根本不是影像，而是漫長而安靜的變化紀錄。教人工智能大規模閱讀這些紀錄，不會令地面停止移動；但它或許能幫助擁有、承保和維護地面上資產的人，更早察覺。而更早察覺，往往正是省下金錢的地方。",
+          "items": []
+        },
+        {
+          "n": "12",
+          "heading": "資料來源",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "Geoinformatics, \"InFORM: open InSAR foundation model for ground motion\", 20 December 2026. https://www.geoinformatics.com/inform-open-ai-model-learns-from-575-million-insar-time-series/",
+            "Tiwari et al., \"InFORM: InSAR Foundation Model for Observation and Risk Monitoring\", arXiv:2612.24040, submitted 15 December 2026. https://arxiv.org/abs/2612.24040"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "category": "Perspective",
+      "title": "AI Learns How the Ground Moves, Not Just How It Looks",
+      "intro": "Most artificial intelligence built for Earth observation learns from pictures. It is trained to recognise coastlines, rooftops, ships, crops and roads — what the surface looks like from above. A model released this week takes a different starting point. It does not learn appearance at all. It learns movement.",
+      "date": "2026-12-21",
+      "readTime": "5 min read",
+      "audienceLabel": "Who this is for",
+      "audience": "Infrastructure, insurance, lending and asset-management teams in Hong Kong and Asia-Pacific evaluating ground-deformation monitoring.",
+      "boundaryLabel": "Disclaimer",
+      "boundary": "For general information only, summarising public reporting and the cited paper as of 21 December 2026. Not investment, legal or technical advice. InFORM is a research model; performance and scope are as described by its authors, and any hazard or damage-assessment use requires validation against independent records. Hosted model inference by regional providers including KANTAO remains in preparation and is not a live service.",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "The InFORM model",
+          "kind": "p",
+          "text": "Researchers from Virginia Tech and partner institutions have released InFORM, short for InSAR Foundation Model for Observation and Risk Monitoring. According to a paper posted on arXiv on 15 December and reported on 20 December, the model was trained on about 575 million InSAR displacement time series — long records of how individual points on the ground have moved over time.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "The InSAR problem",
+          "kind": "p",
+          "text": "InSAR, or interferometric synthetic aperture radar, compares repeated radar satellite observations to measure ground deformation. It is already used to track subsidence in cities, movement on slopes and faults, volcanic deformation and the slow settling of infrastructure. The difficulty has never been collecting one measurement. It is making sense of millions of uneven, interrupted histories, recorded in different places, for different reasons, in archives that were not designed to work together.",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "How the model is trained",
+          "kind": "p",
+          "text": "That is the problem InFORM is built to address. The model is a compact Transformer — about 4.9 million parameters in its main version, with a lighter 0.58-million-parameter variant — trained by hiding parts of a displacement history and learning to fill them in. Its training data span eight deformation domains, including cities, coasts, volcanoes, earthquake zones and arid areas affected by subsidence, drawing on sources such as the European Ground Motion Service and COMET LiCSAR. The output for each time series is a compact numerical representation: in effect, a fingerprint of how that point has been moving.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "One encoder, several tasks",
+          "kind": "p",
+          "text": "One encoder, the team reports, can then be used for several tasks: reconstructing missing observations, forecasting future displacement, grouping places with similar motion, and detecting when behaviour changed. That matters because ground-motion work is usually bespoke. A subsidence study for one city, a slope study for one corridor and a fault study for one region are typically built separately, by specialists, from scratch. A shared representation of movement could, if it holds up, make those studies easier to compare and cheaper to start.",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "Test results and limits",
+          "kind": "p",
+          "text": "The reported tests are encouraging, with clear limits. In Cascadia, a subduction zone excluded from pretraining, forecasts on six unseen Sentinel-1 datasets had errors of 4.85 to 4.93 millimetres. The model beat a simple no-change forecast by 10.6% at 180 days and 17.2% at 365 days, though not at 90 days. At Ridgecrest, 69.4% of the strongest detected change points fell within 30 days of the 2019 earthquake, without the model being given event labels. And in Los Angeles and Hong Kong, the fingerprints were used to group areas showing similar patterns of motion.",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "Reading the Hong Kong result carefully",
+          "kind": "p",
+          "text": "That Hong Kong result deserves a careful reading. It does not mean the model has assessed Hong Kong's buildings, slopes or reclaimed land, and it is not a hazard product. The authors themselves are explicit: errors vary strongly between domains, the model currently analyses each location on its own without considering neighbouring points, and any use for hazard or damage assessment first needs validation against independent records. In a dense vertical city, where a measurement point may sit on a roof, a road or a slope, that validation step is not a formality. It is the work.",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "What it means for Asia-Pacific asset owners",
+          "kind": "p",
+          "text": "Even so, the direction is relevant to Hong Kong and Asia-Pacific asset owners. The region builds heavily on reclaimed land, cut slopes and soft coastal ground, and it insures, lends against and operates assets whose value depends on ground that is assumed to stay still. Ports, rail corridors, tunnels, reservoirs, data centres and waterfront developments all carry a slow-moving question that a single survey cannot answer: is this site moving, how fast, in what pattern, and is that pattern changing? InSAR archives can already help answer it. What has been missing is a practical way to screen very large numbers of histories and bring the unusual ones to a human expert first.",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "Triage, not a replacement for experts",
+          "kind": "p",
+          "text": "That screening role is where a model like InFORM could earn its place — not replacing geotechnical judgement, but prioritising it. An infrastructure owner does not need a prediction for every point on a map. It needs a defensible shortlist: these areas move differently from their peers, this corridor's pattern changed after a certain date, this site's history resembles places that later required intervention. Used that way, the output is a triage tool, and its value is measured in expert hours saved and problems found earlier, not in headline accuracy.",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "Questions buyers should ask",
+          "kind": "p",
+          "text": "Buyers should therefore ask unfashionable questions. Against what independent records — levelling, GNSS, site instrumentation — has the model been validated in terrain like ours? How are measurement points attributed to buildings, ground and slopes, and what happens where radar returns are sparse or ambiguous? What error should we expect at the forecast horizon we actually plan on, and how does that compare with a simple persistence assumption? Who owns the derived fingerprints and alerts, and can they be exported with their underlying time series for an insurer, lender or auditor? And when the model flags a change, what is the agreed next step — a site inspection, an instrument check, or merely another look at the next satellite pass?",
+          "items": []
+        },
+        {
+          "n": "10",
+          "heading": "Open and inspectable",
+          "kind": "p",
+          "text": "Openness helps here. The InFORM source code is available on GitHub under the Apache 2.0 licence, and the team has published roughly 99 gigabytes of compressed embeddings under CC BY 4.0, subject to the terms of the original InSAR datasets, with a viewer for exploring them spatially. That does not make the model production-ready, but it does make it inspectable — a meaningful difference in a market where monitoring claims are often difficult to audit.",
+          "items": []
+        },
+        {
+          "n": "11",
+          "heading": "Conclusion",
+          "kind": "p",
+          "text": "Earth observation is often sold as sharper pictures. InFORM is a reminder that some of the most valuable satellite data are not pictures at all, but long, quiet records of change. Teaching AI to read those records at scale will not stop the ground moving. It may, however, help the people who own, insure and maintain what stands on it notice sooner — and noticing sooner is usually where the money is saved.",
+          "items": []
+        },
+        {
+          "n": "12",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "Geoinformatics, \"InFORM: open InSAR foundation model for ground motion\", 20 December 2026. https://www.geoinformatics.com/inform-open-ai-model-learns-from-575-million-insar-time-series/",
+            "Tiwari et al., \"InFORM: InSAR Foundation Model for Observation and Risk Monitoring\", arXiv:2612.24040, submitted 15 December 2026. https://arxiv.org/abs/2612.24040"
+          ]
+        }
+      ]
+    }
+  },
   "resources/sar-analytics-night-cloud-monitoring": {
     "zh-hk": {
       "category": "觀點",
@@ -6421,6 +6819,24 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-22",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "通訊營運商，買下自己的眼睛",
+        "desc": "一顆還未升空的衛星，有時比已在軌的更能說明行業走向。12月21日，SKY Perfect JSAT 宣布，旗下新一代地球觀測衛星系列的首顆衛星 JSAT Penguin-1 已完成出廠前檢查，並運往加州范登堡太空軍基地，準備搭乘 SpaceX 即將執行的 Transporter-19 共乘任務升空。這顆衛星向 Planet Labs 採購，將由集團旗下 JSAT Beyond Innovation LLC 持有。",
+        "href": "resources/jsat-penguin-owning-tasking"
+      },
+      {
+        "type": "觀點",
+        "date": "2026-12-21",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "AI學會看地面如何移動，而不只是它長甚麼樣",
+        "desc": "大多數為地球觀測而建的人工智能，學的是影像。它們被訓練去辨認海岸線、屋頂、船隻、農田和道路——也就是地表從上空看起來的樣子。本週發布的一個模型，起點完全不同。它不學外觀，它學移動。",
+        "href": "resources/insar-foundation-model-ground-motion"
+      },
+      {
+        "type": "觀點",
         "date": "2026-12-20",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -6723,6 +7139,24 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-22",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "A Communications Operator Buys Its Own Eyes",
+        "desc": "A satellite that has not yet launched can still tell you where an industry is going. On 21 December, SKY Perfect JSAT announced that JSAT Penguin-1, the first in a new series of Earth observation satellites, had completed its pre-shipment inspection and been sent to Vandenberg Space Force Base in California. It is due to fly on SpaceX's upcoming Transporter-19 rideshare mission. The satellite was procured from Planet Labs and will be owned by JSAT Beyond Innovation LLC, a SKY Perfect JSAT Group company.",
+        "href": "resources/jsat-penguin-owning-tasking"
+      },
+      {
+        "type": "Perspective",
+        "date": "2026-12-21",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "AI Learns How the Ground Moves, Not Just How It Looks",
+        "desc": "Most artificial intelligence built for Earth observation learns from pictures. It is trained to recognise coastlines, rooftops, ships, crops and roads — what the surface looks like from above. A model released this week takes a different starting point. It does not learn appearance at all. It learns movement.",
+        "href": "resources/insar-foundation-model-ground-motion"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-20",

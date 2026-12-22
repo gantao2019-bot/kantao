@@ -376,6 +376,26 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
     }
   },
 
+  "resources/jsat-penguin-owning-tasking": {
+    "zh-hk": {
+      "title": "JSAT Penguin：買的不只是影像，是調度權 | KANTAO",
+      "description": "SKY Perfect JSAT 首顆自有地球觀測衛星已出廠待發射。通訊營運商為何要買下衛星調度權，而不只是買影像？"
+    },
+    "en": {
+      "title": "JSAT Penguin: Owning the Tasking, Not Just Images",
+      "description": "SKY Perfect JSAT's first owned Earth observation satellite has shipped for launch. Why a satcom operator is buying tasking control, not just imagery."
+    }
+  },
+  "resources/insar-foundation-model-ground-motion": {
+    "zh-hk": {
+      "title": "AI學會看地面如何移動｜KANTAO",
+      "description": "InFORM以約5.75億條InSAR位移紀錄訓練，能預測地面形變。對香港基建與保險監測有何啟示？"
+    },
+    "en": {
+      "title": "AI Learns How the Ground Moves | KANTAO",
+      "description": "InFORM, trained on 575m InSAR histories, forecasts ground motion. What it means for Hong Kong infrastructure and insurance monitoring."
+    }
+  },
   "resources/sar-analytics-night-cloud-monitoring": {
     "zh-hk": {
       "title": "雷達影像自動判讀：夜裡雲下持續監測｜KANTAO",
