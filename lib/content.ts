@@ -3041,6 +3041,156 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
       }
   },
 
+  "resources/terra-retires-archive-value": {
+    "zh-hk": {
+      "category": "觀點",
+      "title": "衛星退役，檔案不退役",
+      "intro": "2026 年 11 月 30 日，NASA 的 Terra 衛星最後一次拍攝美國墨西哥灣沿岸，從德州海岸彎到密西西比河三角洲。這個選擇並非偶然：同一段海岸，正是 Terra 的 MODIS 儀器在 2000 年 2 月最早拍攝的畫面之一。12 月 1 日，Terra 停止收集科學數據，MODIS 是它五台儀器中最後關機的一台。NASA 計劃用剩餘燃料降低衛星軌道，並於 2027 年 1 月關閉全部系統。",
+      "date": "2026-12-23",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "評估衛星數據採購與長期監測的保險、基建、大宗商品及政府相關團隊，以及香港及亞太讀者。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至2026年12月23日的公開報道，不構成投資、法律或技術建議。任務計劃以NASA公布為準，並可能變更。包括KANTAO在內的區內服務商，託管模型推論仍在準備階段，未屬正式上線服務。",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "六年任務，運作近二十七年",
+          "kind": "p",
+          "text": "Terra 於 1999 年 12 月 18 日升空，是 NASA 地球觀測系統（EOS）的首顆旗艦衛星。原設計任務期只有六年，實際運作近二十七年，是計劃的四倍以上，長期把陸地、海洋與大氣當作一個相連的系統來觀測。NASA 表示，結束任務是因為航天器系統老化、軌道逐漸漂移。這是一個平靜的結局，但對購買衛星數據的商業用戶來說，背後有一課值得記住。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "有價值的是記錄，不是影像",
+          "kind": "p",
+          "text": "這一課是：地球觀測任務最有價值的部分，很少是任何一張單獨的影像，而是連續、可比對的記錄。一張高解像度影像可以把港口、洪水或工地拍得非常清楚，但它本身無法告訴你，眼前所見是否正常。要回答這個問題，需要同一個地方以同樣方式被觀測多年，才能把真實變化與雜訊分開，建立站得住腳的基準。Terra 近二十七年的穩定觀測，正是這種基準。這也是 NASA 把這批記錄形容為未來任務基礎的原因——航天器關機之後，檔案仍會繼續向科學界與公眾免費開放。",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "單張影像回答不了的問題",
+          "kind": "p",
+          "text": "這一點的意義遠超氣候研究。想想亞洲的保險公司、基建業主、大宗商品交易商與政府部門，如今向衛星數據提出的問題：這段海岸線過去五年的後退速度，是否快過之前十五年？這個水庫的季節性水位下降，在歷史範圍之內還是之外？這個產區的植被壓力是異常，還是週期的一部分？這些問題，沒有一個能靠單次拍攝回答，無論影像多清晰。它們全部取決於檔案的深度、校準的一致性，以及新舊感測器之間交接是否誠實可靠。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "連續性才是最難的部分",
+          "kind": "p",
+          "text": "而連續性正是最難的部分，Terra 的退役把這一點暴露出來。NASA 指出，NOAA-20 與 NOAA-21 衛星上的 VIIRS 儀器正接續每日觀測記錄，Aqua 衛星亦繼續下午時段的 MODIS 觀測。但接替的儀器，不等於無縫的延續。不同感測器的量測方式不同，軌道會漂移，觀測時間會移動。因此，認真的數據用戶會花實在的功夫做交叉校準——證明數字上的變化反映地面上的變化，而不是儀器換了。跳過這一步的買家，或向無法解釋這一步的供應商採購的買家，有可能把決策建在假象之上。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "亞太買家要問的三件事",
+          "kind": "p",
+          "text": "對香港與亞太區讀者而言，實際啟示有三點。第一，評估任何衛星數據服務時，先問它背後的檔案：你關注的地區，可比對的覆蓋實際能追溯到多久以前？當時的拍攝條件如何？第二，問清楚感測器更替時如何處理連續性：新舊儀器之間有沒有重疊期？交接由誰驗證？第三，把 Terra 這類公開檔案視為分析基礎的一部分，而不是商業任務拍攝的免費替代品。兩者做的是不同的工作：公共任務提供長期、一致的基準；商業星座提供及時、針對性、高解像度的細節。最穩健的監測方案，會有意識地同時使用兩者。",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "連續性要寫進合約",
+          "kind": "p",
+          "text": "還有一個關於依賴性的策略問題。Terra 能超出設計壽命二十年，是因為公共機構持續為其運作提供經費。商業星座面對的是另一套經濟邏輯：衛星會退役，公司會被收購，拍攝優先次序會改變。這不代表商業數據不可靠，但意味著連續性應該寫進合約，而不是假設它自然存在。如果供應商更換感測器、定價模式或股權，你的歷史記錄會怎樣？若答案不清楚，你正在建立的檔案，價值可能低於你正在購買的影像。",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "真正複利增值的資產",
+          "kind": "p",
+          "text": "Terra 的最後一張影像，表面上只是熟悉海岸的又一次俯瞰，天空大體晴朗。它的意義，在於此前二十六年零九個月一張接一張可比對的俯瞰。航天器將於明年一月關機，它留下的記錄卻會在往後數十年繼續回答問題。在一個以解像度、重訪頻率與速度作賣點的行業裡，這一點值得記住：真正會複利增值的資產，不是那張照片，而是那份檔案。",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "資料來源",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "NASA Earth Observatory, \"Terra's Parting Shot\", 17 December 2026.",
+            "NASA Terra 任務頁面（2026年12月查閱）。KANTAO 為四象科技（SkySight）授權合作方，負責中國大陸以外地區民用及商業遙感數據與空間信息服務的海外市場推廣。"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "category": "Perspective",
+      "title": "The Satellite Retires. The Archive Does Not.",
+      "intro": "On 30 November 2026, NASA's Terra satellite imaged the United States Gulf Coast one last time, from the Texas Coastal Bend to the Mississippi River Delta. The scene was a deliberate bookend: the same stretch of coast was among the first that Terra's MODIS instrument captured in February 2000. On 1 December, Terra stopped collecting science data. MODIS was the last of its five instruments to be powered down, and NASA plans to use the spacecraft's remaining fuel to lower its orbit before switching off all systems in January 2027.",
+      "date": "2026-12-23",
+      "readTime": "5 min read",
+      "audienceLabel": "Who this is for",
+      "audience": "Insurance, infrastructure, commodity and public-sector teams in Hong Kong and Asia-Pacific evaluating satellite data procurement and long-term monitoring.",
+      "boundaryLabel": "Disclaimer",
+      "boundary": "For general information only, summarising public reporting as of 23 December 2026. Not investment, legal or technical advice. Mission plans are as described by NASA and may change. Hosted model inference by regional providers including KANTAO remains in preparation and is not a live service.",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "A six-year mission that ran for nearly twenty-seven",
+          "kind": "p",
+          "text": "Terra launched on 18 December 1999 as the first flagship of NASA's Earth Observing System. It was designed as a six-year mission. It operated for nearly twenty-seven — more than four times its planned life — observing land, oceans and atmosphere as one connected system. NASA cited ageing spacecraft systems and a drifting orbit in its decision to end the mission. That is an unremarkable ending for a remarkable record, and it carries a lesson that commercial buyers of satellite data should not miss.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "The record, not the image",
+          "kind": "p",
+          "text": "The lesson is that the most valuable part of an Earth observation mission is rarely any single image. It is the unbroken, comparable record. A single high-resolution scene can show a port, a flood or a construction site in impressive detail. It cannot, by itself, tell you whether what you are seeing is normal. For that you need the same place observed the same way, over years, so that change can be separated from noise and a baseline can be defended. Terra's nearly twenty-seven years of consistent observation is precisely that kind of baseline, which is why NASA describes the record as a foundation for future missions — and why the archive will remain freely available to scientists and the public after the spacecraft itself is switched off.",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "Questions a single scene cannot answer",
+          "kind": "p",
+          "text": "This matters well beyond climate research. Consider the questions that insurers, infrastructure owners, commodity traders and public agencies in Asia now ask of satellite data. Has this coastline retreated faster in the last five years than in the previous fifteen? Is this reservoir's seasonal drawdown within its historical range, or outside it? Is vegetation stress in this growing region an anomaly, or part of a cycle? None of these can be answered from a single acquisition, however sharp. All of them depend on archive depth, consistent calibration, and honest continuity between one sensor generation and the next.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "Continuity is the harder problem",
+          "kind": "p",
+          "text": "That continuity is the harder problem, and Terra's retirement exposes it. NASA notes that VIIRS instruments on the NOAA-20 and NOAA-21 satellites are carrying the daily observation record forward, and that its Aqua satellite continues afternoon MODIS observations. But a successor instrument is not automatically a seamless continuation. Different sensors measure differently; orbits drift; observation times shift. Serious data users therefore spend real effort on cross-calibration — proving that a change in the numbers reflects a change on the ground, not a change in the instrument. Buyers who skip that work, or who buy from providers that cannot explain it, risk building decisions on artefacts.",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "Three questions for buyers in Asia",
+          "kind": "p",
+          "text": "For Hong Kong and Asia-Pacific readers, the practical implications are threefold. First, when evaluating any satellite data service, ask about the archive behind it: how far back does comparable coverage of your area of interest actually go, and under what conditions was it collected? Second, ask how continuity is handled when sensors change — what overlap exists between old and new instruments, and who validates the join? Third, treat open public archives such as Terra's as part of your analytical foundation rather than as a free substitute for commercial tasking. The two do different jobs. Public missions provide the long, consistent baseline; commercial constellations provide timely, targeted, high-resolution detail. The strongest monitoring programmes use both, deliberately.",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "Contract for continuity, do not assume it",
+          "kind": "p",
+          "text": "There is also a strategic point about dependence. Terra outlived its design life by two decades because a public agency kept funding its operations. Commercial constellations answer to different economics: satellites are retired, companies are acquired, tasking priorities change. None of that makes commercial data unreliable, but it does mean that continuity should be contracted for, not assumed. What happens to your historical record if a provider changes its sensor, its pricing model or its ownership? If the answer is unclear, the archive you are building may be worth less than the images you are buying.",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "The asset that compounds",
+          "kind": "p",
+          "text": "Terra's final image is, on its surface, just another view of a familiar coastline, mostly cloud-free. Its significance lies in the twenty-six years and nine months of comparable views that precede it. The spacecraft will be switched off in January. The record it created will keep answering questions for decades. In an industry that markets resolution, revisit and speed, that is worth remembering: the asset that compounds is not the picture. It is the archive.",
+          "items": []
+        },
+      {
+          "n": "08",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "NASA Earth Observatory, \"Terra's Parting Shot\", 17 December 2026.",
+            "NASA Terra mission pages, accessed December 2026. KANTAO is an authorised cooperation partner of SkySight (四象科技) for overseas market development of civil and commercial remote sensing data and spatial information services."
+          ]
+        }
+      ]
+    }
+  },
   "resources/jsat-penguin-owning-tasking": {
     "zh-hk": {
       "category": "觀點",
@@ -3125,7 +3275,7 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
           "text": "正如公司不無幽默地指出，企鵝不會飛。但一群企鵝有組織、有耐性，總能到達要去的地方。這恰好形容地球觀測的走向：由單顆明星衛星，轉向艦隊、隊列與優先權。價值將愈來愈不屬於擁有最銳利相機的人，而屬於能保證在關鍵時刻拍到正確地點的正確影像——並在事後證明這幅影像值得信任的人。",
           "items": []
         },
-        {
+      {
           "n": "11",
           "heading": "資料來源",
           "kind": "list",
@@ -6819,6 +6969,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-23",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "衛星退役，檔案不退役",
+        "desc": "2026 年 11 月 30 日，NASA 的 Terra 衛星最後一次拍攝美國墨西哥灣沿岸，從德州海岸彎到密西西比河三角洲。這個選擇並非偶然：同一段海岸，正是 Terra 的 MODIS 儀器在 2000 年 2 月最早拍攝的畫面之一。12 月 1 日，Terra 停止收集科學數據，MODIS 是它五台儀器中最後關機的一台。NASA 計劃用剩餘燃料降低衛星軌道，並於 2027 年 1 月關閉全部系統。",
+        "href": "resources/terra-retires-archive-value"
+      },
+      {
+        "type": "觀點",
         "date": "2026-12-22",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -7139,6 +7298,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-23",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "The Satellite Retires. The Archive Does Not.",
+        "desc": "On 30 November 2026, NASA's Terra satellite imaged the United States Gulf Coast one last time, from the Texas Coastal Bend to the Mississippi River Delta. The scene was a deliberate bookend: the same stretch of coast was among the first that Terra's MODIS instrument captured in February 2000. On 1 December, Terra stopped collecting science data. MODIS was the last of its five instruments to be powered down, and NASA plans to use the spacecraft's remaining fuel to lower its orbit before switching off all systems in January 2027.",
+        "href": "resources/terra-retires-archive-value"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-22",

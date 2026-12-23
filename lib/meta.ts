@@ -376,6 +376,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
     }
   },
 
+  "resources/terra-retires-archive-value": {
+    "zh-hk": {
+      "title": "Terra 退役：27 年地球數據檔案的價值 | KANTAO",
+      "description": "NASA Terra 衛星近 27 年任務結束，數據檔案繼續公開。為何衛星數據的價值在連續性，而不只是解像度。"
+    },
+    "en": {
+      "title": "Terra Retires: 27 Years of Earth Data Remain",
+      "description": "NASA's Terra ended science operations after nearly 27 years. Its open archive shows why continuity, not just resolution, drives satellite data value."
+    }
+  },
   "resources/jsat-penguin-owning-tasking": {
     "zh-hk": {
       "title": "JSAT Penguin：買的不只是影像，是調度權 | KANTAO",
