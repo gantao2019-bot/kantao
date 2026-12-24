@@ -3041,6 +3041,170 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
       }
   },
 
+  "resources/jeju-satellite-data-cluster": {
+    "zh-hk": {
+      "category": "觀點",
+      "title": "濟州押注衛星數據，不只造衛星",
+      "intro": "2026年12月23日，韓華系統（Hanwha Systems）與濟州道政府簽署投資協議，計劃於2032年前向濟州太空產業投資逾1萬億韓元，按韓國報道引用的匯率約合7.46億美元，投資預計2027年啟動。範圍涵蓋衛星製造、運營、地面基礎設施與衛星數據服務，並延續雙方2023年7月已有的合作協議。",
+      "date": "2026-12-24",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "評估衛星數據採購、供應多元化與產業選址的保險、航運、能源、基建及政府相關團隊，以及香港及亞太讀者。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至2026年12月24日的公開報道，不構成投資、法律或技術建議。投資協議為計劃安排，實際產能、產品與條款以韓華系統及濟州道政府正式公布與合約為準。包括KANTAO在內的區內服務商，託管模型推論仍在準備階段，未屬正式上線服務。",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "構成比總金額更值得看",
+          "kind": "p",
+          "text": "比總金額更值得看的，是協議的構成。韓華系統計劃擴建位於西歸浦的濟州太空中心生產設施，量產自主研發的衛星，包括超高分辨率合成孔徑雷達（SAR）衛星；同時增建衛星通信關口站與地面站，支撐監測與影像服務。濟州一方則提供行政與財政支援，包括稅務優惠、研發資金，以及最高覆蓋合資格設備投資五成的補貼。雙方還將共同爭取濟州獲國家指定為專注衛星數據應用的太空產業集群。與濟州大學及當地航空航天高中的人才培訓、與約三十家本土供應商的合作，也一併寫進計劃。公告點名的應用方向包括氣候監測、環境管理、海洋觀測與災害管理。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "把整條鏈放在同一地點",
+          "kind": "p",
+          "text": "仔細讀，這不只是一次建廠公告，而是一次把整條鏈條放在同一地點的嘗試：造衛星、運營衛星、經地面站接收數據，再把數據做成應用出售。地球觀測的經濟賬，正是在這條鏈上算的。一顆沒有任務調度能力、沒有下行通道、沒有處理流程、沒有客戶的衛星，只是一件昂貴的軌道物品。把製造、地面設施與數據服務連成集群，目的就是減少交接環節中累積的成本、延誤與依賴。",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "競爭轉向數據應用層",
+          "kind": "p",
+          "text": "這也是區域競爭方向的一個訊號。多年來，亞太太空競賽的公開敘事圍繞發射次數與衛星數量。濟州明言的目標不同：爭取成為衛星數據應用集群。那是最接近收入的一層——保險、航運、能源、基建業主與公共機構真正購買成果的那一層。看懂這一點的政府，不再只補貼硬件，而是補貼硬件周邊的生態：供應商、人才、地面段，以及錨定需求。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "含義一：供應多元化，但要用條件式",
+          "kind": "p",
+          "text": "對香港及亞太的衛星數據買家，有三點含義。第一是供應多元化。若區內新增的SAR製造產能最終形成持續生產，長遠可擴大全天候、晝夜皆可的雷達影像選擇——這正是颱風季節最關鍵的能力：光學衛星被雲層遮蔽之時，恰恰是洪水與損毀資訊最有價值之時。但條件式很重要。一份執行至2032年的投資協議是計劃，不是已交付的產能。買家應追蹤里程碑——設施落成、衛星產出、數據產品真正商業化供應——而不是把公告當作供應。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "含義二：取得條件在合約中決定",
+          "kind": "p",
+          "text": "第二是數據取得條件。韓華系統是國防與航空航天企業，其在韓國的SAR工作有深厚國防根源，包括本月較早前與韓國國防發展局簽署的小型SAR衛星星座合約。以國防為錨的產能，不會自動變成開放的商業供應。出口管制、任務優先次序、數據授權限制、政府優先徵用權，都會影響香港商業客戶實際能買到甚麼、延遲多久、衍生產品能否再分發。這些條款不會由一份投資公告決定，而是在合約中決定，應該及早問清。",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "含義三：生態總成本，而非發射地理",
+          "kind": "p",
+          "text": "第三是競爭層面，而非技術層面。濟州開出的條件包括稅務優惠、最高五成的設備補貼、人才管道，以及共同爭取國家集群地位。這提醒我們：衛星數據企業選址看的是生態總成本，不是發射地理。香港的優勢在別處——資本、保險與金融客戶、法律基礎設施、貼近內地需求——這些是應用層與交易層的優勢，不是製造層的優勢。因此香港真正要回答的問題，不是能否複製濟州，而是能否守住濟州同樣在爭取的那一環：把區內任何地方建成的衛星產能，轉化為金融、保險、物流與基建決策可信賴的數據產品。",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "公告承諾了甚麼、沒有承諾甚麼",
+          "kind": "p",
+          "text": "這一切都不需要誇大12月23日公告的內容。沒有新衛星發射，沒有數據產品定價，也沒有商業服務水平的承諾。承諾的是資金、地面基礎設施與為期六年的政策意圖，並設立聯合工作組協調進度與資金申請。在一個慣於先公布星座、後找融資的行業，這種踏實、多年度、公私合作的承諾，正因其不張揚而值得留意。",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "集群才是策略",
+          "kind": "p",
+          "text": "衛星會登上照片。集群——工廠、地面站、供應商、受訓人才與數據客戶聚於一地——才是策略。濟州已經明白，地球觀測的持久價值不在擁有一顆衛星，而在掌控由衛星到決策的整條鏈。香港讀者應留意這座島能否建成這條鏈，並想清楚：香港打算握住其中哪一環。",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "資料來源",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "Aju Press，〈Hanwha Systems plans $746 mln Jeju space investment〉，2026年12月23日。",
+            "韓聯社報道（經Devdiscourse轉載），2026年12月23日；Asia Manufacturing Review，2026年12月23日。KANTAO為四象科技（SkySight）授權合作方，負責中國大陸以外地區民用及商業遙感數據與空間信息服務的海外市場推廣。"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "category": "Perspective",
+      "title": "Jeju Bets on Satellite Data, Not Just Satellites",
+      "intro": "On 23 December 2026, Hanwha Systems signed an investment agreement with the Jeju provincial government to invest more than one trillion won — about US$746 million at the rate cited in Korean reporting — in the island's space industry by 2032. The investment is scheduled to begin in 2027. It covers satellite manufacturing, operations, ground infrastructure and satellite data services, and it builds on an earlier cooperation agreement between the company and Jeju dating to July 2023.",
+      "date": "2026-12-24",
+      "readTime": "5 min read",
+      "audienceLabel": "Who this is for",
+      "audience": "Insurance, shipping, energy, infrastructure and public-sector teams in Hong Kong and Asia-Pacific evaluating satellite data supply, access terms and location strategy.",
+      "boundaryLabel": "Disclaimer",
+      "boundary": "For general information only, summarising public reporting as of 24 December 2026. Not investment, legal or technical advice. The investment agreement is a plan; actual capacity, products and terms are subject to formal announcements and contracts by Hanwha Systems and the Jeju provincial government. Hosted model inference by regional providers including KANTAO remains in preparation and is not a live service.",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "The details matter more than the headline",
+          "kind": "p",
+          "text": "The details matter more than the headline number. Hanwha Systems plans to expand production facilities at its Jeju Space Center in Seogwipo to enable large-scale production of satellites it has developed itself, including ultra-high-resolution synthetic aperture radar (SAR) satellites. It also plans additional satellite communication gateways and ground stations to support monitoring and imagery services. Jeju, for its part, will pursue administrative and financial support, including tax incentives, research and development funding and subsidies covering up to half of eligible equipment investment. The two sides will also jointly seek national designation of Jeju as a space industry cluster specialising in satellite data applications. Training with Jeju National University and a local aerospace high school, and collaboration with roughly thirty domestic suppliers, complete the package. Applications named in the announcement include climate monitoring, environmental management, maritime observation and disaster management.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "Assembling the full chain in one place",
+          "kind": "p",
+          "text": "Read carefully, this is not simply a factory announcement. It is an attempt to assemble, in one place, the full chain that turns hardware into a service: build the satellite, operate it, receive its data through ground stations, and sell applications built on that data. That chain is where the economics of Earth observation are decided. A satellite without tasking capacity, downlink access, processing pipelines and customers is an expensive object in orbit. A cluster that joins manufacturing to ground infrastructure and data services is trying to remove the hand-offs where cost, delay and dependence accumulate.",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "Competition moves to the data layer",
+          "kind": "p",
+          "text": "It is also a signal about where regional competition is moving. For years, the public contest in Asia-Pacific space has been framed around launches and satellite counts. Jeju's stated ambition is different: to be designated for satellite data applications. That is the layer closest to revenue — the layer where insurers, shipping operators, energy companies, infrastructure owners and public agencies actually buy outcomes. Governments that understand this are no longer subsidising hardware alone. They are subsidising the ecosystem around it: suppliers, skills, ground segment and anchor demand.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "Implication one: supply diversification, on a conditional tense",
+          "kind": "p",
+          "text": "For Hong Kong and Asia-Pacific buyers of satellite data, three implications follow. The first is supply diversification. Additional SAR manufacturing capacity in the region, if it reaches sustained production, could over time widen the options for all-weather, day-and-night radar imagery — the capability that matters most during typhoon season, when optical satellites are blinded by cloud precisely when flood and damage information is most valuable. But the conditional tense matters. An investment agreement running to 2032 is a plan, not delivered capacity. Buyers should track milestones — facilities completed, satellites produced, data products actually offered commercially — rather than treating an announcement as supply.",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "Implication two: access terms are settled in contracts",
+          "kind": "p",
+          "text": "The second implication is about access terms. Hanwha Systems is a defence and aerospace company, and its SAR work in Korea has strong defence roots, including a small SAR satellite constellation contract signed with Korea's Agency for Defense Development earlier this month. Defence-anchored capacity does not automatically become open commercial supply. Export controls, tasking priorities, data licensing restrictions and government pre-emption rights can all shape what a commercial customer in Hong Kong can actually buy, at what latency, and with what rights to redistribute derived products. None of those terms is settled by an investment announcement. They are settled in contracts, and they should be asked about early.",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "Implication three: ecosystems, not launch geography",
+          "kind": "p",
+          "text": "The third implication is competitive rather than technical. Jeju is offering tax incentives, equipment subsidies of up to fifty per cent, workforce pipelines and a joint bid for national cluster status. That is a reminder that satellite data businesses choose locations on total ecosystem cost, not on launch geography. Hong Kong's advantages are different — capital, insurance and finance clients, legal infrastructure, and proximity to mainland demand — but they are advantages in the application and transaction layers, not in manufacturing. The practical question for Hong Kong is therefore not whether it can replicate Jeju. It is whether it can own the layer Jeju is also reaching for: turning regional satellite capacity, wherever it is built, into trusted data products for finance, insurance, logistics and infrastructure decisions.",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "What was — and was not — announced",
+          "kind": "p",
+          "text": "None of this requires overstating what was announced on 23 December. No new satellite was launched, no data product was priced, and no commercial service level was committed. What was committed is money, land-side infrastructure and political intent over a six-year horizon, with a joint working group to coordinate schedules and funding applications. In an industry prone to announcing constellations before financing them, that kind of grounded, multi-year, public-private commitment deserves attention precisely because it is unglamorous.",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "The cluster is the strategy",
+          "kind": "p",
+          "text": "The satellites will get the photographs. The cluster — factories, ground stations, suppliers, trained people and data customers in one place — is the strategy. Jeju has understood that the durable value in Earth observation sits not in owning a satellite, but in controlling the chain from satellite to decision. Hong Kong readers should watch whether the island can build that chain, and decide which link of it Hong Kong intends to hold.",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "Aju Press, \"Hanwha Systems plans $746 mln Jeju space investment\", 23 December 2026.",
+            "Yonhap reporting via Devdiscourse, 23 December 2026; Asia Manufacturing Review, 23 December 2026. KANTAO is an authorised cooperation partner of SkySight (四象科技) for overseas market development of civil and commercial remote sensing data and spatial information services."
+          ]
+        }
+      ]
+    }
+  },
   "resources/terra-retires-archive-value": {
     "zh-hk": {
       "category": "觀點",
@@ -6969,6 +7133,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-24",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "濟州押注衛星數據，不只造衛星",
+        "desc": "2026年12月23日，韓華系統（Hanwha Systems）與濟州道政府簽署投資協議，計劃於2032年前向濟州太空產業投資逾1萬億韓元，按韓國報道引用的匯率約合7.46億美元，投資預計2027年啟動。範圍涵蓋衛星製造、運營、地面基礎設施與衛星數據服務，並延續雙方2023年7月已有的合作協議。",
+        "href": "resources/jeju-satellite-data-cluster"
+      },
+      {
+        "type": "觀點",
         "date": "2026-12-23",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -7298,6 +7471,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-24",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "Jeju Bets on Satellite Data, Not Just Satellites",
+        "desc": "On 23 December 2026, Hanwha Systems signed an investment agreement with the Jeju provincial government to invest more than one trillion won — about US$746 million at the rate cited in Korean reporting — in the island's space industry by 2032. The investment is scheduled to begin in 2027. It covers satellite manufacturing, operations, ground infrastructure and satellite data services, and it builds on an earlier cooperation agreement between the company and Jeju dating to July 2023.",
+        "href": "resources/jeju-satellite-data-cluster"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-23",

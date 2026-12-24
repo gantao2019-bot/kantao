@@ -376,6 +376,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
     }
   },
 
+  "resources/jeju-satellite-data-cluster": {
+    "zh-hk": {
+      "title": "濟州押注衛星數據，不只造衛星 | KANTAO",
+      "description": "韓華系統將於2032年前在濟州投資逾1萬億韓元，把雷達衛星製造、地面站與數據服務結合成產業集群，香港買家應如何看？"
+    },
+    "en": {
+      "title": "Jeju Bets on Satellite Data, Not Just Satellites",
+      "description": "Hanwha Systems will invest over ₩1 trillion in Jeju by 2032, linking SAR satellite manufacturing, ground stations and data services into one cluster."
+    }
+  },
   "resources/terra-retires-archive-value": {
     "zh-hk": {
       "title": "Terra 退役：27 年地球數據檔案的價值 | KANTAO",
