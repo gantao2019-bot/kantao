@@ -376,6 +376,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
     }
   },
 
+  "resources/yaogan-51-electromagnetic-detection": {
+    "zh-hk": {
+      "title": "遙感五十一號三顆星，測的是看不見的頻譜 | KANTAO",
+      "description": "中國12月24日晚發射遙感五十一號01至03星，用於科學試驗與電磁環境探測。對香港數據買家而言，真正要分清的是能力與可買到的供應。"
+    },
+    "en": {
+      "title": "Yaogan-51 Trio Maps the Invisible Spectrum",
+      "description": "China launched three Yaogan-51 satellites on 24 December for scientific experiments and electromagnetic environment detection. What it means for data buyers."
+    }
+  },
   "resources/jeju-satellite-data-cluster": {
     "zh-hk": {
       "title": "濟州押注衛星數據，不只造衛星 | KANTAO",

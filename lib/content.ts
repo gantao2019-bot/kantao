@@ -3041,6 +3041,169 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
       }
   },
 
+  "resources/yaogan-51-electromagnetic-detection": {
+    "zh-hk": {
+      "category": "觀點",
+      "title": "三顆衛星，測的是看不見的頻譜",
+      "intro": "2026年12月24日22時27分，長征二號丙運載火箭在四川西昌衛星發射中心升空，將遙感五十一號01至03星送入預定軌道。新華社的公布一如既往簡短：衛星主要用於科學試驗、電磁環境探測等領域。這次任務是長征系列運載火箭的第689次飛行。",
+      "date": "2026-12-25",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "評估衛星數據採購與供應可得性的保險、航運、能源、基建及政府相關團隊，以及香港及亞太讀者。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至2026年12月25日的公開報道，不構成投資、法律或技術建議。遙感五十一號的具體性能與數據產品未見公開，本文不作推測。包括KANTAO在內的區內服務商，託管模型推論仍在準備階段，未屬正式上線服務。",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "看的不是影像，是信號",
+          "kind": "p",
+          "text": "這段簡短的官方描述，值得比平時多看一眼。公眾談地球觀測，談的多是影像：光學影像、雷達影像、分辨率、重訪周期。電磁環境探測看的是另一回事——現代基礎設施賴以運作的那一層看不見的無線電信號。感知這一層的衛星，問的不是地面長甚麼樣，而是頻譜正在發生甚麼：信號從哪裡來、如何傳播、干擾出現在哪裡，電磁環境隨時間和地點如何變化。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "與香港商業的關聯",
+          "kind": "p",
+          "text": "對香港的商業讀者來說，這件事的關聯是間接的，但並不遙遠。航運、航空、物流、能源網絡和金融基礎設施，全部跑在信號之上：衛星導航、通訊鏈路、雷達、授時。這些信號一旦受干擾、被壓制或被欺騙，成本很快就會浮現——船舶報告的位置與實際不符、港口運作放慢、保險公司對一趟航程的掌握出現缺口。一個國家投資從軌道上感知電磁環境，就是在投資對這一層的態勢掌握。由此並不能推論相關數據會變成商業產品，公布中也沒有任何這方面的跡象。但投資的方向本身說明，各國政府認為下一個資訊優勢在哪裡。",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "三顆衛星，不宜過度解讀",
+          "kind": "p",
+          "text": "一次發射三顆衛星，同樣值得留意，但不宜過度解讀。多星部署已是建立感知能力的常規方式，因為單顆衛星對任何地點的觀測都是間歇性的；多顆衛星協同運作，可以看得更頻密、角度更多。這個邏輯適用於整個地球觀測，無論載荷是相機、雷達，還是聆聽頻譜的接收機。不能從發射公布推論的，是具體性能：遙感五十一號的分辨率、靈敏度、重訪間隔和數據產品均未公開，負責任的分析不應自行填補。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "分清三個問題",
+          "kind": "p",
+          "text": "事實上，這次發射給商業數據買家最有用的一課，是分清三個常被混為一談的問題。第一，發射了甚麼？這是已知的——三顆衛星、一枚火箭、明示的科學試驗與電磁環境探測任務。第二，它能做到甚麼？這大部分未公開，外界對具體能力的猜測應按猜測看待。第三，商業客戶能買到甚麼？按公布的證據，甚麼都買不到。一項國家任務入軌，不等於一份供應進入市場。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "發射能力不等於數據供應",
+          "kind": "p",
+          "text": "這個區分在亞太地區尤其重要。這裡發射節奏高，標題容易造成數據供應充裕的印象。長征系列走到第689次飛行，衡量的是發射能力和計劃成熟度，本身並不衡量商業數據的可得性。一顆在軌衛星與一份香港保險公司、航運商或基建業主可以簽約採購的產品之間，還隔著數據政策、授權路徑、任務規劃或檔案存取、處理流程、交付格式和服務條款。這些不存在，衛星對商業流程而言，與在月球背面沒有分別。",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "「衛星數據」的定義正在變寬",
+          "kind": "p",
+          "text": "還有一個較安靜的含義。當感知從影像擴展到頻譜態勢，企業應留意的「衛星數據」定義正在變寬。航運集團的風險圖景，已經把光學與雷達影像和船舶追蹤信號放在一起；機場與港口營運者關心導航信號是否可信；擁有海上資產的能源企業，既關心物理變化，也關心通訊韌性。最終服務這些需求的商業產品，可能來自不同供應商、不同感測類型，但買家的問題正在趨同：我的系統告訴我的位置與事態，究竟可不可信？",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "紀錄所能支持的範圍",
+          "kind": "p",
+          "text": "以上都不需要把遙感五十一號讀得比紀錄所能支持的更多。可核實的事實是：平安夜一次成功發射、三顆衛星、一項明示的電磁探測任務，以及一個龐大發射計劃的又一次累積。合理的推論是戰略層面的，而非技術層面的：主要航天國家如今把電磁環境視為需要從軌道持續測量的對象，與可見光和雷達所呈現的地球圖像並列。",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "記兩本帳",
+          "kind": "p",
+          "text": "對香港讀者而言，實際做法是記兩本帳。一本記能力：誰發射了甚麼、明示用途是甚麼。另一本記可得性：甚麼數據真正可以授權、接入，並在商業決策中被依賴，且條款經得起法務與合規審查。遙感五十一號穩穩屬於第一本帳。這個市場裡真正重要的企業，是能把感知——影像、雷達，以及日益重要的頻譜態勢——從第一本帳搬進第二本帳，同時不假裝這一步已經完成。",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "資料來源",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "資料來源：新華社經人民財訊報道《我國成功發射遙感五十一號01-03星》（2026年12月24日）；China in Space, \"Second Yaogan-51 Trio Enters Space From Xichang\"（2026年12月24日）。KANTAO 為四象科技授權合作方，負責中國大陸以外地區民用及商業遙感數據與空間信息服務的海外市場推廣。"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "category": "Perspective",
+      "title": "Three Satellites for the Spectrum Nobody Sees",
+      "intro": "At 22:27 Beijing time on 24 December 2026, a Long March 2C rocket lifted off from the Xichang Satellite Launch Center in Sichuan and placed three satellites — Yaogan-51 01, 02 and 03 — into their predetermined orbit. Xinhua's announcement was brief, as such announcements usually are: the satellites will be used mainly for scientific experiments and electromagnetic environment detection. The launch was the 689th flight of the Long March rocket family.",
+      "date": "2026-12-25",
+      "readTime": "5 min read",
+      "audienceLabel": "Who this is for",
+      "audience": "Insurance, shipping, energy, infrastructure and public-sector teams in Hong Kong and Asia-Pacific evaluating satellite data supply and availability.",
+      "boundaryLabel": "Disclaimer",
+      "boundary": "For general information only, summarising public reporting as of 25 December 2026. Not investment, legal or technical advice. No performance figures or data products for Yaogan-51 have been published, and none are inferred here. Hosted model inference by regional providers including KANTAO remains in preparation and is not a live service.",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "Not pictures, but signals",
+          "kind": "p",
+          "text": "That short official description deserves more attention than it usually gets. Most public discussion of Earth observation is about pictures: optical imagery, radar imagery, resolution, revisit. Electromagnetic environment detection is about something else entirely — the invisible layer of radio signals that modern infrastructure depends on. Satellites that sense that layer are not primarily asking what the ground looks like. They are asking what the spectrum is doing: where signals originate, how they propagate, where interference appears, and how the electromagnetic environment changes over time and place.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "Why Hong Kong businesses should care",
+          "kind": "p",
+          "text": "For commercial readers in Hong Kong, the relevance is indirect but real. Shipping, aviation, logistics, energy networks and financial infrastructure all run on signals — satellite navigation, communications links, radar, timing. When those signals are degraded, jammed or spoofed, the cost shows up quickly: a vessel's reported position stops matching reality, a port's operations slow, an insurer's picture of a voyage develops gaps. A state that invests in sensing the electromagnetic environment from orbit is investing in awareness of that layer. It does not follow that the resulting data becomes a commercial product. Nothing in the announcement suggests it will. But the direction of investment tells buyers where governments believe the next information advantage lies.",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "Three satellites, without overstating",
+          "kind": "p",
+          "text": "The choice of three satellites in a single launch is also worth noting, without overstating what is known. Multi-satellite deployments are now the normal way to build sensing capacity, because a single spacecraft sees any given place only intermittently. Several spacecraft, operated together, can observe more often and from more geometries. That general logic applies across Earth observation, whether the sensor is a camera, a radar or a receiver listening to the spectrum. What cannot be inferred from a launch announcement is performance: no resolution, sensitivity, revisit interval or data product has been published for Yaogan-51, and responsible analysis should not invent any.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "Three questions buyers must separate",
+          "kind": "p",
+          "text": "This is, in fact, the most useful discipline the launch offers commercial data buyers: separating three questions that are often blurred. First, what was launched? That is known — three satellites, one rocket, a stated mission in scientific experiments and electromagnetic environment detection. Second, what can it do? That is largely undisclosed, and outside speculation about specific capabilities should be treated as speculation. Third, what can a commercial customer buy? On the evidence of the announcement, nothing. A state mission entering orbit is not supply entering a market.",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "Launch capacity is not data availability",
+          "kind": "p",
+          "text": "That distinction matters in Asia-Pacific, where launch cadence is high and headlines can create an impression of abundant available data. China's Long March family reaching its 689th flight is a measure of launch capacity and programme maturity. It is not, by itself, a measure of commercial data availability. Between a satellite in orbit and a product a Hong Kong insurer, shipping operator or infrastructure owner can contract for, there must be a data policy, a licensing route, tasking or archive access, processing, delivery formats and service terms. Where those do not exist, the satellite might as well be on the far side of the Moon as far as a commercial workflow is concerned.",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "\"Satellite data\" is getting wider",
+          "kind": "p",
+          "text": "There is a second, quieter implication. As sensing moves beyond imagery into spectrum awareness, the definition of \"satellite data\" that businesses should monitor is widening. A shipping group's risk picture already combines optical and radar imagery with vessel-tracking signals. An aviation or port operator cares about navigation-signal integrity. An energy company with offshore assets cares about both physical change and communications resilience. The commercial products that eventually serve those needs may come from different providers and different sensor types, but the buyer's question is converging: can I trust what my systems are telling me about where things are and what is happening to them?",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "What the record supports",
+          "kind": "p",
+          "text": "None of this requires reading more into Yaogan-51 than the record supports. The verifiable facts are a successful launch on Christmas Eve, three satellites, a stated electromagnetic detection mission, and another increment in a very large launch programme. The reasonable inference is strategic, not technical: major space powers now treat the electromagnetic environment as something to be measured continuously from orbit, alongside the visible and radar pictures of the Earth.",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "Keep two ledgers",
+          "kind": "p",
+          "text": "For Hong Kong readers, the practical takeaway is to keep two ledgers. In one, record capability: what is being launched, by whom, and for what stated purpose. In the other, record availability: what data can actually be licensed, integrated and relied upon in a commercial decision, with terms that survive legal and compliance review. Yaogan-51 belongs firmly in the first ledger. The businesses that will matter in this market are those that can move sensing — imagery, radar and, increasingly, spectrum awareness — from the first ledger into the second, without pretending the transfer has already happened.",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "Sources: Xinhua via People's Finance, \"China successfully launches Yaogan-51 01-03 satellites\" (24 December 2026); China in Space, \"Second Yaogan-51 Trio Enters Space From Xichang\" (24 December 2026). KANTAO is an authorised cooperation partner of SkySight (四象科技) for overseas market development of civil and commercial remote sensing data and spatial information services."
+          ]
+        }
+      ]
+    }
+  },
+
   "resources/jeju-satellite-data-cluster": {
     "zh-hk": {
       "category": "觀點",
@@ -7133,6 +7296,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-25",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "三顆衛星，測的是看不見的頻譜",
+        "desc": "2026年12月24日22時27分，長征二號丙運載火箭在四川西昌衛星發射中心升空，將遙感五十一號01至03星送入預定軌道。新華社的公布一如既往簡短：衛星主要用於科學試驗、電磁環境探測等領域。這次任務是長征系列運載火箭的第689次飛行。",
+        "href": "resources/yaogan-51-electromagnetic-detection"
+      },
+      {
+        "type": "觀點",
         "date": "2026-12-24",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -7471,6 +7643,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-25",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "Three Satellites for the Spectrum Nobody Sees",
+        "desc": "At 22:27 Beijing time on 24 December 2026, a Long March 2C rocket lifted off from the Xichang Satellite Launch Center in Sichuan and placed three satellites — Yaogan-51 01, 02 and 03 — into their predetermined orbit. Xinhua's announcement was brief, as such announcements usually are: the satellites will be used mainly for scientific experiments and electromagnetic environment detection. The launch was the 689th flight of the Long March rocket family.",
+        "href": "resources/yaogan-51-electromagnetic-detection"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-24",
