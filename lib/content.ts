@@ -3041,6 +3041,168 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
       }
   },
 
+  "resources/planet-three-tier-monitoring": {
+    "zh-hk": {
+      "category": "觀點",
+      "title": "一次出貨，三種監測",
+      "intro": "2026年12月18日，Planet Labs 宣布已將 15 顆衛星運往加州范登堡太空軍基地，準備搭乘 SpaceX 即將進行的 Transporter-19 共乘任務升空。這個數字本身不難理解，真正值得看的是它背後的結構：同一次出貨裏，裝著三種不同的監測能力，對應三種不同的問題。",
+      "date": "2026-12-26",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "評估衛星數據採購與供應可得性的保險、港口物流、能源、礦業、農業及基建團隊，以及香港及亞太讀者。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至2026年12月26日的公開報道，不構成投資、法律或技術建議。文中規格與數字均按Planet公開陳述，發射、調試與投入服務仍待完成。包括KANTAO在內的區內服務商，託管模型推論仍在準備階段，未屬正式上線服務。",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "第一層：廣度",
+          "kind": "p",
+          "text": "第一層是廣度。12 顆 SuperDove 衛星組成 Flock 4K，用來加強 PlanetScope 每日全球監測任務。這是一張大網：以高頻率覆蓋先找出哪裏發生了變化——新的施工範圍、淹水區域、收割後的農田、受擾動的海岸線——但未必看得清變化的每一個細節。對許多商業用戶而言，這一層不是答案，而是觸發器，告訴他們下一步該往哪裏看。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "第二層：細節",
+          "kind": "p",
+          "text": "第二層是細節。兩顆第二代 Pelican 衛星 Pelican-13 與 Pelican-14，設計成像能力達 30 厘米級，高於第一代 Pelican 的 50 厘米級。Planet 表示，這是它首次為專用容量客戶交付 30 厘米級衛星，其中包括為 SKY Perfect JSAT 集團提供的首顆 Pelican。兩顆衛星都透過 Planet 的 Constellation Services 提供，模式由專用存取到完整星座擁有權不等。說得直白一點，客戶買的不再只是別人星座拍下來的照片，而是受保障的容量，以及對數據如何接收與保安的一定控制權。",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "第三層：成分",
+          "kind": "p",
+          "text": "第三層是成分。Tanager-3 是 Planet 與非牟利組織 Carbon Mapper 合作建造的高光譜星座的最新一員，加入 2024年8月升空的 Tanager-1 與 2026年10月升空的 Tanager-2。它的成像光譜載荷設計可擷取 426 個連續光譜波段，光譜解像度約 5 納米，空間解像度 30 米；Planet 稱其靈敏度足以從軌道上識別多種類型的甲烷排放源。公司表示，Tanager 任務至今已偵測到來自 6,117 個獨特源頭的 17,927 個甲烷羽流，並透過 Carbon Mapper 的公開平台發布；Tanager-3 之後，雙方計劃再建造及部署至少三顆同級衛星。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "由一顆衛星到一種組合",
+          "kind": "p",
+          "text": "把三層放在一起看，正好說明成熟的地球觀測採購正在如何演變。問題已由「該用哪一顆衛星」，轉為「哪一種重訪頻率、解像度與光譜資訊的組合，配合我們要做的決定」。香港保險公司檢視颱風或水浸風險敞口，需要的產品與能源營運商檢查甲烷排放不同，兩者又與希望在本土上空擁有主權調度能力的政府不同。每日廣域覆蓋負責發現變化，高解像度調度負責看清變化，高光譜感測負責辨認普通影像叫不出名字的物質。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "三層之間的流程",
+          "kind": "p",
+          "text": "這種分層亦能約束預算——即使不談價格。如果沒有人跟進警報，廣而頻密的覆蓋便是浪費；如果調度在毫無變化的地方，超高解像度便是浪費；如果機構沒有流程把一次排放偵測變成檢查、維修或披露，高光譜數據同樣是浪費。商業價值存在於三層之間的流程：偵測、核實、歸因、行動。香港及亞太區的買家——保險、港口物流、能源、礦業、農業與基建——檢視任何衛星方案時，都應以這條鏈來測試，而不是只看單一的 headline 規格。",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "製造速度",
+          "kind": "p",
+          "text": "這次出貨亦反映製造速度。Planet 表示，它剛完成 2026 年第三季升空的 21 顆衛星的調試入軌，包括 10 月升空的首顆第二代 Pelican（Pelican-12），約兩個月後已再出貨 15 顆。其 2026 年秋季啟用的柏林新廠，設計年產量達 60 顆 Pelican，2027 年亦計劃再發射更多 Pelican。Planet 同時提到已與日本、瑞典及德國簽訂支援國家安全需求的衛星服務協議，並指出瑞典武裝部隊的首顆主權衛星已於 5 月入軌，距合約簽署僅四個多月。這些都是公司陳述，而這批衛星的發射、調試與投入服務仍在前方。但方向已經清晰：專用容量正成為可以按商業時間表交付的產品，而不再是以多年計的定制國家項目。",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "亞太區的優先權",
+          "kind": "p",
+          "text": "對亞太讀者而言，這批貨中有為日本集團提供的首顆 Pelican，有實際意義。主權與專用容量已不再是美國與歐洲獨有的話題。區內營運商正在鎖定自己的存取權，這將影響危機時需求競爭之下，甚麼數據可用、按甚麼條款可用、誰有優先權。假設高解像度影像在需要一刻必然唾手可得的商業買家，應該問一句：我所依賴的容量，優先權在誰手上？",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "選中合適的那一級",
+          "kind": "p",
+          "text": "這並不意味每個機構都需要三層監測，更不意味人人需要自己的衛星。大多數並不需要。它意味市場如今提供一條梯子，而明智的採購，是選中與決定、風險及背後應變流程相稱的那一級。一次 15 顆衛星的出貨，不會替任何人作出這些選擇。但作為一幅圖像，說明地球觀測正走向何方——每日廣度、專用細節、光譜證據，並以製造速度推進——它值得在年終一看。",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "資料來源",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "來源：Planet Labs PBC 經 Business Wire 發布《Planet Ships Pelican-13, Pelican-14, Tanager-3, and Flock 4K to Launch Site》（2026年12月18日）。KANTAO 為四象科技（SkySight）授權合作方，負責民用及商業遙感數據與空間信息服務的海外市場推廣。"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "category": "Perspective",
+      "title": "One Shipment, Three Kinds of Monitoring",
+      "intro": "On 18 December 2026, Planet Labs announced that it had shipped 15 satellites to Vandenberg Space Force Base in California ahead of SpaceX's upcoming Transporter-19 rideshare mission. The shipment is easy to read as a simple count. It is more useful to read it as a structure. Inside one delivery are three different kinds of monitoring, aimed at three different kinds of question.",
+      "date": "2026-12-26",
+      "readTime": "5 min read",
+      "audienceLabel": "Who this is for",
+      "audience": "Insurance, ports and logistics, energy, mining, agriculture and infrastructure teams assessing satellite data procurement, and readers in Hong Kong and Asia-Pacific.",
+      "boundaryLabel": "Note",
+      "boundary": "This article is for general information only, summarising public reporting as of 26 December 2026. It is not investment, legal or technical advice. Specifications and figures are as stated by Planet; launch, commissioning and service entry are still ahead. Hosted model inference, including at regional providers such as KANTAO, remains in preparation and is not a live service.",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "The first layer: breadth",
+          "kind": "p",
+          "text": "The first layer is breadth. Twelve SuperDove satellites, grouped as Flock 4K, are intended to bolster PlanetScope, Planet's daily, global monitoring mission. This is the wide net: frequent coverage that shows where change has occurred — a new construction footprint, a flooded area, a harvested field, a disturbed coastline — without necessarily showing every detail of that change. For many commercial users, this layer is not the answer. It is the trigger that tells them where to look next.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "The second layer: detail",
+          "kind": "p",
+          "text": "The second layer is detail. Two second-generation Pelican satellites, Pelican-13 and Pelican-14, are designed to capture up to 30 cm class imagery, compared with 50 cm class imagery for the first-generation Pelicans. Planet says this is the first time it is delivering 30 cm class capable satellites for dedicated-capacity customers, and that the shipment includes the first Pelican for SKY Perfect JSAT Group. Both spacecraft are being made available through Planet's Constellation Services, which range from dedicated access to full constellation ownership. In plain terms, the customer is no longer only buying pictures from someone else's fleet. It is buying assured capacity, and a measure of control over how its data is received and secured.",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "The third layer: chemistry",
+          "kind": "p",
+          "text": "The third layer is chemistry. Tanager-3 is the newest hyperspectral spacecraft in the constellation Planet is building with the nonprofit Carbon Mapper, joining Tanager-1, launched in August 2024, and Tanager-2, launched in October 2026. Its imaging spectroscopy payload is designed to capture 426 contiguous spectral bands at roughly 5 nm spectral resolution and 30 m spatial resolution, sensitive enough, Planet says, to identify multiple types of methane emission sources from orbit. The company reports that the Tanager mission has so far detected 17,927 methane plumes from 6,117 unique sources, made available through Carbon Mapper's public portal, and that at least three additional Tanager-class spacecraft are planned after this one.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "From one satellite to a combination",
+          "kind": "p",
+          "text": "Put together, the three layers describe how serious Earth-observation buying is evolving. The question is shifting from \"which satellite should we use?\" to \"which combination of cadence, resolution and spectral information fits the decision we have to make?\" A Hong Kong insurer reviewing typhoon or flood exposure does not need the same product as an energy operator checking methane emissions, and neither needs the same product as a government that wants sovereign tasking capacity over its own territory. Daily wide-area coverage finds change. High-resolution tasking examines it. Hyperspectral sensing identifies substances that a conventional image cannot name.",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "The workflow between the layers",
+          "kind": "p",
+          "text": "That tiering also disciplines budgets, even without discussing price. Wide, frequent coverage is wasted if nobody acts on the alerts it generates. Very high resolution is wasted if it is tasked over places where nothing has changed. Hyperspectral data is wasted if the organisation has no process for turning an emission detection into an inspection, a repair or a disclosure. The commercial value sits in the workflow between the layers: detect, verify, attribute, act. Buyers in Hong Kong and across Asia-Pacific — in insurance, ports and logistics, energy, mining, agriculture and infrastructure — should test any satellite proposal against that chain, not against a single headline specification.",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "Manufacturing pace",
+          "kind": "p",
+          "text": "The shipment also says something about manufacturing pace. Planet says it has just finished commissioning the 21 satellites it launched in the third quarter of 2026, including its first second-generation Pelican, Pelican-12, launched in October, and is already shipping 15 more, only about two months later. Its new Berlin facility, opened in the autumn of 2026, is designed to produce up to 60 Pelican satellites a year, with further Pelican launches planned for 2027. Planet also points to satellite services agreements supporting national security needs in Japan, Sweden and Germany, and notes that it brought the Swedish Armed Forces' first sovereign satellite to orbit in May, just over four months after that contract was signed. Those are company statements, and launch, commissioning and service entry still lie ahead for this shipment. But the direction is clear: dedicated capacity is becoming a product that can be delivered on commercial timescales, rather than a bespoke national programme measured in many years.",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "Priority in Asia-Pacific",
+          "kind": "p",
+          "text": "For Asia-Pacific readers, the presence of a first Pelican for a Japanese group in this shipment matters for a practical reason. Sovereign and dedicated capacity is no longer a conversation confined to the United States and Europe. Regional operators are securing their own access, which will shape what data is available, on what terms, and with what priority when a crisis creates competing demand. Commercial buyers who assume that high-resolution imagery will always be available on demand, at the moment they need it, should ask who holds priority over the capacity they depend on.",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "The right rung of the ladder",
+          "kind": "p",
+          "text": "None of this means every organisation needs three layers, or its own satellite. Most do not. It means the market now offers a ladder, and the sensible purchase is the rung that matches the decision, the risk and the response process behind it. One shipment of 15 satellites will not settle those choices for anyone. But as a picture of where Earth observation is heading — daily breadth, dedicated detail, and spectral evidence, built at manufacturing pace — it is a useful one to end the year on.",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "Sources: Planet Labs PBC via Business Wire, \"Planet Ships Pelican-13, Pelican-14, Tanager-3, and Flock 4K to Launch Site\" (18 December 2026). KANTAO is an authorised cooperation partner of SkySight (四象科技) for overseas market development of civil and commercial remote sensing data and spatial information services."
+          ]
+        }
+      ]
+    }
+  },
   "resources/yaogan-51-electromagnetic-detection": {
     "zh-hk": {
       "category": "觀點",
@@ -7296,6 +7458,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-26",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "一次出貨，三種監測",
+        "desc": "2026年12月18日，Planet Labs 宣布已將 15 顆衛星運往加州范登堡太空軍基地，準備搭乘 SpaceX 即將進行的 Transporter-19 共乘任務升空。這個數字本身不難理解，真正值得看的是它背後的結構：同一次出貨裏，裝著三種不同的監測能力，對應三種不同的問題。",
+        "href": "resources/planet-three-tier-monitoring"
+      },
+      {
+        "type": "觀點",
         "date": "2026-12-25",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -7643,6 +7814,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-26",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "One Shipment, Three Kinds of Monitoring",
+        "desc": "On 18 December 2026, Planet Labs announced that it had shipped 15 satellites to Vandenberg Space Force Base in California ahead of SpaceX's upcoming Transporter-19 rideshare mission. The shipment is easy to read as a simple count. It is more useful to read it as a structure. Inside one delivery are three different kinds of monitoring, aimed at three different kinds of question.",
+        "href": "resources/planet-three-tier-monitoring"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-25",

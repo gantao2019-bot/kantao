@@ -376,6 +376,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
     }
   },
 
+  "resources/planet-three-tier-monitoring": {
+    "zh-hk": {
+      "title": "一次出貨，三種監測 | KANTAO",
+      "description": "Planet 一次出貨 15 顆衛星，涵蓋每日廣域監測、30 厘米專用成像與甲烷探測。三層架構對亞太買家意味著甚麼？"
+    },
+    "en": {
+      "title": "One Shipment, Three Kinds of Monitoring | KANTAO",
+      "description": "Planet shipped 15 satellites for daily monitoring, 30 cm dedicated imaging and methane detection. What the three-tier model means for Asia-Pacific buyers."
+    }
+  },
   "resources/yaogan-51-electromagnetic-detection": {
     "zh-hk": {
       "title": "遙感五十一號三顆星，測的是看不見的頻譜 | KANTAO",
