@@ -376,6 +376,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
     }
   },
 
+  "resources/yaogan-56-batch-deployment": {
+    "zh-hk": {
+      "title": "六顆一組：遙感五十六號的批次部署 | KANTAO",
+      "description": "遙感五十六號04–09星於12月26日升空。為何批次部署、而非單顆衛星，正在定義地球觀測能力？"
+    },
+    "en": {
+      "title": "Six at a Time: Yaogan-56 and Batch Deployment | KANTAO",
+      "description": "China launched Yaogan-56 satellites 04–09 on 26 December. Why batch deployment, not single satellites, now defines Earth observation capacity."
+    }
+  },
   "resources/planet-three-tier-monitoring": {
     "zh-hk": {
       "title": "一次出貨，三種監測 | KANTAO",

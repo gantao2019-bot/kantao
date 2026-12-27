@@ -3041,6 +3041,154 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
       }
   },
 
+  "resources/yaogan-56-batch-deployment": {
+    "zh-hk": {
+      "category": "觀點",
+      "title": "六顆一組",
+      "intro": "2026年12月26日晚上7時40分，長征四號乙運載火箭在酒泉衛星發射中心升空，將遙感五十六號04至09星送入太空。新華社報道，六顆衛星順利進入預定軌道，主要用於科學試驗、國土資源普查、農產品估產和防災減災。這次任務是長征系列運載火箭的第690次飛行。",
+      "date": "2026-12-27",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "評估衛星數據採購與供應可得性的保險、港口物流、能源、農業、金融及基建團隊，以及香港及亞太讀者。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至2026年12月27日的公開報道，不構成投資、法律或技術建議。遙感五十六號的解像度、重訪間隔、載荷類型與商業數據開放安排未見公開，本文不作推測。包括KANTAO在內的區內服務商，託管模型推論仍在準備階段，未屬正式上線服務。",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "說了甚麼，沒說甚麼",
+          "kind": "p",
+          "text": "官方通稿很短，值得先分清它說了甚麼、沒說甚麼。它沒有公布解像度、重訪間隔、載荷類型，也沒有提商業數據開放安排。任何人為這一組衛星引用這類數字，都是超出了公開記錄。它確立的，是部署的節奏——而節奏，正是與商業最相關的部分。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "三顆、六顆為一批",
+          "kind": "p",
+          "text": "遙感五十六號不是一顆一顆到位的。據內地報道，01至03星於2026年9月與另一組衛星一同升空，22至27星於12月10日在酒泉升空，如今04至09星相隔十六天再升空。編號背後的內部邏輯外界無從得知，但節奏清晰可見：能力以三顆、六顆為一批，用成熟的運載火箭添加，間隔以週計，不再以年計。",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "星座是基礎設施",
+          "kind": "p",
+          "text": "這種節奏改變了地球觀測的性質。單顆衛星是一件儀器，批次部署的星座是基礎設施。基礎設施的價值不在任何一張影像，而在連續性——能夠足夠頻密、足夠長久地回到同一地點，讓變化成為可量測的事實，而非軼事。新華社點名的三項民用用途——國土資源普查、農產品估產、防災減災——全都是連續性問題。靠一張晴空影像做的估產，是光線很好的猜測；靠一整季可比觀測做的估產，才是量測。同樣的道理適用於淹水範圍、地面沉降、森林砍伐與工程進度：能支撐決策的產品是時間序列，不是快照。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "向供應方追問四個問題",
+          "kind": "p",
+          "text": "對香港及亞太區買家而言，啟示不在於這一組衛星的數據會否出現在價目表上。國家星座與商業星座的開放規則不同，把兩者混為一談是採購常見的錯誤。啟示在於向任何供應方——不論國家背景還是商業公司——都應追問的問題：在我關心的季節、真實的雲量條件下，你實際能多頻密地觀測我的目標區域？檔案的一致性如何，今年的影像能否與去年直接比較，而差異不是傳感器造成的假象？由拍攝到我的團隊能行動的產品，延遲是多少？當颱風、火災或洪水造成需求競爭時，調度優先權在誰手上？能清楚回答這四個問題的供應方，賣的是基礎設施；只回答一個 headline 解像度數字的，賣的是一部相機。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "批次補充與承保",
+          "kind": "p",
+          "text": "批次部署亦約束了供應方的預期。當衛星成批建造、成批發射，補充便成為常規而非例外，單一故障終結一項數據服務的風險隨之下降。這對保險、借貸與基建業主有實際意義：他們被要求把衛星證據寫進多年期的流程——組合監測、參數型觸發、資產巡檢周期。可能隨一顆衛星消失而消失的數據源，很難寫進合約；有批次補充實績的星座，則較容易承保——前提是數據權利與服務條款同樣清晰。",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "稀缺轉向解讀",
+          "kind": "p",
+          "text": "還有第二層較安靜的含義。當批次部署成為國家與商業計劃的共同常態，稀缺資源便由影像本身轉移到解讀：定標、變化偵測，以及在決策窗口關閉前把觀測變成決定的流程。香港的保險、物流、能源與金融機構並不缺地球的照片，缺的往往是一條站得住腳的鏈：偵測、核實、歸因、行動，並留有監管機構、再保險公司或法庭能接受的審計痕跡。",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "為連續性而建",
+          "kind": "p",
+          "text": "十二月一個晚上升空的六顆衛星，本身不會解決上述任何問題。但作為一個標記——遙感能力如今如何建成：成批、按節奏、為連續性——遙感五十六號這次發射值得在年終一看。2027年買家要問的，不再是地球有沒有被看著，而是這種觀看是否夠連續、夠可比、規則夠清晰，清晰到可以據以行動。",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "資料來源",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "來源：新華社《我國成功發射遙感五十六號04-09星》（2026年12月26日）；央視及內地媒體關於遙感五十六號01–03星（2026年9月）與22–27星（2026年12月10日）發射的報道。KANTAO 為四象科技（SkySight）授權合作方，負責民用及商業遙感數據與空間信息服務的海外市場推廣。"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "category": "Perspective",
+      "title": "Six at a Time",
+      "intro": "At 7:40 p.m. Beijing time on 26 December 2026, a Long March-4B rocket lifted off from the Jiuquan Satellite Launch Center carrying satellites 04 to 09 of the Yaogan-56 remote sensing group. Xinhua reported that the six spacecraft entered their planned orbit successfully, and that they will be used for scientific experiments, land and resource surveys, crop yield estimation, and disaster prevention and reduction. The flight was the 690th mission of the Long March carrier rocket family.",
+      "date": "2026-12-27",
+      "readTime": "5 min read",
+      "audienceLabel": "Who this is for",
+      "audience": "Insurance, ports and logistics, energy, agriculture, finance and infrastructure teams assessing satellite data procurement and continuity, and readers in Hong Kong and Asia-Pacific.",
+      "boundaryLabel": "Note",
+      "boundary": "This article is for general information only, summarising public reporting as of 27 December 2026. It is not investment, legal or technical advice. Resolution, revisit interval, sensor type and commercial data access for Yaogan-56 have not been made public, and this article does not speculate on them. Hosted model inference, including at regional providers such as KANTAO, remains in preparation and is not a live service.",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "What it does and does not say",
+          "kind": "p",
+          "text": "The official statement is brief, and it is worth being precise about what it does and does not say. It gives no resolution, no revisit interval, no sensor type and no statement about commercial data access. Anyone quoting such figures for this group is going beyond the public record. What the statement does establish is the pattern of deployment — and that pattern is the commercially relevant story.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "Batches of three and six",
+          "kind": "p",
+          "text": "Yaogan-56 has not arrived one satellite at a time. Chinese reporting records satellites 01 to 03 launching in September 2026 alongside another group, satellites 22 to 27 launching from Jiuquan on 10 December, and now satellites 04 to 09, sixteen days later. Whatever the internal logic of the numbering, the cadence is clear: capacity is being added in batches of three and six, on a mature launch vehicle, at intervals measured in weeks rather than years.",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "A constellation is infrastructure",
+          "kind": "p",
+          "text": "That cadence changes what Earth observation is. A single satellite is an instrument. A batch-deployed constellation is infrastructure. The value of infrastructure is not any one image; it is continuity — the ability to return to the same place often enough, and over a long enough period, that change becomes measurable rather than anecdotal. Land and resource surveys, crop yield estimation and disaster reduction, the three civil uses Xinhua names, are all continuity problems. A crop estimate built on one clear image is a guess with good lighting. A crop estimate built on a season of comparable observations is a measurement. The same distinction applies to flood extent, subsidence, deforestation and construction progress: the decision-grade product is the time series, not the snapshot.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "Four questions for any provider",
+          "kind": "p",
+          "text": "For Hong Kong and Asia-Pacific buyers, the lesson is not that this particular group's data will be on a price list. State constellations and commercial constellations operate under different access rules, and conflating the two is a common procurement error. The lesson is about the questions to ask of any provider, state-backed or commercial. How often can you actually observe my area of interest, in the season I care about, under realistic cloud conditions? How consistent is the archive — can this year's image be compared with last year's without the difference being an artefact of the sensor? What is the latency from acquisition to a product my team can act on? Who holds tasking priority when a typhoon, a fire or a flood creates competing demand? A provider answering those four questions clearly is selling infrastructure. A provider answering only with a headline resolution figure is selling a camera.",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "Replenishment and underwriting",
+          "kind": "p",
+          "text": "Batch deployment also disciplines expectations on the supply side. When satellites are built and launched in groups, replenishment becomes routine rather than exceptional, and the risk that a single failure ends a data service falls. That matters to insurers, lenders and infrastructure owners who are asked to embed satellite evidence into multi-year processes — portfolio monitoring, parametric triggers, asset inspection cycles. A data source that might disappear with one spacecraft is hard to write into a contract. A constellation with demonstrated batch replenishment is easier to underwrite, provided the data rights and service terms are equally clear.",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "Scarcity shifts to interpretation",
+          "kind": "p",
+          "text": "There is a second, quieter implication. As batch deployment becomes the norm across state and commercial programmes alike, the scarce resource shifts from imagery itself to interpretation: calibration, change detection, and the workflow that turns an observation into a decision before the decision window closes. Hong Kong firms in insurance, logistics, energy and finance do not lack access to pictures of the Earth. What they often lack is a defensible chain from observation to action — detection, verification, attribution, response — with an audit trail a regulator, a reinsurer or a court would accept.",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "Built for continuity",
+          "kind": "p",
+          "text": "Six satellites on a December evening will not, by themselves, settle any of that. But as a marker of how remote sensing capacity is now built — in batches, on cadence, for continuity — the Yaogan-56 launch is a useful one to end the year on. The question for buyers in 2027 is no longer whether the Earth is being watched. It is whether the watching is continuous enough, comparable enough and governed clearly enough to act on.",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "Sources: Xinhua, \"China launches new remote sensing satellite group\" (26 December 2026); CCTV reporting via Chinese media on the Yaogan-56 01–03 launch (September 2026) and 22–27 launch (10 December 2026). KANTAO is an authorised cooperation partner of SkySight (四象科技) for overseas market development of civil and commercial remote sensing data and spatial information services."
+          ]
+        }
+      ]
+    }
+  },
   "resources/planet-three-tier-monitoring": {
     "zh-hk": {
       "category": "觀點",
@@ -7458,6 +7606,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-27",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "六顆一組",
+        "desc": "2026年12月26日晚上7時40分，長征四號乙運載火箭在酒泉衛星發射中心升空，將遙感五十六號04至09星送入太空。新華社報道，六顆衛星順利進入預定軌道，主要用於科學試驗、國土資源普查、農產品估產和防災減災。這次任務是長征系列運載火箭的第690次飛行。",
+        "href": "resources/yaogan-56-batch-deployment"
+      },
+      {
+        "type": "觀點",
         "date": "2026-12-26",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -7814,6 +7971,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-27",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "Six at a Time",
+        "desc": "At 7:40 p.m. Beijing time on 26 December 2026, a Long March-4B rocket lifted off from the Jiuquan Satellite Launch Center carrying satellites 04 to 09 of the Yaogan-56 remote sensing group. Xinhua reported that the six spacecraft entered their planned orbit successfully, and that they will be used for scientific experiments, land and resource surveys, crop yield estimation, and disaster prevention and reduction. The flight was the 690th mission of the Long March carrier rocket family.",
+        "href": "resources/yaogan-56-batch-deployment"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-26",
