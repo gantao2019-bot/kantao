@@ -376,6 +376,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
     }
   },
 
+  "resources/rocket-lab-launch-cadence": {
+    "zh-hk": {
+      "title": "兩星期兩次升空：發射節奏本身就是產品 | KANTAO",
+      "description": "Rocket Lab 兩星期內為同一保密客戶兩度發射地球觀測衛星，2026 年 26 次任務全數成功。對數據買家而言，節奏就是保障。"
+    },
+    "en": {
+      "title": "Twice in Two Weeks: Launch Cadence Is the Product | KANTAO",
+      "description": "Rocket Lab flew the same confidential Earth-observation customer twice in under two weeks, closing 2026 at 26 missions. Cadence is now the product."
+    }
+  },
   "resources/yaogan-56-batch-deployment": {
     "zh-hk": {
       "title": "六顆一組：遙感五十六號的批次部署 | KANTAO",

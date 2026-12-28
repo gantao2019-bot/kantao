@@ -3041,6 +3041,168 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
       }
   },
 
+  "resources/rocket-lab-launch-cadence": {
+    "zh-hk": {
+      "category": "觀點",
+      "title": "兩星期兩次升空",
+      "intro": "紐西蘭時間 12 月 28 日凌晨，Rocket Lab 的 Electron 火箭自馬希亞半島的 1 號發射場升空，將一顆地球觀測衛星送入 470 公里高的低地球軌道。這次名為「The Fast And The Curious」的任務，是該公司歷來第 105 次、也是 2026 年第 26 次兼年內最後一次飛行。Rocket Lab 公布，旗下 Electron 與 HASTE 兩型載具今年任務成功率為 100%，連續第五年刷新年度發射紀錄，進入 2027 年時手握逾 100 次發射的多年期訂單積壓。",
+      "date": "2026-12-28",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "評估衛星數據採購與供應可得性的保險、港口物流、能源、農業、金融及基建團隊，以及香港及亞太讀者。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至2026年12月28日的公開公布，不構成投資、法律或技術建議。該次任務的客戶、感測器及成像規格未見公開，本文不作臆測。",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "留白之處",
+          "kind": "p",
+          "text": "這則公布最值得留意的一點，恰恰是它刻意留白的地方：客戶保密。Rocket Lab 沒有公布營運商是誰、用甚麼感測器、解像度多少、重訪週期多長，本文亦不會臆測。公司明言的只有三件事：這是不足兩星期內為同一客戶進行的第二次 Electron 發射；雙方簽的是多年期、多次發射協議；而回頭客佔了該公司 2026 年發射的大多數。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "保密、重複、長約",
+          "kind": "p",
+          "text": "保密、重複、長約——三者同時出現，是市場走向成熟的訊號。過去地球觀測是一顆衛星一則新聞稿，每顆星都要隆重宣布。如今真正具商業分量的活動，愈來愈像這一次：營運商按自己掌控的節奏，靜靜為星座增添容量；用的是合作過的發射商；條款是幾年前已談妥的。衛星本身不再是事件，節奏才是。",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "專用發射買得到節奏",
+          "kind": "p",
+          "text": "專用小型發射，正是令這種節奏可以「買得到」的關鍵。共乘發射每公斤成本較低，但乘客只能去主載荷要去的軌道、在主載荷準備好的時間出發。專用載具則讓營運商自行決定軌道、時機，以及星座填補或更替的次序。對成像星座而言，這些不是後勤細節，而是直接決定哪些緯度在甚麼地方時間被覆蓋、一顆故障或老化的衛星多久能被替換、容量能否趕在颱風季、收穫季或工程週期之前到位，而不是之後。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "盡職審查改寫",
+          "kind": "p",
+          "text": "對香港及亞太區的地球觀測數據買家來說，盡職審查的問題因此要改寫。第一個問題仍然是感測器看得見甚麼；但決定一項數據服務能否撐過多年合約的，是補充能力的問題。供應商今日實際在軌的衛星有多少，而不是宣布了多少？背後的發射合約排期如何、與哪家發射商簽？若下季有一顆星故障，替代星要多久才真正開始成像——不是升空，而是完成調試與校準之後？供應商的容量又有多少已承諾給保密或政府客戶，而他們的任務優先級會否排在你之前？",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "證據而非效果圖",
+          "kind": "p",
+          "text": "這些問題，沒有一個能靠解像度數字回答；但每一個，都可以從 Rocket Lab 本週公布的這類證據中得到部分答案：同一客戶的重複飛行、明言的訂單積壓、連串成功任務。一家能在兩星期內為同一客戶飛兩次的營運商，是在公開證明其補充管線真實存在；一家只宣布了星座、卻未公布發射合約的，則是在請買家為一個計劃背書。",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "保密的另一層含意",
+          "kind": "p",
+          "text": "保密本身亦有另一層含意。當地球觀測容量成為保險、金融、物流與政府的基礎設施，部分最認真的使用者並不希望自己的採集模式曝光。保密發射只是其中一層，保密的任務安排與數據權利是另外幾層。受規管行業的買家應預期同樣的保密待遇亦適用於自己，並應以書面問清：你的關注區域、任務紀錄與衍生產品，如何與其他客戶分隔。市場成熟是雙刃的——今日為別人守密的供應商，正是你明日要依賴其保密條款的那一家。",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "節奏不是質素保證",
+          "kind": "p",
+          "text": "當然，發射節奏不能代替數據質素。一顆身處 470 公里軌道的衛星，仍須完成調試、校準並接入處理鏈，才產得出第一件可供決策的產品；公布對這顆星何時做到這一步隻字未提。節奏是可靠服務的必要條件，而非充分條件。",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "2027 年採購準則",
+          "kind": "p",
+          "text": "但這正是 2026 年變化最大的一環。一年 26 次任務全數成功、訂單積壓逾百、同一地球觀測客戶兩星期內兩度升空——這就是「進入軌道」由瓶頸變成服務水平指標的模樣。2027 年採購時，值得列入短名單的供應商，是那些能以已飛行的硬件、而非效果圖，證明這種節奏的人。",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "資料來源",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "資料來源：Rocket Lab Corporation 經 GlobeNewswire 發布《Mission Success: Rocket Lab Closes Out Record-Breaking 2026 With 105th Electron Launch》（2026 年 12 月 27 日）。該公布未披露客戶、感測器及成像規格，本文亦不作臆測。KANTAO 為四象科技（SkySight）授權合作方，負責民用及商業遙感數據與空間信息服務的海外市場推廣。"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "category": "Perspective",
+      "title": "Twice in Two Weeks",
+      "intro": "In the early hours of 28 December New Zealand time, Rocket Lab's Electron rocket lifted off from Launch Complex 1 on the Mahia Peninsula and deployed a single Earth observation satellite into a 470-kilometre low Earth orbit. The mission, named \"The Fast And The Curious\", was the company's 105th overall and its 26th and final flight of 2026. Rocket Lab reports 100% mission success across its Electron and HASTE vehicles for the year, a fifth consecutive annual launch record, and a multi-year backlog of more than 100 launches going into 2027.",
+      "date": "2026-12-28",
+      "readTime": "5 min read",
+      "audienceLabel": "Who this is for",
+      "audience": "Insurance, ports and logistics, energy, agriculture, finance and infrastructure teams assessing satellite data procurement and continuity, and readers in Hong Kong and Asia-Pacific.",
+      "boundaryLabel": "Note",
+      "boundary": "This article is for general information only, summarising public announcements as of 28 December 2026. It is not investment, legal or technical advice. The customer, sensor and imaging specifications for this mission were not disclosed, and this article does not speculate on them.",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "The blank space",
+          "kind": "p",
+          "text": "The detail that matters most is the one the announcement deliberately leaves blank. The customer is confidential. Rocket Lab does not name the operator, the sensor, the resolution or the revisit pattern, and this article will not guess at them. What the company does say is that this was its second Electron launch in less than two weeks for the same customer, under a multi-year, multi-launch agreement, and that returning customers accounted for the majority of its 2026 launches.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "Anonymity, repetition, long term",
+          "kind": "p",
+          "text": "That combination — anonymity, repetition, and a long-term contract — is a sign of a maturing market. Earth observation used to announce itself satellite by satellite, with a press release for every spacecraft. Increasingly, the commercially significant activity looks like this instead: an operator quietly adding capacity to a constellation on a schedule it controls, using a launch provider it has already flown with, under terms agreed years in advance. The satellite is not the event. The cadence is.",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "Dedicated launch makes cadence purchasable",
+          "kind": "p",
+          "text": "Dedicated small launch is what makes that cadence purchasable. A rideshare slot is cheaper per kilogram, but the passenger goes where the primary payload goes, when the primary payload is ready. A dedicated vehicle lets an operator choose the orbit, the timing and the sequence in which a constellation is filled out or replenished. For an imaging constellation, those choices are not logistics; they determine which latitudes get covered at which local times, how quickly a failed or ageing satellite is replaced, and whether capacity can be surged ahead of a season — a typhoon season, a harvest, a construction cycle — rather than after it.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "Reframing due diligence",
+          "kind": "p",
+          "text": "For buyers of Earth observation data in Hong Kong and across Asia-Pacific, this reframes the due-diligence questions. The first question is still what the sensor can see. But the questions that decide whether a data service survives contact with a multi-year contract are about replenishment. How many satellites does the provider actually have in orbit today, as opposed to announced? What is the contracted launch manifest behind them, and with whom? If a spacecraft fails next quarter, how long until its replacement is imaging — not launched, imaging, after commissioning and calibration? How much of the provider's capacity is already committed to confidential or government customers whose tasking may take priority over yours?",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "Evidence, not renderings",
+          "kind": "p",
+          "text": "None of those questions can be answered from a resolution figure. All of them can be answered, at least in part, from evidence of the kind Rocket Lab published this week: repeat flights for the same customer, a stated backlog, a run of successful missions. An operator that flies twice in two weeks for one customer is demonstrating, in public, that its replenishment pipeline is real. An operator that has announced a constellation but not a launch contract is asking buyers to underwrite a plan.",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "The other side of confidentiality",
+          "kind": "p",
+          "text": "There is a second implication, about confidentiality itself. As Earth observation capacity becomes infrastructure for insurance, finance, logistics and government, some of its most serious users will not want their collection patterns visible. A confidential launch is one layer of that discretion; confidential tasking and data rights are others. Buyers in regulated industries should expect the same discretion to be available to them — and should ask, in writing, how their areas of interest, tasking history and derived products are segregated from other customers'. The maturity of the market cuts both ways: the provider protecting another customer's anonymity today is the provider whose confidentiality terms you will rely on tomorrow.",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "Cadence is not quality",
+          "kind": "p",
+          "text": "None of this makes launch cadence a substitute for data quality. A satellite in a 470-kilometre orbit still has to be commissioned, calibrated and integrated into a processing chain before it produces a single decision-grade product, and the announcement says nothing about when that will happen for this spacecraft. Cadence is a necessary condition for a dependable service, not a sufficient one.",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "The 2027 procurement test",
+          "kind": "p",
+          "text": "But it is the condition that has changed most in 2026. Twenty-six successful missions in a year, a backlog above one hundred, and the same Earth observation customer flying twice inside a fortnight: that is what it looks like when access to orbit stops being the bottleneck and becomes a service level. For 2027 procurement, the providers worth shortlisting are the ones who can show that rhythm — in flown hardware, not in renderings.",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "Sources: Rocket Lab Corporation via GlobeNewswire, \"Mission Success: Rocket Lab Closes Out Record-Breaking 2026 With 105th Electron Launch\" (27 December 2026). The customer, sensor and imaging specifications were not disclosed in that announcement and are not speculated on here. KANTAO is an authorised cooperation partner of SkySight (四象科技) for overseas market development of civil and commercial remote sensing data and spatial information services."
+          ]
+        }
+      ]
+    }
+  },
   "resources/yaogan-56-batch-deployment": {
     "zh-hk": {
       "category": "觀點",
@@ -7606,6 +7768,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-28",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "兩星期兩次升空",
+        "desc": "紐西蘭時間 12 月 28 日凌晨，Rocket Lab 的 Electron 火箭自馬希亞半島的 1 號發射場升空，將一顆地球觀測衛星送入 470 公里高的低地球軌道。這次名為「The Fast And The Curious」的任務，是該公司歷來第 105 次、也是 2026 年第 26 次兼年內最後一次飛行。Rocket Lab 公布，旗下 Electron 與 HASTE 兩型載具今年任務成功率為 100%，連續第五年刷新年度發射紀錄，進入 2027 年時手握逾 100 次發射的多年期訂單積壓。",
+        "href": "resources/rocket-lab-launch-cadence"
+      },
+      {
+        "type": "觀點",
         "date": "2026-12-27",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -7971,6 +8142,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-28",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "Twice in Two Weeks",
+        "desc": "In the early hours of 28 December New Zealand time, Rocket Lab's Electron rocket lifted off from Launch Complex 1 on the Mahia Peninsula and deployed a single Earth observation satellite into a 470-kilometre low Earth orbit. The mission, named \"The Fast And The Curious\", was the company's 105th overall and its 26th and final flight of 2026. Rocket Lab reports 100% mission success across its Electron and HASTE vehicles for the year, a fifth consecutive annual launch record, and a multi-year backlog of more than 100 launches going into 2027.",
+        "href": "resources/rocket-lab-launch-cadence"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-27",
