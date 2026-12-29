@@ -376,6 +376,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
     }
   },
 
+  "resources/iride-nimbus-sar-radar": {
+    "zh-hk": {
+      "title": "意大利IRIDE添雷達星：雲下夜裡也要看見 | KANTAO",
+      "description": "意大利12月28日發射六顆Nimbus SAR雷達衛星，IRIDE在軌衛星增至45顆。雷達監測為何值得香港及亞太買家重視。"
+    },
+    "en": {
+      "title": "IRIDE Adds Radar: Seeing Through Cloud and Night | KANTAO",
+      "description": "Italy launched six Nimbus SAR satellites on 28 December, taking IRIDE to 45 in orbit. Why radar now matters for Hong Kong and Asia-Pacific buyers."
+    }
+  },
   "resources/rocket-lab-launch-cadence": {
     "zh-hk": {
       "title": "兩星期兩次升空：發射節奏本身就是產品 | KANTAO",

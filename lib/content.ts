@@ -3041,6 +3041,182 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
       }
   },
 
+  "resources/iride-nimbus-sar-radar": {
+    "zh-hk": {
+      "category": "觀點",
+      "title": "雲下夜裡，也要看見",
+      "intro": "2026年12月28日，一枚 Vega-C 火箭自法屬圭亞那的歐洲太空港升空，為意大利國家地球觀測基礎設施 IRIDE 送上六顆 Nimbus SAR 衛星。歐洲太空總署（ESA）表示，這是 IRIDE 自2025年1月首顆探路星入軌以來的第七次發射，在軌衛星總數增至45顆。六顆新星被送入約550公里高的軌道，由 Thales Alenia Space 意大利公司擔任主承包商；計劃由意大利太空總署（ASI）擁有、ESA 協調開發，參與的意大利企業超過70家。",
+      "date": "2026-12-29",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "評估衛星數據採購與監測連續性的保險、基建、港口物流、金融及公用事業團隊，以及香港及亞太讀者。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至2026年12月29日的公開公布，不構成投資、法律或技術建議。ESA 公布未述明 Nimbus SAR 的分辨率和重訪數字，本文不作推測。",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "雷達才是關鍵詞",
+          "kind": "p",
+          "text": "45顆是標題數字，但更重要的詞是「雷達」。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "光學的限制",
+          "kind": "p",
+          "text": "在此之前，IRIDE 在軌的是光學衛星。ESA 指出，其 Hawk 地球觀測衛星已有六顆於12月較早時投入運作，Eaglet II 衛星則預計2027年初投入運作。光學影像直觀易懂，看起來像照片，土地覆蓋、工程進度、海岸變化等題目，非專家也容易判讀。但光學感測器有一個基本限制：它依賴反射的陽光，夜間和雲層都會令它失效。",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "SAR 原理不同",
+          "kind": "p",
+          "text": "合成孔徑雷達（SAR）的原理不同。雷達衛星主動發出訊號，再以回波成像，因此可以穿雲、可以在夜間觀測，特別適合量度地面形變，以及在造成災害的天氣仍未散去時，繪製水浸範圍。ESA 將 Nimbus SAR 形容為高分辨率雷達影像，用以補足 IRIDE 現有的遙感產品。ESA 在這次公布中並未給出分辨率或重訪間隔數字；在營運方正式公布之前，外間流傳的相關數字都應謹慎看待。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "星座的星座",
+          "kind": "p",
+          "text": "IRIDE 的組織方式同樣值得留意。ESA 稱它為「星座的星座」，整個系統除衛星外，還包括處理數據、生產應用產品的地面基礎設施。計劃最終目標是向意大利當局提供多達50項服務，其中18項已經可用。ESA 列出的應用包括監測地面形變、土地覆蓋、水文地質資源、火災、海岸保護、空氣質素、天氣及關鍵基礎設施。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "決策，而非影像",
+          "kind": "p",
+          "text": "這份清單值得香港及亞太讀者細看，因為它列的不是影像，而是決策。地面形變關係到斜坡、隧道、填海土地和老舊樓宇的業主；颱風過後的水浸範圍關係到保險公司和貸款機構，而那正是雲層最厚、光學衛星最幫不上忙的時候；海岸保護和水文地質監測，則關係到港口、公用事業和政府的適應開支規劃。每一種情況下，有價值的都不是一張照片，而是可以重複量度、按營運流程節奏交付的數據。",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "連續性與可比性",
+          "kind": "p",
+          "text": "這正是雷達改變採購對話之處。不少買家至今仍先問「最清晰的光學影像」。對某些工作而言這是合理問題，但對必須在雨季持續進行的監測來說，這不是正確的第一問。更好的問題是關於連續性和可比性：供應商能否穿雲觀測同一資產，事件在夜間發生時能否看見？時間序列是否一致，令本月的量度可以與上月比較，而差異不是感測器或處理流程造成的假象？由觀測到工程師、核保人員或資產管理人可據以行動的產品，需要多久？災後多個客戶爭用同一次過境時，誰有優先權？",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "結構啟示，非價目表",
+          "kind": "p",
+          "text": "IRIDE 本身是服務意大利當局的國家計劃，資金來自意大利國家復甦與韌性計劃及補充計劃，並有歐盟 NextGenerationEU 資金支持。它的數據安排不應被假設為供海外買家選購的商業價目表。亞太地區可借鑑的是結構而非交易：一個認真的地球觀測系統，現時會結合光學與雷達感測、地面處理和具名的公共服務，並以批次方式建設——由首顆探路星到45顆在軌衛星，不足兩年。",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "按成果訂規格",
+          "kind": "p",
+          "text": "對香港保險、基建、物流和金融業而言，實際啟示是按監測成果而非單一感測器類型來訂規格。寫成「每月光學影像」的要求，恰恰會在風暴令資產最需要被看見時失效。寫成「穿雲偵測地面形變和水浸範圍，具備一致的檔案和明確的交付時間」，則迫使供應商提出光學、雷達和分析的正確組合，也令不同方案可以互相比較。",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "雷達成為必需",
+          "kind": "p",
+          "text": "法屬圭亞那升空的六顆雷達衛星，不會即時改變香港資產業主明天可以買到甚麼。但它標誌着一個轉捩點：連國家級光學星座也把雷達視為必需而非可選。在一個最重大事件往往伴隨雲層而來的地區，這個訊號值得在2027年的採購中認真對待。",
+          "items": []
+        },
+        {
+          "n": "10",
+          "heading": "資料來源",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "來源：歐洲太空總署《Six radar satellites join Italy's IRIDE》（2026年12月28日），https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride 。該公布未有述明 Nimbus SAR 的分辨率和重訪數字，本文不作推測。KANTAO 為四象科技授權合作方，負責民用及商業遙感數據與空間信息服務的海外市場推廣。"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "category": "Perspective",
+      "title": "Seeing Through Cloud and Night",
+      "intro": "On 28 December 2026, a Vega-C rocket lifted off from Europe's Spaceport in French Guiana carrying six Nimbus SAR satellites for IRIDE, Italy's national Earth observation infrastructure. The European Space Agency (ESA) reports that this was the seventh IRIDE launch since the first pathfinder reached orbit in January 2025, and that it brings the total number of IRIDE satellites in orbit to 45. The six new spacecraft were placed at an altitude of about 550 kilometres. They were built by Thales Alenia Space Italy as prime contractor, within a programme owned by the Italian Space Agency (ASI), coordinated by ESA, and involving more than 70 companies across Italy.",
+      "date": "2026-12-29",
+      "readTime": "5 min read",
+      "audienceLabel": "Who this is for",
+      "audience": "Insurance, infrastructure, ports and logistics, finance and utilities teams assessing satellite data procurement and monitoring continuity, and readers in Hong Kong and Asia-Pacific.",
+      "boundaryLabel": "Note",
+      "boundary": "This article is for general information only, summarising public announcements as of 29 December 2026. It is not investment, legal or technical advice. ESA's announcement did not state resolution or revisit figures for Nimbus SAR, and this article does not speculate on them.",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "Radar is the word",
+          "kind": "p",
+          "text": "The headline number is 45. The more important word is \"radar\".",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "The limits of optical",
+          "kind": "p",
+          "text": "Until this launch, IRIDE's satellites in orbit were optical. ESA notes that six of its Hawk for Earth Observation satellites became operational earlier in December, and that its Eaglet II satellites are expected to become operational in early 2027. Optical imagery is intuitive: it looks like a photograph, and for land cover, construction progress or coastal change it is often the easiest product for a non-specialist to read. But optical sensors share a basic constraint. They depend on reflected sunlight, so they are limited by darkness and by cloud.",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "How SAR differs",
+          "kind": "p",
+          "text": "Synthetic aperture radar works differently. A SAR satellite sends out its own radar signal and builds an image from what returns. That is why radar can observe through cloud and at night, and why it is particularly useful for measuring ground movement and mapping flood-affected areas when the weather that caused the problem is still overhead. ESA describes the Nimbus SAR satellites as high-resolution radar imaging intended to complement IRIDE's existing remote-sensing products. It does not, in this announcement, publish a resolution figure or a revisit interval, and buyers should treat any such numbers quoted elsewhere with care until the operator states them.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "A constellation of constellations",
+          "kind": "p",
+          "text": "IRIDE is also instructive because of how it is organised. ESA calls it a \"constellation of constellations\", and the system includes ground infrastructure to process data and produce applications, not just spacecraft. The programme aims eventually to provide up to 50 services to Italian authorities, of which 18 are already accessible. The applications ESA lists include monitoring ground motion, land cover and hydrogeological resources, fires, coastal protection, air quality, weather and critical infrastructure.",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "Decisions, not images",
+          "kind": "p",
+          "text": "That list deserves attention in Hong Kong and across Asia-Pacific, because it is not a list of images. It is a list of decisions. Ground motion matters to owners of slopes, tunnels, reclaimed land and ageing buildings. Flood extent matters to insurers and lenders after a typhoon, when cloud cover is at its worst and optical satellites are least useful. Coastal protection and hydrogeological monitoring matter to ports, utilities and governments planning adaptation spending. In each case, the value is not a single picture but a repeatable measurement, delivered on a schedule that fits an operational process.",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "Continuity and comparability",
+          "kind": "p",
+          "text": "This is where radar changes procurement conversations. Many buyers still start by asking for the sharpest optical image. That is a reasonable question for some tasks, but it is the wrong first question for monitoring that must continue through a rainy season. The better questions are about continuity and comparability. Can the provider observe the same asset through cloud, and at night if an event occurs after dark? How consistent is the time series, so that this month's measurement can be compared with last month's without the difference being an artefact of the sensor or the processing? How quickly can an observation become a product that an engineer, underwriter or asset manager can act on? And who holds tasking priority when several customers need the same pass after a disaster?",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "A structural lesson, not a price list",
+          "kind": "p",
+          "text": "IRIDE itself is a national programme for Italian authorities, funded through Italy's National Recovery and Resilience Plan and complementary plan, with European Union NextGenerationEU funding. Its data arrangements should not be assumed to be a commercial price list for overseas buyers. The lesson for Asia-Pacific is structural rather than transactional: a serious Earth observation system now combines optical and radar sensing, ground processing and named public services, and it is built in batches over less than two years from first pathfinder to 45 satellites.",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "Specify outcomes",
+          "kind": "p",
+          "text": "For Hong Kong firms in insurance, infrastructure, logistics and finance, the practical implication is to specify monitoring outcomes rather than sensor types alone. A requirement written as \"monthly optical imagery\" will fail precisely when a storm makes the asset most interesting. A requirement written as \"detect ground movement and flood extent through cloud, with a consistent archive and a defined delivery time\" forces the provider to propose the right mix of optical, radar and analytics — and makes competing proposals comparable.",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "Radar as essential",
+          "kind": "p",
+          "text": "Six radar satellites over French Guiana will not by themselves change what a Hong Kong asset owner can buy tomorrow. But they mark the point at which even a national optical constellation treats radar as essential rather than optional. In a region where the most consequential events arrive with cloud, that is a signal worth taking seriously in 2027 procurement.",
+          "items": []
+        },
+        {
+          "n": "10",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "Sources: European Space Agency, \"Six radar satellites join Italy's IRIDE\" (28 December 2026), https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride . Resolution and revisit figures for Nimbus SAR were not stated in that announcement and are not speculated on here. KANTAO is an authorised cooperation partner of SkySight (四象科技) for overseas market development of civil and commercial remote sensing data and spatial information services."
+          ]
+        }
+      ]
+    }
+  },
   "resources/rocket-lab-launch-cadence": {
     "zh-hk": {
       "category": "觀點",
@@ -7768,6 +7944,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2026-12-29",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "雲下夜裡，也要看見",
+        "desc": "2026年12月28日，一枚 Vega-C 火箭自法屬圭亞那的歐洲太空港升空，為意大利國家地球觀測基礎設施 IRIDE 送上六顆 Nimbus SAR 衛星。歐洲太空總署（ESA）表示，這是 IRIDE 自2025年1月首顆探路星入軌以來的第七次發射，在軌衛星總數增至45顆。六顆新星被送入約550公里高的軌道，由 Thales Alenia Space 意大利公司擔任主承包商；計劃由意大利太空總署（ASI）擁有、ESA 協調開發，參與的意大利企業超過70家。",
+        "href": "resources/iride-nimbus-sar-radar"
+      },
+      {
+        "type": "觀點",
         "date": "2026-12-28",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -8142,6 +8327,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2026-12-29",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "Seeing Through Cloud and Night",
+        "desc": "On 28 December 2026, a Vega-C rocket lifted off from Europe's Spaceport in French Guiana carrying six Nimbus SAR satellites for IRIDE, Italy's national Earth observation infrastructure. The European Space Agency (ESA) reports that this was the seventh IRIDE launch since the first pathfinder reached orbit in January 2025, and that it brings the total number of IRIDE satellites in orbit to 45. The six new spacecraft were placed at an altitude of about 550 kilometres. They were built by Thales Alenia Space Italy as prime contractor, within a programme owned by the Italian Space Agency (ASI), coordinated by ESA, and involving more than 70 companies across Italy.",
+        "href": "resources/iride-nimbus-sar-radar"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-28",
