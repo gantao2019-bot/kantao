@@ -376,6 +376,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
     }
   },
 
+  "resources/omnisat-1-shared-gpu-server-in-orbit": {
+    "zh-hk": {
+      "title": "OmniSat-1：軌道上的共享 GPU 伺服器 | KANTAO",
+      "description": "DPhi Space 的 OmniSat-1 將讓開發者把自家 AI 模型放上衛星運行。共享軌道算力改變甚麼，又有甚麼尚未證明？"
+    },
+    "en": {
+      "title": "OmniSat-1: A Shared GPU Server in Orbit | KANTAO",
+      "description": "DPhi Space's OmniSat-1 will let developers run their own AI models on board. What shared orbital compute changes — and what it does not yet prove."
+    }
+  },
   "resources/iride-nimbus-sar-radar": {
     "zh-hk": {
       "title": "意大利IRIDE添雷達星：雲下夜裡也要看見 | KANTAO",

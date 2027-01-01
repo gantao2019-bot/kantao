@@ -3041,6 +3041,168 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
       }
   },
 
+  "resources/omnisat-1-shared-gpu-server-in-orbit": {
+    "zh-hk": {
+      "category": "觀點",
+      "title": "在感測器旁邊租算力",
+      "intro": "大多數衛星都是為單一擁有人、單一任務而建：星上電腦只服務該任務，數據先傳回地面，分析之後才在別處進行。2026年12月29日，瑞士公司 DPhi Space 與保加利亞衛星製造商 EnduroSat 公布另一種安排：OmniSat-1，DPhi Space 首顆量產衛星，核心是一台像地面雲端算力般共享的 GPU 伺服器。發射時間不早於2027年第四季，採用 EnduroSat 的 FRAME S 平台。",
+      "date": "2027-01-01",
+      "readTime": "5 分鐘",
+      "audienceLabel": "適合讀者",
+      "audience": "評估衛星數據、星上處理與監測服務採購的海事、基建、保險、環境及金融團隊，以及香港及亞太讀者。",
+      "boundaryLabel": "聲明",
+      "boundary": "本文僅供一般資訊參考，總結截至2027年1月1日的公開公布，不構成投資、法律或技術建議。文中性能與成本數字為公布公司的說法，衛星尚未發射，公告未披露價格或服務水平。",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "誰決定衛星找甚麼",
+          "kind": "p",
+          "text": "分別在於：誰有權決定衛星要找甚麼。按兩家公司描述的模式，開發者把自家 AI 模型部署在星上感測器旁邊，影像、訊號及其他數據一採集便即時處理。衛星搭載的太空伺服器由多顆 GPU、CPU、FPGA 與網絡儲存組成，可讓多名客戶同時運行應用程式，各自處理衛星飛越不同地區時採集的數據。公告稱，開發者自行決定在集群上運行甚麼，並如使用雲端服務般只為用量付費。公告未披露任何價格，外界亦不應自行假設。",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "下傳結論，而非原始影像",
+          "kind": "p",
+          "text": "實際賣點在於甚麼需要經下行鏈路傳回地面。原始衛星數據體積龐大，下行鏈路往往是地球觀測流程的瓶頸。若處理在軌道上完成，傳回地面的可以是結論而非原始影像：一艘被偵測到的船隻、一處被標記的變化、一份值得再看一次的地點清單。DPhi Space 表示，在軌處理可透過地球同步中繼的實時鏈路，在數分鐘內交付這些結論，成本較下傳原始數據低一個數量級。這些是一顆尚未升空的衛星的公司宣稱，應理解為有待在軌驗證的目標，而非已量度的服務水平。",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "一個數據點，附保留條件",
+          "kind": "p",
+          "text": "目前只有一個具體數據點，而且附帶保留條件。同一集群可作為一個大型系統運行；在該配置下，DPhi Space 稱其團隊在 OmniSat-1 的工程模型上運行了 DeepSeek V4.1 Flash——一個參數量達數千億的開源模型——未經任何優化達每秒 14 個 token。地面上的工程模型不等於軌道上的衛星：它不面對相同的電力、散熱與輻射限制，而 token 速度亦說明不了模型分類洪水邊界或「暗船」的準確程度。不過，這次測試顯示了預期的工作負載級別：由投入運作首日起在星上運行大型開源模型，而非僅限衛星傳統搭載的小型固定演算法。",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "並非空載升空",
+          "kind": "p",
+          "text": "OmniSat-1 升空時並非空載。它搭載一台每像素 1.5 米的全色相機，以及一台採集多個光譜波段的高光譜相機，軟件團隊在衛星投入運作後即可在此基礎上開發，無須自備硬件。擁有自家儀器的客戶可把載荷託管在載荷艙內，連接同一台算力伺服器；託管載荷可運行自身工作負載、把數據提供予星上其他開發者，或與成像感測器結合使用。託管載荷容量有限，軟件團隊可在2027年底發射前測試及上傳應用程式。",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "它所測試的商業模式",
+          "kind": "p",
+          "text": "對香港讀者而言，值得關注的不是硬件，而是它所測試的商業模式。共享、多租戶的衛星降低了軟件團隊的入場門檻：無須建造航天器，無須營運地面段，只需部署模型並按算力用量付費。這或適合海事監測、基礎設施巡檢、環境篩查或保險流程——這些場景中，真正有價值的產出是警報，而非影像檔案。但它亦帶來單一擁有人衛星沒有的問題：租戶之間在算力、數據以至任務優先權上如何隔離？當兩名客戶同時想要同一趟過境，誰優先？原始數據、衍生結論，以及在星上學到的模型改進，歸誰所有？若星上模型把一幅影像判斷為不重要而捨棄，事後卻發現它對索償、審計或爭議至關重要，原始數據還能否取回，保留多久？",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "規模問題",
+          "kind": "p",
+          "text": "規模亦是問題。OmniSat-1 是規劃中軌道算力星座的首個節點，而 FRAME S 是為量產而設的標準化 ESPA 級平台，兩家公司稱技術在軌驗證後可快速擴展。這個次序是對的：先一顆衛星，在軌證明，再建星座。在此之前，單顆航天器意味著對亞太區任何資產的重訪都有限，星上算力多強亦然。處理再快，過境不頻繁仍是不頻繁。",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "由交付圖片到交付答案",
+          "kind": "p",
+          "text": "這些保留並不否定大方向。地球觀測正由交付圖片轉向交付答案，而答案愈來愈在盡可能接近感測器的位置計算。OmniSat-1 是這個想法一次清晰、有日期的測試：共享 GPU 伺服器、第三方模型、託管載荷、下傳結論而非原始數據，發射不早於2027年底。因此，買家在2027年要問的是實務問題：甚麼已獲證明，是在地面還是在軌道？哪些延遲是合約承諾而非願景？保留了哪些原始數據供核實？當需求超過容量，共享衛星如何運作？",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "一趟又一趟過境",
+          "kind": "p",
+          "text": "一顆任何人都能編程的衛星，想法吸引。它能否成為可靠的基礎設施，將以慣常方式決定：真正入軌之後，一趟又一趟過境實際交付了甚麼。",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "資料來源",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "資料來源：DPhi Space《DPhi Space to launch OmniSat-1, a shared GPU server, with EnduroSat》（2026年12月29日），https://www.dphispace.com/news/endurosat-omnisat-1 ；EnduroSat《DPhi Space Selects EnduroSat for OmniSat-1 GPU Satellite》（2026年12月29日），https://www.endurosat.com/news/dphi-space-selects-endurosat-to-launch-omnisat-1-a-gpu-satellite-anyone-can-program/ 。文中性能與成本數字為兩家公司公布的說法；衛星尚未發射，公告未披露價格或服務水平。KANTAO 為四象科技（SkySight）授權合作方，負責民用及商業遙感數據與空間信息服務的海外市場推廣。"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "category": "Perspective",
+      "title": "Renting Compute Next to the Sensor",
+      "intro": "Most satellites are built for one owner and one job. Their computer serves that owner's mission, the data comes down to the ground, and analysis happens afterwards, somewhere else. On 29 December 2026, Swiss company DPhi Space and Bulgarian satellite manufacturer EnduroSat announced a different arrangement: OmniSat-1, DPhi Space's first production satellite, built around a GPU server shared the way cloud compute is shared on Earth. Launch is scheduled no earlier than the fourth quarter of 2027, on EnduroSat's FRAME S platform.",
+      "date": "2027-01-01",
+      "readTime": "5 min read",
+      "audienceLabel": "Who this is for",
+      "audience": "Maritime, infrastructure, insurance, environmental and finance teams assessing satellite data, on-board processing and monitoring services, and readers in Hong Kong and Asia-Pacific.",
+      "boundaryLabel": "Note",
+      "boundary": "This article is for general information only, summarising public announcements as of 1 January 2027. It is not investment, legal or technical advice. Performance and cost figures are the companies' as announced; the satellite has not yet launched and no prices or service levels were disclosed.",
+      "questionsTitle": "",
+      "questions": [],
+      "sections": [
+        {
+          "n": "01",
+          "heading": "Who decides what to look for",
+          "kind": "p",
+          "text": "The distinction matters because it changes who gets to decide what a satellite looks for. Under the model the companies describe, developers deploy their own AI models next to the sensors on board and process imagery, signals and other data as it is acquired. The satellite carries a space server made up of multiple GPUs, CPUs, FPGAs and network-attached storage, allowing several customers to run applications at the same time, each working on data collected as the satellite passes over one region after another. Developers, the announcement says, decide what runs on the cluster and pay only for what they use, as they would with a cloud provider. No prices were disclosed, and none should be assumed.",
+          "items": []
+        },
+        {
+          "n": "02",
+          "heading": "Insights, not raw scenes",
+          "kind": "p",
+          "text": "The practical promise is about what crosses the downlink. Raw satellite data is bulky, and the link to the ground is the bottleneck in many Earth-observation workflows. If processing happens in orbit, what comes down can be an insight rather than the raw scene: a detected vessel, a flagged change, a short list of locations worth a second look. DPhi Space says in-orbit processing makes it possible to deliver those insights in minutes over a real-time link through geostationary relay, and that this can bring cost down by an order of magnitude compared with downlinking raw data. Those are the company's claims for a satellite that has not yet flown, and they should be read as targets to be verified in orbit, not as measured service levels.",
+          "items": []
+        },
+        {
+          "n": "03",
+          "heading": "One data point, with caveats",
+          "kind": "p",
+          "text": "There is one concrete data point, and it comes with its own caveat. The same cluster can operate as one large system, and in that configuration DPhi Space says its team ran DeepSeek V4.1 Flash, an open-source model with hundreds of billions of parameters, on the engineering model of OmniSat-1 at 14 tokens per second before any optimisation. An engineering model on the ground is not a satellite in orbit: it does not face the same power, thermal or radiation constraints, and token speed says little about how accurately a model will classify a flood boundary or a dark vessel. Still, the test signals the intended class of workload — large open models on board from the first day of operations, rather than only the small, fixed algorithms satellites have traditionally carried.",
+          "items": []
+        },
+        {
+          "n": "04",
+          "heading": "Not launching empty",
+          "kind": "p",
+          "text": "OmniSat-1 will not launch empty. It carries a panchromatic camera delivering imagery at 1.5 metres per pixel and a hyperspectral camera capturing multiple spectral bands, so software teams can build on both once the satellite is operational, without flying hardware of their own. Customers with their own instruments can host them in the payload bay, connected to the same compute server; a hosted payload can run its own workloads, offer its data to other developers on board, or combine it with the imaging sensors. Capacity for hosted payloads is limited, and software teams can test and upload applications until late 2027, ahead of launch.",
+          "items": []
+        },
+        {
+          "n": "05",
+          "heading": "The business model it tests",
+          "kind": "p",
+          "text": "For Hong Kong readers, the interest is less the hardware than the business model it tests. A shared, multi-tenant satellite lowers the entry point for a software team: no spacecraft to build, no ground segment to operate, just a model to deploy and a bill for compute used. That could suit maritime monitoring, infrastructure inspection, environmental screening or insurance workflows where the valuable output is an alert, not an archive of scenes. But it also raises questions that a single-owner satellite does not. How are tenants isolated from one another, in compute, in data and in tasking priority when two customers want the same pass? Who owns the raw data, the derived insight and the model improvements learned on board? If an on-orbit model discards a scene as uninteresting and it later turns out to matter — for a claim, an audit or a dispute — is the raw data still retrievable, and for how long?",
+          "items": []
+        },
+        {
+          "n": "06",
+          "heading": "The question of scale",
+          "kind": "p",
+          "text": "There is also the question of scale. OmniSat-1 is the first node of a planned orbital compute constellation, and the FRAME S platform is a standardised, ESPA-class design built for serial production, which the companies say opens the possibility of rapid scaling once the technology is proven in orbit. That sequence is the right order: one satellite first, proof in orbit, then a constellation. Until then, a single spacecraft means limited revisit over any given asset in Asia-Pacific, whatever the compute on board. Fast processing of an infrequent pass is still an infrequent pass.",
+          "items": []
+        },
+        {
+          "n": "07",
+          "heading": "From pictures to answers",
+          "kind": "p",
+          "text": "None of this diminishes the direction of travel. Earth observation is moving from delivering pictures to delivering answers, and answers are increasingly computed as close to the sensor as possible. OmniSat-1 is a clear, dated test of that idea: a shared GPU server, third-party models, hosted payloads and insights downlinked instead of raw data, with launch no earlier than late 2027. The questions for buyers in 2027 are therefore practical ones. What has been demonstrated, on the ground or in orbit? What latency is contractual rather than aspirational? What raw data is retained for verification? And how does a shared satellite behave when demand exceeds capacity?",
+          "items": []
+        },
+        {
+          "n": "08",
+          "heading": "Pass after pass",
+          "kind": "p",
+          "text": "A satellite that anyone can program is an attractive idea. Whether it becomes dependable infrastructure will be decided the usual way: by what it delivers, pass after pass, once it is actually in orbit.",
+          "items": []
+        },
+        {
+          "n": "09",
+          "heading": "Sources",
+          "kind": "list",
+          "text": "",
+          "items": [
+            "Sources: DPhi Space, \"DPhi Space to launch OmniSat-1, a shared GPU server, with EnduroSat\" (29 December 2026), https://www.dphispace.com/news/endurosat-omnisat-1 ; EnduroSat, \"DPhi Space Selects EnduroSat for OmniSat-1 GPU Satellite\" (29 December 2026), https://www.endurosat.com/news/dphi-space-selects-endurosat-to-launch-omnisat-1-a-gpu-satellite-anyone-can-program/ . Performance and cost figures quoted are the companies' as announced; the satellite has not yet launched and no prices or service levels were disclosed. KANTAO is an authorised cooperation partner of SkySight (四象科技) for overseas market development of civil and commercial remote sensing data and spatial information services."
+          ]
+        }
+      ]
+    }
+  },
   "resources/iride-nimbus-sar-radar": {
     "zh-hk": {
       "category": "觀點",
@@ -7942,6 +8104,24 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "先確認數據適配，再評估交付價值。",
     "intro": "透過示範案例、白皮書、FAQ、樣本報告及方法論，評估您的關注區域、更新需求、驗證方法與交付邊界，為試點及採購準備可核查的問題。",
     "items": [
+      {
+        "type": "觀點",
+        "date": "2027-01-01",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "在感測器旁邊租算力",
+        "desc": "大多數衛星都是為單一擁有人、單一任務而建：星上電腦只服務該任務，數據先傳回地面，分析之後才在別處進行。2026年12月29日，瑞士公司 DPhi Space 與保加利亞衛星製造商 EnduroSat 公布另一種安排：OmniSat-1，DPhi Space 首顆量產衛星，核心是一台像地面雲端算力般共享的 GPU 伺服器。發射時間不早於2027年第四季，採用 EnduroSat 的 FRAME S 平台。",
+        "href": "resources/omnisat-1-shared-gpu-server-in-orbit"
+      },
+      {
+        "type": "Perspective",
+        "date": "2027-01-01",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "Renting Compute Next to the Sensor",
+        "desc": "Most satellites are built for one owner and one job. Their computer serves that owner's mission, the data comes down to the ground, and analysis happens afterwards, somewhere else. On 29 December 2026, Swiss company DPhi Space and Bulgarian satellite manufacturer EnduroSat announced a different arrangement: OmniSat-1, DPhi Space's first production satellite, built around a GPU server shared the way cloud compute is shared on Earth. Launch is scheduled no earlier than the fourth quarter of 2027, on EnduroSat's FRAME S platform.",
+        "href": "resources/omnisat-1-shared-gpu-server-in-orbit"
+      },
       {
         "type": "觀點",
         "date": "2026-12-29",
