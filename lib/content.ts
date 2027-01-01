@@ -8114,15 +8114,6 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
         "href": "resources/omnisat-1-shared-gpu-server-in-orbit"
       },
       {
-        "type": "Perspective",
-        "date": "2027-01-01",
-        "readTime": "5 min read",
-        "category": "Satellite industry perspective",
-        "title": "Renting Compute Next to the Sensor",
-        "desc": "Most satellites are built for one owner and one job. Their computer serves that owner's mission, the data comes down to the ground, and analysis happens afterwards, somewhere else. On 29 December 2026, Swiss company DPhi Space and Bulgarian satellite manufacturer EnduroSat announced a different arrangement: OmniSat-1, DPhi Space's first production satellite, built around a GPU server shared the way cloud compute is shared on Earth. Launch is scheduled no earlier than the fourth quarter of 2027, on EnduroSat's FRAME S platform.",
-        "href": "resources/omnisat-1-shared-gpu-server-in-orbit"
-      },
-      {
         "type": "觀點",
         "date": "2026-12-29",
         "readTime": "5 分鐘",
@@ -8507,6 +8498,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2027-01-01",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "Renting Compute Next to the Sensor",
+        "desc": "Most satellites are built for one owner and one job. Their computer serves that owner's mission, the data comes down to the ground, and analysis happens afterwards, somewhere else. On 29 December 2026, Swiss company DPhi Space and Bulgarian satellite manufacturer EnduroSat announced a different arrangement: OmniSat-1, DPhi Space's first production satellite, built around a GPU server shared the way cloud compute is shared on Earth. Launch is scheduled no earlier than the fourth quarter of 2027, on EnduroSat's FRAME S platform.",
+        "href": "resources/omnisat-1-shared-gpu-server-in-orbit"
+      },
       {
         "type": "Perspective",
         "date": "2026-12-29",
