@@ -3041,6 +3041,168 @@ export const articles: Record<string, Record<Locale, ArticleContent>> = {
       }
   },
 
+    "resources/amazon-leo-connectivity-earth-observation": {
+      "zh-hk": {
+        "category": "觀點",
+        "title": "對地觀測的另一半，是連接",
+        "intro": "亞馬遜的下一次衛星發射，將搭乘競爭對手的火箭。亞馬遜在2026年12月31日的任務更新中表示，Leo Falcon 5（LF-05）任務定於1月7日星期四執行，發射窗口於美國東部時間下午6時59分在佛羅里達州卡納維拉爾角太空軍站40號發射台開啟——即香港時間1月8日上午7時59分。一枚SpaceX獵鷹9號火箭將把24顆Amazon Leo衛星送入低地球軌道。這是亞馬遜13次獵鷹9號任務中的第5次，也是其第18次Leo部署任務。",
+        "date": "2027-01-02",
+        "readTime": "5 分鐘",
+        "audienceLabel": "適合讀者",
+        "audience": "評估衛星數據、連接與監測服務採購的海事、能源、物流、基建、保險及救災團隊，以及香港及亞太讀者。",
+        "boundaryLabel": "聲明",
+        "boundary": "本文僅供一般資訊參考，總結截至2027年1月2日的公開公布，不構成投資、法律或技術建議。亞馬遜未公布服務推出日期、價格或覆蓋國家，本文亦不作假設。",
+        "questionsTitle": "",
+        "questions": [],
+        "sections": [
+          {
+            "n": "01",
+            "heading": "部署之後，才是調試",
+            "kind": "p",
+            "text": "衛星將在約450公里高度部署，其後由亞馬遜位於華盛頓州雷德蒙德的團隊接管控制，進行健康檢查，再將衛星升至約630公里的指定運行高度，全面調試後投入服務。亞馬遜表示，自2025年4月全面部署以來，已發射逾400顆Leo衛星，使Leo成為在軌第三大星座；其發射清單包含200多次任務，正為向全球客戶推出服務做準備。值得注意的是，該更新沒有公布服務推出日期、價格，也沒有列出覆蓋國家。這些「未公布」同樣重要，下文會再談。",
+            "items": []
+          },
+          {
+            "n": "02",
+            "heading": "衛星數據讀者為何要關心",
+            "kind": "p",
+            "text": "Leo前身為Project Kuiper，是一個通訊網絡，並非對地觀測系統，它不會拍攝地面。那麼，衛星數據網站的讀者為何要關心？因為觀測只是任何營運流程的一半。另一半，是把資訊傳送到做決定的地方、再把現場資訊傳回來——海上的船隻、離岸平台、礦場、建築工地，或是地面網絡已中斷的受災地區。如果警報傳不到營運人員手上，或現場的傳感器、鏡頭與遙測數據傳不到融合衛星數據與地面實況的雲端平台，影像與分析的價值便會迅速打折。",
+            "items": []
+          },
+          {
+            "n": "03",
+            "heading": "同一條監測鏈",
+            "kind": "p",
+            "text": "這正是寬頻星座與遙感之間的實際聯繫。航運公司把衛星影像與船舶追蹤結合，仍需要與船隊之間可靠的連接；保險公司核實風暴損毀，仍需要外勤團隊能在覆蓋薄弱的地區上傳照片；基建資產擁有人監測偏遠資產，仍需要資產自身的數據回傳，與衛星所見互相對照。每種情況之下，連接都不是與觀測分開的一項採購，而是同一條監測鏈的一部分——任何一環薄弱，整體服務都會受影響。",
+            "items": []
+          },
+          {
+            "n": "04",
+            "heading": "發射能力是一條供應鏈",
+            "kind": "p",
+            "text": "這次發射也說明了第二個道理：發射能力是一條供應鏈，分散來源就是風險管理。亞馬遜的發射清單涵蓋多家供應商，其近期經歷正好說明原因。2026年11月15日，一枚聯合發射聯盟（ULA）火神火箭在搭載40顆Leo衛星時出現異常，載荷全失——亞馬遜自己的更新亦如實記錄了這次損失。六星期後，該計劃的下一步，是搭乘最大競爭星座營運商的獵鷹9號。向競爭對手購買發射服務，標題看來尷尬；但在營運層面，當一款火箭暫時無法使用時，這正是維持部署進度所需要的做法。",
+            "items": []
+          },
+          {
+            "n": "05",
+            "heading": "部署進展不等於服務可用",
+            "kind": "p",
+            "text": "不過，對香港與亞太地區讀者而言，審慎的做法是把「部署進展」與「服務可用」分開看。已發射逾400顆衛星，是製造與發射層面的成就；但這本身並不證明香港、東南亞或太平洋地區的客戶可以購買服務，也不說明價格、終端設備、當地牌照安排，或在本地天氣與地形下的表現。亞馬遜12月31日的更新沒有回答這些問題，也沒有說明初始服務何時開始，只表示正準備向全球推出服務。在亞馬遜公布覆蓋範圍、價格與條款、且各市場的本地監管安排清晰之前，Leo應被視為建設中的基建，而非本區可以採購的服務。",
+            "items": []
+          },
+          {
+            "n": "06",
+            "heading": "採購時要問的問題",
+            "kind": "p",
+            "text": "此外，任何企業若要把寬頻星座納入營運，都應提出同樣的問題：地面站設在哪裡，流量路由與數據管轄如何處理？哪些服務水平是合約承諾、哪些只是目標，又如何量度？當同一地區有更多客戶共享容量時，表現如何維持？終端、地面站或衛星出現故障時，後備方案是甚麼？這些都是常規採購問題，但當宣傳焦點放在衛星數量時，卻很容易被跳過。",
+            "items": []
+          },
+          {
+            "n": "07",
+            "heading": "重要性何在",
+            "kind": "p",
+            "text": "這並不減損1月7日任務的重要性。一個由同時向許多相同企業銷售雲端服務的公司所建的第二個大型低軌寬頻網絡，將改變海事、能源、物流與救災用戶的選項——包括那些把連接與對地觀測數據配合使用的用戶。軌道上的競爭，往往會改善地面的價格、覆蓋與服務條款，即使對從不更換供應商的客戶亦然。",
+            "items": []
+          },
+          {
+            "n": "08",
+            "heading": "看它本來的樣子，也看它尚未成為的東西",
+            "kind": "p",
+            "text": "因此，看LF-05，要看它本來的樣子：再多24顆衛星、競爭網絡的第5次獵鷹9號飛行、一個已突破400顆衛星的部署計劃的下一步。然後，也要留意它尚未成為的東西：一項有日期、有價格、有牌照安排、亞太營運商可以寫進預算的服務。在衛星服務領域，兩者之間的距離，正是大多數採購錯誤發生的地方。",
+            "items": []
+          },
+          {
+            "n": "09",
+            "heading": "資料來源",
+            "kind": "list",
+            "text": "",
+            "items": [
+              "資料來源：亞馬遜《Amazon Leo mission updates: Next Leo mission set for January 7》（2026年12月31日更新），https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates ；亞馬遜「Amazon Leo」計劃頁，https://www.aboutamazon.com/what-we-do/devices-services/amazon-leo 。衛星數量與星座排名為亞馬遜公布數字；12月31日更新未公布服務推出日期、價格或覆蓋國家，本文亦不作假設。KANTAO為四象科技（SkySight）授權合作方，負責民用及商業遙感數據與空間信息服務的海外市場推廣。"
+            ]
+          }
+        ]
+      },
+      "en": {
+        "category": "Perspective",
+        "title": "The Other Half of Earth Observation Is a Connection",
+        "intro": "Amazon's next satellite launch will ride on its competitor's rocket. In a mission update dated 31 December 2026, Amazon said Leo Falcon 5 (LF-05) is targeting Thursday, 7 January, with a launch window opening at 6:59 p.m. Eastern Time from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida — 7:59 a.m. on 8 January in Hong Kong. A SpaceX Falcon 9 will carry 24 Amazon Leo satellites to low Earth orbit. It is Amazon's fifth of 13 Falcon 9 missions, and its 18th Leo deployment mission overall.",
+        "date": "2027-01-02",
+        "readTime": "5 min read",
+        "audienceLabel": "Who this is for",
+        "audience": "Maritime, energy, logistics, infrastructure, insurance and disaster-response teams assessing satellite data, connectivity and monitoring services, and readers in Hong Kong and Asia-Pacific.",
+        "boundaryLabel": "Note",
+        "boundary": "This article is for general information only, summarising public announcements as of 2 January 2027. It is not investment, legal or technical advice. Amazon has not stated a service launch date, prices or country coverage, and none are assumed here.",
+        "questionsTitle": "",
+        "questions": [],
+        "sections": [
+          {
+            "n": "01",
+            "heading": "Deployment, then commissioning",
+            "kind": "p",
+            "text": "The satellites will deploy at roughly 450 kilometres, after which Amazon's team in Redmond, Washington, will take control, run health checks, and raise them to their assigned operational altitude of about 630 kilometres before commissioning them for service. Amazon says it has launched more than 400 Leo satellites since full-scale deployment began in April 2025, making Leo the third-largest constellation in orbit, with a launch manifest of more than 200 missions as it prepares to roll out service to customers around the world. Notably, the update gives no service launch date, no prices and no list of countries. Those omissions matter, and we return to them below.",
+            "items": []
+          },
+          {
+            "n": "02",
+            "heading": "Why a data site should care",
+            "kind": "p",
+            "text": "Leo, formerly Project Kuiper, is a communications network, not an Earth-observation system. It does not image the ground. So why should readers of a satellite-data site care? Because observation is only half of any operational workflow. The other half is moving information to and from the places where decisions are made — a vessel at sea, an offshore platform, a mine, a construction site, a flooded district where terrestrial networks are down. Imagery and analytics lose value quickly if the alert cannot reach the operator, or if the operator's own sensors, cameras and telemetry cannot reach the cloud platform where satellite data is fused with ground truth.",
+            "items": []
+          },
+          {
+            "n": "03",
+            "heading": "The monitoring chain",
+            "kind": "p",
+            "text": "That is the practical link between broadband constellations and remote sensing. A shipping company combining satellite imagery with vessel tracking still needs reliable links to its fleet. An insurer verifying storm damage still needs field teams able to upload photographs from areas with weak coverage. An infrastructure owner monitoring a remote asset still needs the asset's own data to flow back for comparison against what the satellite sees. In each case, connectivity is not a separate purchase from observation; it is part of the same monitoring chain, and a weak link anywhere degrades the whole service.",
+            "items": []
+          },
+          {
+            "n": "04",
+            "heading": "Launch capacity is a supply chain",
+            "kind": "p",
+            "text": "The launch also illustrates a second lesson: launch capacity is a supply chain, and diversification is risk management. Amazon's manifest spans several providers, and its recent history shows why. On 15 November 2026, a United Launch Alliance Vulcan rocket carrying 40 Leo satellites suffered an anomaly and the payload was lost — Amazon's own update records the loss plainly. Six weeks later, the programme's next step is a Falcon 9 flight with the operator of the largest rival constellation. Buying launch services from a competitor looks awkward in a headline; in operations, it is simply what keeping a deployment schedule requires when one vehicle is unavailable.",
+            "items": []
+          },
+          {
+            "n": "05",
+            "heading": "Deployment is not availability",
+            "kind": "p",
+            "text": "For Hong Kong and Asia-Pacific readers, however, the disciplined response is to separate deployment progress from service availability. More than 400 satellites launched is a manufacturing and launch achievement. It is not, by itself, evidence that a customer in Hong Kong, Southeast Asia or the Pacific can buy service, at what price, with what terminal, under what local licence, or with what performance in local weather and terrain. Amazon's 31 December update does not answer those questions. Neither does it state when initial service will begin, despite the company saying it is preparing to roll out service worldwide. Until Amazon publishes coverage, pricing and terms — and until local regulatory arrangements are clear in each market — Leo should be treated as infrastructure under construction, not as a procurable service in this region.",
+            "items": []
+          },
+          {
+            "n": "06",
+            "heading": "Procurement questions",
+            "kind": "p",
+            "text": "There are also questions that apply to any broadband constellation a business might build into its operations. Where do gateway stations sit, and what happens to traffic routing and data jurisdiction? What service levels are contractual rather than aspirational, and how are they measured? How does performance hold up as more customers share capacity in the same area? What is the backup when a terminal, a gateway or a satellite fails? These are ordinary procurement questions, but they are easy to skip when the marketing focuses on satellite counts.",
+            "items": []
+          },
+          {
+            "n": "07",
+            "heading": "Why it still matters",
+            "kind": "p",
+            "text": "None of this diminishes the significance of the 7 January mission. A second large low-Earth-orbit broadband network, built by a company that also sells cloud services to many of the same enterprises, would change the options available to maritime, energy, logistics and disaster-response users — including those who pair connectivity with Earth-observation data. Competition in orbit tends to improve pricing, coverage and service terms on the ground, even for customers who never switch provider.",
+            "items": []
+          },
+          {
+            "n": "08",
+            "heading": "Watch what it is — and is not yet",
+            "kind": "p",
+            "text": "So watch LF-05 for what it is: 24 more satellites, a fifth Falcon 9 flight for a rival network, and another step in a deployment programme that has passed 400 satellites. Then watch for what it is not yet: a dated, priced, licensed service that an Asia-Pacific operator can put into a budget. In satellite services, the distance between those two things is where most procurement mistakes are made.",
+            "items": []
+          },
+          {
+            "n": "09",
+            "heading": "Sources",
+            "kind": "list",
+            "text": "",
+            "items": [
+              "Sources: Amazon, \"Amazon Leo mission updates: Next Leo mission set for January 7\" (updated 31 December 2026), https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates ; Amazon, \"Amazon Leo\" programme page, https://www.aboutamazon.com/what-we-do/devices-services/amazon-leo . Satellite counts and constellation ranking are Amazon's as stated; the 31 December update does not state a service launch date, prices or country coverage, and none are assumed here. KANTAO is an authorised cooperation partner of SkySight (四象科技) for overseas market development of civil and commercial remote sensing data and spatial information services."
+            ]
+          }
+        ]
+      }
+    },
   "resources/omnisat-1-shared-gpu-server-in-orbit": {
     "zh-hk": {
       "category": "觀點",
@@ -8106,6 +8268,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "items": [
       {
         "type": "觀點",
+        "date": "2027-01-02",
+        "readTime": "5 分鐘",
+        "category": "衛星行業觀點",
+        "title": "對地觀測的另一半，是連接",
+        "desc": "亞馬遜的下一次衛星發射，將搭乘競爭對手的火箭。亞馬遜在2026年12月31日的任務更新中表示，Leo Falcon 5（LF-05）任務定於1月7日星期四執行，發射窗口於美國東部時間下午6時59分在佛羅里達州卡納維拉爾角太空軍站40號發射台開啟——即香港時間1月8日上午7時59分。一枚SpaceX獵鷹9號火箭將把24顆Amazon Leo衛星送入低地球軌道。這是亞馬遜13次獵鷹9號任務中的第5次，也是其第18次Leo部署任務。",
+        "href": "resources/amazon-leo-connectivity-earth-observation"
+      },
+      {
+        "type": "觀點",
         "date": "2027-01-01",
         "readTime": "5 分鐘",
         "category": "衛星行業觀點",
@@ -8498,6 +8669,15 @@ export const resourcesIndex: Record<Locale, IndexContent> = {
     "title": "Check the data fit. Assess the delivery value.",
     "intro": "Use illustrative cases, white papers, FAQs, sample reports and methodology to assess your area of interest, update needs, validation approach and delivery boundaries before a pilot or procurement decision.",
     "items": [
+      {
+        "type": "Perspective",
+        "date": "2027-01-02",
+        "readTime": "5 min read",
+        "category": "Satellite industry perspective",
+        "title": "The Other Half of Earth Observation Is a Connection",
+        "desc": "Amazon's next satellite launch will ride on its competitor's rocket. In a mission update dated 31 December 2026, Amazon said Leo Falcon 5 (LF-05) is targeting Thursday, 7 January, with a launch window opening at 6:59 p.m. Eastern Time from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida — 7:59 a.m. on 8 January in Hong Kong. A SpaceX Falcon 9 will carry 24 Amazon Leo satellites to low Earth orbit. It is Amazon's fifth of 13 Falcon 9 missions, and its 18th Leo deployment mission overall.",
+        "href": "resources/amazon-leo-connectivity-earth-observation"
+      },
       {
         "type": "Perspective",
         "date": "2027-01-01",

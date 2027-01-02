@@ -376,6 +376,16 @@ export const pageMeta: Record<string, Record<Locale, { title: string; descriptio
     }
   },
 
+  "resources/amazon-leo-connectivity-earth-observation": {
+    "zh-hk": {
+      "title": "亞馬遜Leo再發24星：連接也是觀測的一半 | KANTAO",
+      "description": "亞馬遜Leo定於1月7日再發24顆衛星，搭乘競爭對手的火箭。低軌寬頻為何與亞太地區的對地觀測用戶息息相關。"
+    },
+    "en": {
+      "title": "Amazon Leo's Next 24 Satellites: Connectivity Counts | KANTAO",
+      "description": "Amazon Leo targets 7 January for 24 more satellites on a rival's rocket. Why broadband in orbit matters to Earth-observation users in Asia-Pacific."
+    }
+  },
   "resources/omnisat-1-shared-gpu-server-in-orbit": {
     "zh-hk": {
       "title": "OmniSat-1：軌道上的共享 GPU 伺服器 | KANTAO",
